@@ -1,0 +1,48 @@
+name: FCP climate landscape phylogenetic macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_climate_landscape_phylogenetic_20261129.R
+      - .github/workflows/fcp-climate-landscape-phylogenetic-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pgls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      TREE_COMMIT: 7af3fb5152f691af2e4ec9d5e2e467d1b50505e9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("ape","phylolm","jsonlite"), Ncpus=2)'
+      - name: Authenticate fixed climate and colour ledger and published tree
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-climate-phylo/{source,out}
+          cd /tmp/fcp-climate-phylo
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15189521587/zip > source.zip
+          echo '19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239  source.zip' | sha256sum -c -
+          unzip -q source.zip -d source
+          curl -fLsS "https://raw.githubusercontent.com/jinyizju/V.PhyloMaker2/$TREE_COMMIT/data/GBOTB.extended.LCVP.rda" -o tree.rda
+          test "$(git hash-object tree.rda)" = "0d761cb0bf36392cc13759a7ac9026db564217eb"
+      - name: Matched spatial-scale PGLS with and without classifiable count
+        run: |
+          set -euo pipefail
+          Rscript scripts/analysis/fcp4475_climate_landscape_phylogenetic_20261129.R \
+            /tmp/fcp-climate-phylo/source/fcp4475_lifehistory_landscape.csv.gz \
+            /tmp/fcp-climate-phylo/tree.rda /tmp/fcp-climate-phylo/out
+          Rscript -e 'j<-jsonlite::read_json("/tmp/fcp-climate-phylo/out/results.json"); stopifnot(j$matched_parent==1258,j$primary_family==8,length(j$results)==4,j$matched_exact>500); cat("FCP_CLIMATE_LANDSCAPE_PGLS_QA_PASS\n")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-climate-landscape-pgls-20261129
+          path: /tmp/fcp-climate-phylo/out/
+          retention-days: 90
