@@ -1,0 +1,261 @@
+{
+  "run_id": 46269308644,
+  "job_id": 141366375998,
+  "head_sha": "17e86d36dafb3db7852dc4b2bfc4fe30257d099d",
+  "artifact_id": 15313416638,
+  "artifact_digest": "sha256:e8850148fe31375164a177df207ec25ca8bb9b7d5c3396e17c6c228a6cd75450",
+  "receipt_source": "Successful workflow job log; input data ZIP and tree-package commit authenticated in workflow; output digest from provider metadata",
+  "source_artifact_id": 15189521587,
+  "source_artifact_sha256": "19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "backbone": "GBOTB.extended.LCVP (V.PhyloMaker2)",
+  "backbone_commit": "7af3fb5152f691af2e4ec9d5e2e467d1b50505e9",
+  "backbone_tips": 73420,
+  "exact_tips": 3098,
+  "strategy_coverage": {
+    "annual_nonwoody": {
+      "n": 628,
+      "exact": 457
+    },
+    "other_or_unknown": {
+      "n": 869,
+      "exact": 490
+    },
+    "perennial_nonwoody": {
+      "n": 2033,
+      "exact": 1444
+    },
+    "perennial_woody": {
+      "n": 945,
+      "exact": 707
+    }
+  },
+  "primary_family": 8,
+  "phylolm_version": "2.6.5",
+  "ape_version": "5.8.1",
+  "scope": "Exploratory exact-name backbone comparison. Unmatched species not grafted or synonym-imputed. PGLS model lambda estimates shared phylogenetic covariance; normal Wald intervals conditional on fitted covariance, not causal evolutionary effects. OLS is descriptive. Photo-colour data, not inherited morphs or measured fitness. No observer split.",
+  "tests": {
+    "woodiness_within_perennials": {
+      "colour_D": {
+        "status": "estimable",
+        "n_parent": 2876,
+        "n_exact": 2079,
+        "coverage": 0.7228789986091794,
+        "level_counts": {
+          "perennial_woody": 682,
+          "perennial_nonwoody": 1397
+        },
+        "n_genera": 946,
+        "target": "T",
+        "parent_ols": -0.035697152306756706,
+        "exact_ols": -0.0357071132651238,
+        "lambda": 0.3485200433557029,
+        "pgls": -0.031884642445517544,
+        "se": 0.011655533101723643,
+        "marginal95": [
+          -0.05472906754551031,
+          -0.009040217345524782
+        ],
+        "bonferroni8_approx95": [
+          -0.06375516834927489,
+          -0.000014116541760207657
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": null
+      },
+      "hellinger_D": {
+        "status": "estimable",
+        "n_parent": 2876,
+        "n_exact": 2079,
+        "coverage": 0.7228789986091794,
+        "level_counts": {
+          "perennial_woody": 682,
+          "perennial_nonwoody": 1397
+        },
+        "n_genera": 946,
+        "target": "T",
+        "parent_ols": -0.0237934362466907,
+        "exact_ols": -0.023156688135817394,
+        "lambda": 0.46989393943273877,
+        "pgls": -0.012547175424752501,
+        "se": 0.006090189271833475,
+        "marginal95": [
+          -0.02448372705657833,
+          -0.0006106237929266751
+        ],
+        "bonferroni8_approx95": [
+          -0.029199998873733167,
+          0.0041056480242281645
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": null
+      },
+      "thermal_colour_partition_250": {
+        "status": "estimable",
+        "n_parent": 819,
+        "n_exact": 534,
+        "coverage": 0.652014652014652,
+        "level_counts": {
+          "perennial_woody": 190,
+          "perennial_nonwoody": 344
+        },
+        "n_genera": 331,
+        "target": "T:thermal_partition_250",
+        "parent_ols": -0.011902705457338129,
+        "exact_ols": -0.012926959623744091,
+        "lambda": 9.999999999999994e-8,
+        "pgls": -0.012926958837536532,
+        "se": 0.005271889359338185,
+        "marginal95": [
+          -0.023259672112319312,
+          -0.002594245562753752
+        ],
+        "bonferroni8_approx95": [
+          -0.027342248547767248,
+          0.0014883308726941838
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": 0.2943243296605254
+      },
+      "thermal_hellinger_partition_250": {
+        "status": "estimable",
+        "n_parent": 819,
+        "n_exact": 534,
+        "coverage": 0.652014652014652,
+        "level_counts": {
+          "perennial_woody": 190,
+          "perennial_nonwoody": 344
+        },
+        "n_genera": 331,
+        "target": "T:thermal_partition_250",
+        "parent_ols": -0.00466717198695613,
+        "exact_ols": -0.004444309824355542,
+        "lambda": 0.05535080155618412,
+        "pgls": -0.004233460065827107,
+        "se": 0.0027645421456097704,
+        "marginal95": [
+          -0.009651863104965342,
+          0.0011849429733111275
+        ],
+        "bonferroni8_approx95": [
+          -0.011792737817837916,
+          0.0033258176861837027
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": 0.2943243296605254
+      }
+    },
+    "annuality_within_nonwoody": {
+      "colour_D": {
+        "status": "estimable",
+        "n_parent": 2580,
+        "n_exact": 1845,
+        "coverage": 0.7151162790697675,
+        "level_counts": {
+          "annual_nonwoody": 448,
+          "perennial_nonwoody": 1397
+        },
+        "n_genera": 791,
+        "target": "T",
+        "parent_ols": 0.00790325897687238,
+        "exact_ols": -0.0005795476619377482,
+        "lambda": 0.392074516196933,
+        "pgls": -0.015494421241869722,
+        "se": 0.01123386582962883,
+        "marginal95": [
+          -0.0375123936750974,
+          0.0065235511913579545
+        ],
+        "bonferroni8_approx95": [
+          -0.046211953318508414,
+          0.015223110834768972
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": null
+      },
+      "hellinger_D": {
+        "status": "estimable",
+        "n_parent": 2580,
+        "n_exact": 1845,
+        "coverage": 0.7151162790697675,
+        "level_counts": {
+          "annual_nonwoody": 448,
+          "perennial_nonwoody": 1397
+        },
+        "n_genera": 791,
+        "target": "T",
+        "parent_ols": 0.003224516483910311,
+        "exact_ols": 0.002195544606694482,
+        "lambda": 0.545473261557058,
+        "pgls": -0.0008600319051965065,
+        "se": 0.0057107407231576065,
+        "marginal95": [
+          -0.012052878047631636,
+          0.010332814237238622
+        ],
+        "bonferroni8_approx95": [
+          -0.01647530308658256,
+          0.014755239276189549
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": null
+      },
+      "thermal_colour_partition_250": {
+        "status": "estimable",
+        "n_parent": 708,
+        "n_exact": 447,
+        "coverage": 0.6313559322033898,
+        "level_counts": {
+          "annual_nonwoody": 103,
+          "perennial_nonwoody": 344
+        },
+        "n_genera": 265,
+        "target": "T:thermal_partition_250",
+        "parent_ols": -0.0018625257124807355,
+        "exact_ols": -0.004011783994689643,
+        "lambda": 9.999999999999994e-8,
+        "pgls": -0.004011776886217863,
+        "se": 0.006919577991192846,
+        "marginal95": [
+          -0.017573900537171852,
+          0.009550346764736128
+        ],
+        "bonferroni8_approx95": [
+          -0.022932454961317517,
+          0.014908901188881789
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": 0.2939177698852886
+      },
+      "thermal_hellinger_partition_250": {
+        "status": "estimable",
+        "n_parent": 708,
+        "n_exact": 447,
+        "coverage": 0.6313559322033898,
+        "level_counts": {
+          "annual_nonwoody": 103,
+          "perennial_nonwoody": 344
+        },
+        "n_genera": 265,
+        "target": "T:thermal_partition_250",
+        "parent_ols": -0.003934441005898872,
+        "exact_ols": -0.0013544031495679304,
+        "lambda": 0.04259771352147301,
+        "pgls": -0.000434752959190118,
+        "se": 0.0037092034583623584,
+        "marginal95": [
+          -0.007704658148911752,
+          0.006835152230531516
+        ],
+        "bonferroni8_approx95": [
+          -0.01057708311863706,
+          0.009707577200256823
+        ],
+        "zero_edges_floored": 0,
+        "thermal_partition_sd": 0.2939177698852886
+      }
+    }
+  }
+}
