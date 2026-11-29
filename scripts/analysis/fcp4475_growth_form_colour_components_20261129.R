@@ -58,15 +58,19 @@ models<-list(raw=character(0),
              full_except_classifiable_count=c(setdiff(base,"colour_valid_n"),"cohort"),
              full=c(base,"cohort"))
 fit<-function(X,Y,R=NULL) {
+  xn<-colnames(X); yn<-colnames(Y)
   if(!is.null(R)){X<-forwardsolve(t(R),X);Y<-forwardsolve(t(R),Y)}
+  colnames(X)<-xn; colnames(Y)<-yn
   qrX<-qr(X)
   if(qrX$rank!=ncol(X))stop("rank deficient design")
   beta<-qr.coef(qrX,Y)
   res<-Y-X%*%beta
   df<-nrow(X)-ncol(X)
   Vb<-chol2inv(chol(crossprod(X)))
-  se<-sqrt(Vb["T","T"]*colSums(res^2)/df)
-  est<-beta["T",]
+  ii<-match("T",xn)
+  se<-sqrt(Vb[ii,ii]*colSums(res^2)/df)
+  est<-beta[ii,]
+  names(est)<-yn
   crit<-qt(1-.05/(2*6),df)
   cbind(estimate=est,se=se,nominal_lo=est-qt(.975,df)*se,
         nominal_hi=est+qt(.975,df)*se,family6_lo=est-crit*se,family6_hi=est+crit*se)
