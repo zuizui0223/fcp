@@ -1,0 +1,747 @@
+{
+  "run_id": 46274968061,
+  "job_id": 141384046168,
+  "head_sha": "a384adcdca3cf9e853ca9ccbf578a12f193e4639",
+  "artifact_id": 15315657939,
+  "artifact_digest": "sha256:4e989de7edddbf1c91695127619b45df4d38a1815fd2c8f81b91d77707e3cf8e",
+  "receipt_source": "Successful workflow log JSON; source ZIPs and tree blob authenticated; output artifact digest from provider metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "parent_perennials": 2876,
+  "exact_perennials": 2079,
+  "woody": 682,
+  "nonwoody": 1397,
+  "primary_family": 6,
+  "inference": "Fixed prior total-outcome Pagel lambda and same species/design across components. Six focal full-model GLS coefficients (white, chromatic, their difference for two colour measures), approximate Bonferroni t intervals conditional on fitted covariance. Total reproduction and reduced models descriptive. Adjustment reversal is not causal mediation. Photographic appearance, not molecular pigments, inheritance or fitness.",
+  "results": {
+    "categorical": {
+      "lambda": 0.3485200433557029,
+      "reference_total": -0.031884642445517544,
+      "models": {
+        "raw": {
+          "ols": [
+            {
+              "estimate": 0.01781893213802546,
+              "se": 0.00978882551533795,
+              "nominal_lo": -0.0013780001584593922,
+              "nominal_hi": 0.03701586443451031,
+              "family6_lo": -0.008031275158554525,
+              "family6_hi": 0.043669139434605445,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.014036153354861516,
+              "se": 0.008087275190259244,
+              "nominal_lo": -0.0018238570260762522,
+              "nominal_hi": 0.029896163735799286,
+              "family6_lo": -0.00732062124543355,
+              "family6_hi": 0.03539292795515658,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.0037827787831905754,
+              "se": 0.004821899610209209,
+              "nominal_lo": -0.0056734813383728586,
+              "nominal_hi": 0.01323903890475401,
+              "family6_lo": -0.00895083305736157,
+              "family6_hi": 0.016516390623742723,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": 0.010253374571670953,
+              "se": 0.009027090712854558,
+              "nominal_lo": -0.0074497144227510075,
+              "nominal_hi": 0.027956463566092913,
+              "family6_lo": -0.013585253039648366,
+              "family6_hi": 0.03409200218299027,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": 0.014506687823403796,
+              "se": 0.012723656573295668,
+              "nominal_lo": -0.010445761621993099,
+              "nominal_hi": 0.03945913726880069,
+              "family6_lo": -0.019093784416582833,
+              "family6_hi": 0.04810716006339042,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.0038075893014770275,
+              "se": 0.010655121622052533,
+              "nominal_lo": -0.017088242181968576,
+              "nominal_hi": 0.02470342078492263,
+              "family6_lo": -0.024330321857400174,
+              "family6_hi": 0.03194550046035423,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.010699098521959553,
+              "se": 0.006487641521722506,
+              "nominal_lo": -0.0020238593917581687,
+              "nominal_hi": 0.023422056435677276,
+              "family6_lo": -0.006433383606733952,
+              "family6_hi": 0.027831580650653057,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.006891509220482517,
+              "se": 0.012220915759264893,
+              "nominal_lo": -0.030858030236109536,
+              "nominal_hi": 0.0170750117951445,
+              "family6_lo": -0.03916434984227514,
+              "family6_hi": 0.025381331401310103,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "cohort_and_photo_support": {
+          "ols": [
+            {
+              "estimate": -0.035040219224120255,
+              "se": 0.008189394988760255,
+              "nominal_lo": -0.051100524566421675,
+              "nominal_hi": -0.018979913881818834,
+              "family6_lo": -0.05666673058804611,
+              "family6_hi": -0.013413707860194399,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.026956802784579643,
+              "se": 0.006962708879520802,
+              "nominal_lo": -0.04061144159100333,
+              "nominal_hi": -0.013302163978155954,
+              "family6_lo": -0.04534388790055344,
+              "family6_hi": -0.008569717668605845,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.008083416439515224,
+              "se": 0.00476542228717612,
+              "nominal_lo": -0.01742893428571731,
+              "nominal_hi": 0.0012621014066868611,
+              "family6_lo": -0.02066791863887995,
+              "family6_hi": 0.004501085759849501,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.01887338634506441,
+              "se": 0.008678187526794796,
+              "nominal_lo": -0.03589226767749054,
+              "nominal_hi": -0.0018545050126382821,
+              "family6_lo": -0.04179069848156436,
+              "family6_hi": 0.004043925791435539,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": -0.03426522597711167,
+              "se": 0.011084020678917757,
+              "nominal_lo": -0.05600221103743913,
+              "nominal_hi": -0.01252824091678421,
+              "family6_lo": -0.0635358496922455,
+              "family6_hi": -0.004994602261977846,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.034508779142177926,
+              "se": 0.009479275518137282,
+              "nominal_lo": -0.053098682236855,
+              "nominal_hi": -0.015918876047500845,
+              "family6_lo": -0.0595416002475395,
+              "family6_hi": -0.009475958036816345,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.00024355316509821706,
+              "se": 0.006443569345372695,
+              "nominal_lo": -0.012392995850184396,
+              "nominal_hi": 0.01288010218038083,
+              "family6_lo": -0.01677259099001996,
+              "family6_hi": 0.017259697320216393,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.034752332307276146,
+              "se": 0.011827805633510213,
+              "nominal_lo": -0.057947961564905046,
+              "nominal_hi": -0.011556703049647243,
+              "family6_lo": -0.06598713943215975,
+              "family6_hi": -0.003517525182392546,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "full_except_classifiable_count": {
+          "ols": [
+            {
+              "estimate": 0.006913326980680102,
+              "se": 0.010281259757551293,
+              "nominal_lo": -0.013249401238998095,
+              "nominal_hi": 0.0270760552003583,
+              "family6_lo": -0.020237471159739104,
+              "family6_hi": 0.034064125121099305,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.007462686985826415,
+              "se": 0.008510297084059228,
+              "nominal_lo": -0.009226980547238051,
+              "nominal_hi": 0.024152354518890883,
+              "family6_lo": -0.015011344766418954,
+              "family6_hi": 0.029936718738071785,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.0005493600051209687,
+              "se": 0.005053499784101371,
+              "nominal_lo": -0.010459852017561501,
+              "nominal_hi": 0.009361132007319565,
+              "family6_lo": -0.013894665519847804,
+              "family6_hi": 0.012795945509605867,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": 0.00801204699094739,
+              "se": 0.009498512033548978,
+              "nominal_lo": -0.010615623269316964,
+              "nominal_hi": 0.026639717251211746,
+              "family6_lo": -0.017071667353281347,
+              "family6_hi": 0.03309576133517613,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": 0.007667182687982016,
+              "se": 0.013495301406522933,
+              "nominal_lo": -0.01879864941031815,
+              "nominal_hi": 0.03413301478628218,
+              "family6_lo": -0.02797127144829278,
+              "family6_hi": 0.04330563682425681,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.002351920385474153,
+              "se": 0.01130376054820896,
+              "nominal_lo": -0.019816049023766876,
+              "nominal_hi": 0.024519889794715182,
+              "family6_lo": -0.027499102554262585,
+              "family6_hi": 0.03220294332521089,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.005315262302538027,
+              "se": 0.00687032054971351,
+              "nominal_lo": -0.00815822336872919,
+              "nominal_hi": 0.018788747973805246,
+              "family6_lo": -0.012827911861332406,
+              "family6_hi": 0.02345843646640846,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.002963341917063876,
+              "se": 0.012954900768482245,
+              "nominal_lo": -0.028369386455133178,
+              "nominal_hi": 0.022442702621005423,
+              "family6_lo": -0.037174703558411674,
+              "family6_hi": 0.03124801972428392,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "full": {
+          "ols": [
+            {
+              "estimate": -0.0357071132651238,
+              "se": 0.008523703955261695,
+              "nominal_lo": -0.05242307796741841,
+              "nominal_hi": -0.018991148562829182,
+              "family6_lo": -0.05821656048408482,
+              "family6_hi": -0.013197666046162772,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.0257821800795366,
+              "se": 0.00724739761097586,
+              "nominal_lo": -0.03999516111271554,
+              "nominal_hi": -0.011569199046357661,
+              "family6_lo": -0.04492115004556668,
+              "family6_hi": -0.006643210113506524,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.009924933185564127,
+              "se": 0.004946141038513632,
+              "nominal_lo": -0.019624885160236652,
+              "nominal_hi": -0.0002249812108916019,
+              "family6_lo": -0.02298673134611996,
+              "family6_hi": 0.003136864974991705,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.015857246893972478,
+              "se": 0.009018017381439989,
+              "nominal_lo": -0.03354261713020354,
+              "nominal_hi": 0.0018281233422585835,
+              "family6_lo": -0.039672079897632835,
+              "family6_hi": 0.00795758610968788,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": -0.03188464244551752,
+              "se": 0.011655533101723644,
+              "nominal_lo": -0.054742484639176525,
+              "nominal_hi": -0.009026800251858522,
+              "family6_lo": -0.06266464237737185,
+              "family6_hi": -0.0011046425136631913,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.028810025392294297,
+              "se": 0.009964418801585995,
+              "nominal_lo": -0.04835139776285528,
+              "nominal_hi": -0.009268653021733311,
+              "family6_lo": -0.055124120797199354,
+              "family6_hi": -0.0024959299873892407,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.003074617053195239,
+              "se": 0.006763814210191758,
+              "nominal_lo": -0.016339235367472775,
+              "nominal_hi": 0.010190001261082295,
+              "family6_lo": -0.02093653714829497,
+              "family6_hi": 0.014787303041904495,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.025735408339099052,
+              "se": 0.01241878406130867,
+              "nominal_lo": -0.05009007352970646,
+              "nominal_hi": -0.0013807431484916463,
+              "family6_lo": -0.058531005865587696,
+              "family6_hi": 0.007060189187389595,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        }
+      },
+      "raw_means": {
+        "non-woody": {
+          "total": 0.2822173261622433,
+          "white": 0.22721493189224845,
+          "chromatic": 0.05500239426998311,
+          "white_minus_chromatic": 0.17221253762226535
+        },
+        "woody": {
+          "total": 0.30003625830026875,
+          "white": 0.24125108524710998,
+          "chromatic": 0.05878517305317367,
+          "white_minus_chromatic": 0.1824659121939363
+        }
+      }
+    },
+    "continuous": {
+      "lambda": 0.46989393943273877,
+      "reference_total": -0.012547175424752501,
+      "models": {
+        "raw": {
+          "ols": [
+            {
+              "estimate": 0.010274423647230774,
+              "se": 0.005174279327401006,
+              "nominal_lo": 0.00012710926558414,
+              "nominal_hi": 0.02042173802887741,
+              "family6_lo": -0.00338974811823221,
+              "family6_hi": 0.023938595412693758,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.006369654268453893,
+              "se": 0.002951152941387577,
+              "nominal_lo": 0.0005821281629348335,
+              "nominal_hi": 0.012157180373972953,
+              "family6_lo": -0.0014237132994168742,
+              "family6_hi": 0.01416302183632466,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.0039047693787660474,
+              "se": 0.003514374521710063,
+              "nominal_lo": -0.00298729439865539,
+              "nominal_hi": 0.010796833156187485,
+              "family6_lo": -0.005375946654191851,
+              "family6_hi": 0.013185485411723945,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": 0.002464884889687843,
+              "se": 0.003917537155745225,
+              "nominal_lo": -0.0052178238714365565,
+              "nominal_hi": 0.010147593650812243,
+              "family6_lo": -0.007880497956230848,
+              "family6_hi": 0.012810267735606534,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": 0.013225421005226603,
+              "se": 0.006710156697630972,
+              "nominal_lo": 0.00006608706660557462,
+              "nominal_hi": 0.026384754943847632,
+              "family6_lo": -0.004494676401199249,
+              "family6_hi": 0.030945518411652453,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.003917787811991475,
+              "se": 0.003848664413531644,
+              "nominal_lo": -0.0036298541459423147,
+              "nominal_hi": 0.011465429769925265,
+              "family6_lo": -0.006245716762574301,
+              "family6_hi": 0.01408129238655725,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.009307633193218269,
+              "se": 0.00471434300990769,
+              "nominal_lo": 0.00006230305204861161,
+              "nominal_hi": 0.018552963334387926,
+              "family6_lo": -0.0031419445301097883,
+              "family6_hi": 0.021757210916546324,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.0053898453812268,
+              "se": 0.005389646802838278,
+              "nominal_lo": -0.015959518383767846,
+              "nominal_hi": 0.005179827621314247,
+              "family6_lo": -0.019622756866921928,
+              "family6_hi": 0.00884306610446833,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "cohort_and_photo_support": {
+          "ols": [
+            {
+              "estimate": -0.018543241954531352,
+              "se": 0.004258595828195886,
+              "nominal_lo": -0.026894817305841978,
+              "nominal_hi": -0.010191666603220724,
+              "family6_lo": -0.02978931949740828,
+              "family6_hi": -0.007297164411654424,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.010104791216005438,
+              "se": 0.0024192211049383003,
+              "nominal_lo": -0.01484915019358245,
+              "nominal_hi": -0.005360432238428424,
+              "family6_lo": -0.016493457630264902,
+              "family6_hi": -0.003716124801745972,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.008438450738536689,
+              "se": 0.003337980574967329,
+              "nominal_lo": -0.014984598205379255,
+              "nominal_hi": -0.0018923032716941218,
+              "family6_lo": -0.01725337234583151,
+              "family6_hi": 0.0003764708687581317,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.0016663404774687523,
+              "se": 0.003981689555823173,
+              "nominal_lo": -0.009474872137321351,
+              "nominal_hi": 0.006142191182383847,
+              "family6_lo": -0.012181165387589548,
+              "family6_hi": 0.008848484432652043,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": -0.010416565178297154,
+              "se": 0.00583647292155656,
+              "nominal_lo": -0.021862531256490004,
+              "nominal_hi": 0.001029400899895696,
+              "family6_lo": -0.025829492279325475,
+              "family6_hi": 0.004996361922731169,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.009642474521489393,
+              "se": 0.003339841622020296,
+              "nominal_lo": -0.01619227170653069,
+              "nominal_hi": -0.003092677336448099,
+              "family6_lo": -0.01846231077208754,
+              "family6_hi": -0.0008226382708912475,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.0007740906568242309,
+              "se": 0.004547121349208,
+              "nominal_lo": -0.009691496325619964,
+              "nominal_hi": 0.008143315011971504,
+              "family6_lo": -0.012782104883365225,
+              "family6_hi": 0.011233923569716765,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.00886838386466517,
+              "se": 0.005440339427383714,
+              "nominal_lo": -0.0195374885408301,
+              "nominal_hi": 0.0018007208114997637,
+              "family6_lo": -0.023235203710503253,
+              "family6_hi": 0.005498435981172913,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "full_except_classifiable_count": {
+          "ols": [
+            {
+              "estimate": -0.00036944515071090907,
+              "se": 0.005367565571966818,
+              "nominal_lo": -0.010895856152959975,
+              "nominal_hi": 0.010156965851538158,
+              "family6_lo": -0.014544137045145107,
+              "family6_hi": 0.01380524674372329,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.0015012898064619257,
+              "se": 0.0030790091624612373,
+              "nominal_lo": -0.004536999896607587,
+              "nominal_hi": 0.007539579509531437,
+              "family6_lo": -0.006629771776831524,
+              "family6_hi": 0.009632351389755376,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.0018707349571862064,
+              "se": 0.0036345598071715816,
+              "nominal_lo": -0.00899852311917118,
+              "nominal_hi": 0.005257053204798766,
+              "family6_lo": -0.011468897242826157,
+              "family6_hi": 0.007727427328453745,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": 0.0033720247636481295,
+              "se": 0.004070612319970328,
+              "nominal_lo": -0.004610912330704921,
+              "nominal_hi": 0.01135496185800118,
+              "family6_lo": -0.007377667006977918,
+              "family6_hi": 0.014121716534274176,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": 0.006348216798195915,
+              "se": 0.007053682612930553,
+              "nominal_lo": -0.007484862885247611,
+              "nominal_hi": 0.02018129648163944,
+              "family6_lo": -0.012279180747090418,
+              "family6_hi": 0.02497561434348225,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": 0.0018703476199821525,
+              "se": 0.00405991609457867,
+              "nominal_lo": -0.006091612951003708,
+              "nominal_hi": 0.009832308190968012,
+              "family6_lo": -0.0088510975093449,
+              "family6_hi": 0.012591792749309204,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": 0.004477869178198305,
+              "se": 0.004935460755528321,
+              "nominal_lo": -0.0052011347764986055,
+              "nominal_hi": 0.014156873132895216,
+              "family6_lo": -0.008555718325987637,
+              "family6_hi": 0.017511456682384244,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.0026075215582161576,
+              "se": 0.005650570300846124,
+              "nominal_lo": -0.013688937255204713,
+              "nominal_hi": 0.008473894138772399,
+              "family6_lo": -0.01752957364466793,
+              "family6_hi": 0.012314530528235616,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        },
+        "full": {
+          "ols": [
+            {
+              "estimate": -0.023156688135817394,
+              "se": 0.0043962262528959494,
+              "nominal_lo": -0.031778193909882416,
+              "nominal_hi": -0.014535182361752368,
+              "family6_lo": -0.03476626811672301,
+              "family6_hi": -0.011547108154911778,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.011649615590047275,
+              "se": 0.0025136743499997913,
+              "nominal_lo": -0.016579220363770297,
+              "nominal_hi": -0.0067200108163242515,
+              "family6_lo": -0.0182877415038466,
+              "family6_hi": -0.005011489676247949,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.011507072545782962,
+              "se": 0.003423661860984616,
+              "nominal_lo": -0.01822126758601346,
+              "nominal_hi": -0.004792877505552467,
+              "family6_lo": -0.020548298796705357,
+              "family6_hi": -0.0024658462948605672,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.00014254304426431887,
+              "se": 0.0040930713756012135,
+              "nominal_lo": -0.008169527204863514,
+              "nominal_hi": 0.007884441116334878,
+              "family6_lo": -0.010951549853523809,
+              "family6_hi": 0.010666463764995172,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ],
+          "fixed_lambda_gls": [
+            {
+              "estimate": -0.01254717542475252,
+              "se": 0.006090189271833478,
+              "nominal_lo": -0.024490737687425705,
+              "nominal_hi": -0.0006036131620793354,
+              "family6_lo": -0.028630182845862502,
+              "family6_hi": 0.0035358319963574632,
+              "outcome": "total",
+              "_row": "total"
+            },
+            {
+              "estimate": -0.009046263850795863,
+              "se": 0.0035005982670365827,
+              "nominal_lo": -0.0159113400401883,
+              "nominal_hi": -0.0021811876614034253,
+              "family6_lo": -0.018290664212449105,
+              "family6_hi": 0.0001981365108573805,
+              "outcome": "white",
+              "_row": "white"
+            },
+            {
+              "estimate": -0.0035009115739707106,
+              "se": 0.004723553645336929,
+              "nominal_lo": -0.01276434404643543,
+              "nominal_hi": 0.00576252089849401,
+              "family6_lo": -0.015974899645788743,
+              "family6_hi": 0.00897307649784732,
+              "outcome": "chromatic",
+              "_row": "chromatic"
+            },
+            {
+              "estimate": -0.005545352276825154,
+              "se": 0.005660555552978698,
+              "nominal_lo": -0.016646353357530168,
+              "nominal_hi": 0.005555648803879861,
+              "family6_lo": -0.02049378046233442,
+              "family6_hi": 0.009403075908684114,
+              "outcome": "white_minus_chromatic",
+              "_row": "white_minus_chromatic"
+            }
+          ]
+        }
+      },
+      "raw_means": {
+        "non-woody": {
+          "total": 0.1900833837752176,
+          "white": 0.09452567813406305,
+          "chromatic": 0.0955577056411506,
+          "white_minus_chromatic": -0.0010320275070875376
+        },
+        "woody": {
+          "total": 0.20035780742244838,
+          "white": 0.10089533240251695,
+          "chromatic": 0.09946247501991665,
+          "white_minus_chromatic": 0.0014328573826003072
+        }
+      }
+    }
+  }
+}
