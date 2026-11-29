@@ -99,7 +99,7 @@ for(nm in names(specs)){
    res[[m]][[k]]<-tab
  }
  result[[nm]]<-list(lambda=s$lambda,reference_total=s$reference,models=res,
-          raw_means=as.list(by(Y,x$woodiness,colMeans)))
+          raw_means=lapply(split(seq_len(nrow(x)),x$woodiness),function(ii) as.list(colMeans(Y[ii,,drop=FALSE]))))
 }
 j<-list(source_taxa=4475,source_photos=447500,source_classified=227107,
         parent_perennials=nrow(d),exact_perennials=nrow(x),
