@@ -1,0 +1,53 @@
+name: FCP exact-backbone phylogenetic macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_growth_form_phylogenetic_20261129.R
+      - .github/workflows/fcp-4475-growth-form-phylogenetic-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pgls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      TREE_COMMIT: 7af3fb5152f691af2e4ec9d5e2e467d1b50505e9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - name: Install phylogenetic dependencies
+        run: |
+          Rscript -e 'install.packages(c("ape","phylolm","jsonlite"), Ncpus=2)'
+          Rscript -e 'stopifnot(requireNamespace("ape",quietly=TRUE),requireNamespace("phylolm",quietly=TRUE),requireNamespace("jsonlite",quietly=TRUE))'
+      - name: Authenticate published tree package commit
+        run: |
+          set -euo pipefail
+          git clone https://github.com/jinyizju/V.PhyloMaker2.git /tmp/fcp-vphylomaker
+          git -C /tmp/fcp-vphylomaker checkout --detach "$TREE_COMMIT"
+          test "$(git -C /tmp/fcp-vphylomaker rev-parse HEAD)" = "$TREE_COMMIT"
+          R CMD INSTALL /tmp/fcp-vphylomaker
+      - name: Authenticate source trait and landscape ledger
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-pgls/out
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15189521587/zip > /tmp/fcp-pgls/source.zip
+          echo "19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239  /tmp/fcp-pgls/source.zip" | sha256sum -c -
+          unzip -q /tmp/fcp-pgls/source.zip -d /tmp/fcp-pgls/source
+          test -f /tmp/fcp-pgls/source/fcp4475_lifehistory_landscape.csv.gz
+      - name: Exact-tip phylogenetic regression
+        run: |
+          Rscript scripts/analysis/fcp4475_growth_form_phylogenetic_20261129.R /tmp/fcp-pgls/source/fcp4475_lifehistory_landscape.csv.gz /tmp/fcp-pgls/out
+          Rscript -e 'j<-jsonlite::read_json("/tmp/fcp-pgls/out/results.json"); d<-read.csv("/tmp/fcp-pgls/out/phylogeny_match_ledger.csv"); stopifnot(nrow(d)==4475,length(unique(d$inat_taxon_id))==4475,j$source_photos==447500,j$source_classified==227107,j$exact_tips==sum(d$exact_lcvp_tip),j$primary_family==8); x<-j$tests$woodiness_within_perennials; stopifnot(all(vapply(x,function(q)identical(q$status,"estimable"),logical(1)))); cat("FCP_PGLS_LEDGER_QA_PASS\n")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp4475-exact-backbone-pgls-20261129
+          path: /tmp/fcp-pgls/out/
+          retention-days: 90
