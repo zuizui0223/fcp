@@ -1,0 +1,630 @@
+{
+  "run_id": 46084220394,
+  "job_id": 140789905125,
+  "head_sha": "6e4c9c9b80ce17603d50b33444c518c4359d1b95",
+  "artifact_id": 15238047956,
+  "artifact_digest": "sha256:0eac45c491c8482edb1fe91925f6626f76bc372117705c64217c2db9e4be7d9b",
+  "receipt_source": "Successful workflow log; input ZIP hash authenticated; output digest from provider metadata",
+  "source_artifact": 15189521587,
+  "source_zip_sha256": "19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "bootstrap": 9999,
+  "primary_family": 12,
+  "scope": "Post hoc full-photo macroecological trait comparisons on fixed sampled landscapes. Growth form comparison restricted to perennials, annuality comparison restricted to nonwoody plants. Pooled 12 coefficients with approximate Bonferroni intervals; within-genus mixed-strategy contrasts are supplementary. Fixed-design genus wild-score bootstrap is conditional on observed design; not a full phylogeny, not a measurement of generation time, heritability, or selection.",
+  "strategies_all4475": {
+    "perennial_nonwoody": 2033,
+    "perennial_woody": 945,
+    "other_or_unknown": 869,
+    "annual_nonwoody": 628
+  },
+  "eligible_diversity": 4333,
+  "matched_spatial": 1258,
+  "tests": {
+    "woodiness_within_perennials": {
+      "diversity_common_n": 2876,
+      "spatial_common_n": 819,
+      "results": {
+        "colour_D": {
+          "pooled": {
+            "n": 2876,
+            "genera": 1156,
+            "counts": {
+              "perennial_woody": 911,
+              "perennial_nonwoody": 1965
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 16,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.29189626769435656,
+              "perennial_nonwoody": 0.2830011736262201
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.035697152306756706,
+                "marginal95": [
+                  -0.05697465169620781,
+                  -0.014382006138785498
+                ],
+                "bonferroni12_approx95": [
+                  -0.06531409524204046,
+                  -0.004995199624868288
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 350,
+            "genera": 54,
+            "counts": {
+              "perennial_woody": 144,
+              "perennial_nonwoody": 206
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "estimable",
+            "nuisance_rank": 14,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.27664603624090556,
+              "perennial_nonwoody": 0.29024629181723205
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.002667776447742035,
+                "marginal95": [
+                  -0.04489788090576885,
+                  0.03911095068183289
+                ],
+                "bonferroni12_approx95": [
+                  -0.06179138197406564,
+                  0.05680646529178768
+                ]
+              }
+            }
+          }
+        },
+        "hellinger_D": {
+          "pooled": {
+            "n": 2876,
+            "genera": 1156,
+            "counts": {
+              "perennial_woody": 911,
+              "perennial_nonwoody": 1965
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 16,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.19427704961799866,
+              "perennial_nonwoody": 0.19077706592350382
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.02379343624669069,
+                "marginal95": [
+                  -0.03584771545486786,
+                  -0.011812552226764932
+                ],
+                "bonferroni12_approx95": [
+                  -0.040464585222816,
+                  -0.006369434730719264
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 350,
+            "genera": 54,
+            "counts": {
+              "perennial_woody": 144,
+              "perennial_nonwoody": 206
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "estimable",
+            "nuisance_rank": 14,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.17399110512755625,
+              "perennial_nonwoody": 0.1741443813977631
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.0050655397907957995,
+                "marginal95": [
+                  -0.019916239688663857,
+                  0.010110580656780135
+                ],
+                "bonferroni12_approx95": [
+                  -0.025708610785839872,
+                  0.0156912135604891
+                ]
+              }
+            }
+          }
+        },
+        "colour_partition_250": {
+          "pooled": {
+            "n": 819,
+            "genera": 458,
+            "counts": {
+              "perennial_woody": 276,
+              "perennial_nonwoody": 543
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.2943243296605254,
+            "status": "estimable",
+            "nuisance_rank": 21,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.011125594791595236,
+              "perennial_nonwoody": 0.021501244660532517
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.008654454636865759,
+                "marginal95": [
+                  -0.016759571252829203,
+                  -0.0003635255633888432
+                ],
+                "bonferroni12_approx95": [
+                  -0.02081787903565581,
+                  0.003536397314358029
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.01190270545733813,
+                "marginal95": [
+                  -0.01957763411928395,
+                  -0.004386453048515069
+                ],
+                "bonferroni12_approx95": [
+                  -0.0231095460531231,
+                  -0.0009030235949793924
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 80,
+            "genera": 18,
+            "counts": {
+              "perennial_woody": 39,
+              "perennial_nonwoody": 41
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "insufficient_support"
+          }
+        },
+        "hellinger_partition_250": {
+          "pooled": {
+            "n": 819,
+            "genera": 458,
+            "counts": {
+              "perennial_woody": 276,
+              "perennial_nonwoody": 543
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.2943243296605254,
+            "status": "estimable",
+            "nuisance_rank": 21,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "perennial_woody": 0.0072651945271354715,
+              "perennial_nonwoody": 0.012557754367555109
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.0034902052623669772,
+                "marginal95": [
+                  -0.007485001377937045,
+                  0.0005490557862365223
+                ],
+                "bonferroni12_approx95": [
+                  -0.009606356006400854,
+                  0.002585507272618077
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.004667171986956126,
+                "marginal95": [
+                  -0.009094543526189547,
+                  -0.0001473109402402632
+                ],
+                "bonferroni12_approx95": [
+                  -0.011226316206879122,
+                  0.0018718660328988493
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 80,
+            "genera": 18,
+            "counts": {
+              "perennial_woody": 39,
+              "perennial_nonwoody": 41
+            },
+            "levels": [
+              "perennial_woody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "insufficient_support"
+          }
+        }
+      }
+    },
+    "annuality_within_nonwoody": {
+      "diversity_common_n": 2580,
+      "spatial_common_n": 708,
+      "results": {
+        "colour_D": {
+          "pooled": {
+            "n": 2580,
+            "genera": 980,
+            "counts": {
+              "annual_nonwoody": 615,
+              "perennial_nonwoody": 1965
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 16,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.28134757422237855,
+              "perennial_nonwoody": 0.2830011736262201
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.007903258976872385,
+                "marginal95": [
+                  -0.01276620900427769,
+                  0.027969283064132235
+                ],
+                "bonferroni12_approx95": [
+                  -0.022752886946134122,
+                  0.037403092713482654
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 804,
+            "genera": 107,
+            "counts": {
+              "annual_nonwoody": 298,
+              "perennial_nonwoody": 506
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "estimable",
+            "nuisance_rank": 15,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.2973355818982198,
+              "perennial_nonwoody": 0.2463455547165061
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.011438179724652976,
+                "marginal95": [
+                  -0.023939934916110978,
+                  0.04638231781930281
+                ],
+                "bonferroni12_approx95": [
+                  -0.04052113831504614,
+                  0.059630805611475435
+                ]
+              }
+            }
+          }
+        },
+        "hellinger_D": {
+          "pooled": {
+            "n": 2580,
+            "genera": 980,
+            "counts": {
+              "annual_nonwoody": 615,
+              "perennial_nonwoody": 1965
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 16,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.19234819484402374,
+              "perennial_nonwoody": 0.19077706592350382
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.0032245164839103074,
+                "marginal95": [
+                  -0.007652927223590834,
+                  0.014200583096321148
+                ],
+                "bonferroni12_approx95": [
+                  -0.01242330686981262,
+                  0.019301788681169857
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 804,
+            "genera": 107,
+            "counts": {
+              "annual_nonwoody": 298,
+              "perennial_nonwoody": 506
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "status": "estimable",
+            "nuisance_rank": 15,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.20035555582019868,
+              "perennial_nonwoody": 0.16985665293638183
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.007204929225245421,
+                "marginal95": [
+                  -0.0098775500226696,
+                  0.02428269337327503
+                ],
+                "bonferroni12_approx95": [
+                  -0.016444374050120416,
+                  0.03118349968241996
+                ]
+              }
+            }
+          }
+        },
+        "colour_partition_250": {
+          "pooled": {
+            "n": 708,
+            "genera": 386,
+            "counts": {
+              "annual_nonwoody": 165,
+              "perennial_nonwoody": 543
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.2939177698852886,
+            "status": "estimable",
+            "nuisance_rank": 21,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.019380875583090075,
+              "perennial_nonwoody": 0.021501244660532517
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.007067740549668581,
+                "marginal95": [
+                  -0.017926751173879037,
+                  0.004006128811514073
+                ],
+                "bonferroni12_approx95": [
+                  -0.023046598753299452,
+                  0.00846817521581088
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.0018625257124807368,
+                "marginal95": [
+                  -0.013511858433360193,
+                  0.009546585372913032
+                ],
+                "bonferroni12_approx95": [
+                  -0.018243635184960978,
+                  0.014281094313434712
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 124,
+            "genera": 25,
+            "counts": {
+              "annual_nonwoody": 57,
+              "perennial_nonwoody": 67
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "thermal_partition_sd": 0.2663805830671932,
+            "status": "estimable",
+            "nuisance_rank": 20,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.013968266547398928,
+              "perennial_nonwoody": 0.0277055234154257
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.013394149224078142,
+                "marginal95": [
+                  -0.04536359113116641,
+                  0.019147774528538258
+                ],
+                "bonferroni12_approx95": [
+                  -0.0576570704726324,
+                  0.030434325779466594
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.009246863066297219,
+                "marginal95": [
+                  -0.03954258067528857,
+                  0.021140004712249777
+                ],
+                "bonferroni12_approx95": [
+                  -0.051254001979517405,
+                  0.03273293753570113
+                ]
+              }
+            }
+          }
+        },
+        "hellinger_partition_250": {
+          "pooled": {
+            "n": 708,
+            "genera": 386,
+            "counts": {
+              "annual_nonwoody": 165,
+              "perennial_nonwoody": 543
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.2939177698852886,
+            "status": "estimable",
+            "nuisance_rank": 21,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.009905520590263256,
+              "perennial_nonwoody": 0.012557754367555109
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.005370279973005878,
+                "marginal95": [
+                  -0.010928498746210826,
+                  0.0001801480184108119
+                ],
+                "bonferroni12_approx95": [
+                  -0.013241248984062091,
+                  0.002459694645213831
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.003934441005898873,
+                "marginal95": [
+                  -0.009028530860476355,
+                  0.001129994747048601
+                ],
+                "bonferroni12_approx95": [
+                  -0.011498929772216672,
+                  0.0034003238699704076
+                ]
+              }
+            }
+          },
+          "within_genus": {
+            "n": 124,
+            "genera": 25,
+            "counts": {
+              "annual_nonwoody": 57,
+              "perennial_nonwoody": 67
+            },
+            "levels": [
+              "annual_nonwoody",
+              "perennial_nonwoody"
+            ],
+            "within_genus": true,
+            "thermal_partition_sd": 0.2663805830671932,
+            "status": "estimable",
+            "nuisance_rank": 20,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "annual_nonwoody": 0.009856797472043002,
+              "perennial_nonwoody": 0.017119495042783803
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.012023178036235182,
+                "marginal95": [
+                  -0.03188144289227444,
+                  0.008179544850154827
+                ],
+                "bonferroni12_approx95": [
+                  -0.03867448139414427,
+                  0.0144712203515908
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.003154659367156101,
+                "marginal95": [
+                  -0.017729300370395634,
+                  0.012003621815000339
+                ],
+                "bonferroni12_approx95": [
+                  -0.023898304468126266,
+                  0.017454913705708713
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
