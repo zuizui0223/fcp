@@ -1,0 +1,53 @@
+name: FCP growth-form colour components
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_growth_form_colour_components_20261129.R
+      - .github/workflows/fcp-growth-form-colour-components-20261129.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  components:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      TREE_COMMIT: 7af3fb5152f691af2e4ec9d5e2e467d1b50505e9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - run: Rscript -e 'install.packages(c("ape","jsonlite"), Ncpus=2)'
+      - name: Verify original trait and colour component archives
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-growth-components/{trait,colour,out}
+          cd /tmp/fcp-growth-components
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15189521587/zip > trait.zip
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15188647337/zip > colour.zip
+          echo '19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239  trait.zip' | sha256sum -c -
+          echo 'd3230aab9ad9a51cae86bd492fac01aa02ab31f975e008c778883e4d4b873e9c  colour.zip' | sha256sum -c -
+          unzip -q trait.zip -d trait
+          unzip -q colour.zip -d colour
+          curl -fLsS "https://raw.githubusercontent.com/jinyizju/V.PhyloMaker2/$TREE_COMMIT/data/GBOTB.extended.LCVP.rda" -o tree.rda
+          test "$(git hash-object tree.rda)" = "0d761cb0bf36392cc13759a7ac9026db564217eb"
+      - name: Reproduce previous PGLS and decompose its colour effect
+        run: |
+          set -euo pipefail
+          Rscript scripts/analysis/fcp4475_growth_form_colour_components_20261129.R \
+            /tmp/fcp-growth-components/trait/fcp4475_lifehistory_landscape.csv.gz \
+            /tmp/fcp-growth-components/colour/species_white_chromatic_landscape.csv.gz \
+            /tmp/fcp-growth-components/tree.rda \
+            /tmp/fcp-growth-components/out
+          Rscript -e 'j<-jsonlite::read_json("/tmp/fcp-growth-components/out/results.json"); stopifnot(j$exact_perennials==2079,j$woody==682,j$primary_family==6); cat("FCP_COMPONENT_PGLS_QA_PASS\n")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-growth-form-colour-components-20261129
+          path: /tmp/fcp-growth-components/out/
+          retention-days: 90
