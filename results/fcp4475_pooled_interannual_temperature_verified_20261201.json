@@ -1,0 +1,155 @@
+{
+  "run_id": 46452536502,
+  "job_id": 141966622497,
+  "head_sha": "1d5a8ab1f5d39136a4ecf18c6aac5b1d906f4e71",
+  "artifact_id": 15393634822,
+  "artifact_digest": "sha256:8c84e0dfd65b43629c499ac051ec21f561ac39dad3bdb3cf212bdfd01f14e75c",
+  "receipt_source": "Successful workflow job log; source photograph archive and NOAA ZIP/netCDF bytes authenticated by workflow; output ZIP digest from GitHub metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_complete_photos": 199575,
+  "noaa": {
+    "title": "NOAA/NCEP GHCN CAMS Monthly Temperature",
+    "dataset_title": "Climate Prediction Center (CPC) Global Land Surface Air Temperature Analysis",
+    "units": "degK",
+    "time_first": [
+      1948,
+      1
+    ],
+    "time_last": [
+      2026,
+      10
+    ],
+    "grid": [
+      360,
+      720
+    ],
+    "baseline_min_month_observations": 24,
+    "source_url": "https://psl.noaa.gov/thredds/fileServer/Datasets/ghcncams/air.mon.mean.nc",
+    "source_sha256": "8dbe8e8ce86729f56a2234dec7420b94aecba804aa7df599c8fea68ade70802b",
+    "source_bytes": 187237500
+  },
+  "noaa_artifact_id": 15390604259,
+  "noaa_zip_sha256": "0b3ad527a5e59a1d070f2a3d6b4486aa37819c2013a58f6f89dcaa9f28a0c233",
+  "photo_years": [
+    2000,
+    2025
+  ],
+  "baseline_years": [
+    1981,
+    2010
+  ],
+  "bootstrap": 3999,
+  "primary_family": 2,
+  "spatial_cluster_degrees": 10,
+  "scope": "Exploratory pooled common-slope estimand, not the previous species-equal mean of individually estimable slopes. Fixed effects for species x cell x calendar month and species x year via exact per-species projection. Equal total repeated-unit weight for each informative species, information varies with residual anomaly variance. All nonzero-information species admitted without dividing by species-specific tiny variance. Primary two outcomes genus bootstrap; additional two-way genus/spatial-block sandwich sensitivity. Strict 58-species common-slope comparison descriptive. Gridded previous-month temperature, not individual exposure or direct plasticity; same photographs, no independent replication, no observer split.",
+  "status_counts": {
+    "no_repeated_cell_month": 1761,
+    "no_identifiable_anomaly_after_fixed_effects": 1462,
+    "contributes": 1252
+  },
+  "all_repeated_units": 28954,
+  "all_repeated_photos": 34691,
+  "informative_photos": 27383,
+  "prior_strict_species": 58,
+  "primary_common_slope": {
+    "status": "estimable",
+    "species": 1252,
+    "genera": 653,
+    "blocks": 104,
+    "units": 22084,
+    "total_information": 225.2392235899083,
+    "information_effective_species": 255.56784332177608,
+    "largest_species_information_share": 0.04231661206841046,
+    "top10_species_information_share": 0.10810189970193365,
+    "effects": {
+      "label_white": {
+        "common_slope_per_C": 0.0071870893388810775,
+        "genus_ci95": [
+          -0.0021087687502454227,
+          0.01657356637795727
+        ],
+        "genus_bonferroni2_approx95": [
+          -0.0033003695877948398,
+          0.01807582972578863
+        ],
+        "genus_sandwich_se": 0.004742941779764402,
+        "spatial_block_sandwich_se": 0.0031384786233986093,
+        "two_way_cluster_se": 0.0036139466014982087,
+        "two_way_bonferroni2_approx95": [
+          -0.000913220431135636,
+          0.01528739910889779
+        ]
+      },
+      "palette_white": {
+        "common_slope_per_C": 0.005020185082430585,
+        "genus_ci95": [
+          -0.0012801902958817426,
+          0.011890908280896947
+        ],
+        "genus_bonferroni2_approx95": [
+          -0.0023301152746720115,
+          0.012721003938736979
+        ],
+        "genus_sandwich_se": 0.003365975863776402,
+        "spatial_block_sandwich_se": 0.002371926106274422,
+        "two_way_cluster_se": 0.0026993555282825822,
+        "two_way_bonferroni2_approx95": [
+          -0.0010301577614374871,
+          0.011070527926298656
+        ]
+      }
+    }
+  },
+  "previous_strict_common_slope_descriptive": {
+    "status": "estimable",
+    "species": 58,
+    "genera": 50,
+    "blocks": 25,
+    "units": 2028,
+    "total_information": 18.325875307246164,
+    "information_effective_species": 33.18783221722191,
+    "largest_species_information_share": 0.08659100322533232,
+    "top10_species_information_share": 0.435983998790705,
+    "effects": {
+      "label_white": {
+        "common_slope_per_C": 0.01012064717729887,
+        "genus_ci95": [
+          -0.004568060597975463,
+          0.02582459019226331
+        ],
+        "genus_bonferroni2_approx95": [
+          -0.006832383459385611,
+          0.02884809650144128
+        ],
+        "genus_sandwich_se": 0.0077979900137461625,
+        "spatial_block_sandwich_se": 0.005722805897605157,
+        "two_way_cluster_se": 0.005468704374920719,
+        "two_way_bonferroni2_approx95": [
+          -0.002136921725113535,
+          0.022378216079711275
+        ]
+      },
+      "palette_white": {
+        "common_slope_per_C": 0.004609417914601734,
+        "genus_ci95": [
+          -0.005709142193512737,
+          0.016874481144548883
+        ],
+        "genus_bonferroni2_approx95": [
+          -0.006993200677215635,
+          0.0188201218769898
+        ],
+        "genus_sandwich_se": 0.005665929548249027,
+        "spatial_block_sandwich_se": 0.005084624273923814,
+        "two_way_cluster_se": 0.0051147020880959555,
+        "two_way_bonferroni2_approx95": [
+          -0.006854689296543258,
+          0.016073525125746724
+        ]
+      }
+    }
+  }
+}
