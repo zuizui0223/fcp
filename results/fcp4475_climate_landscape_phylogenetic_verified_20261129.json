@@ -1,0 +1,280 @@
+{
+  "run_id": 46275269815,
+  "job_id": 141384985334,
+  "head_sha": "3565408f92133196fa6efd0bcf634927433e533b",
+  "artifact_id": 15315389765,
+  "artifact_digest": "sha256:8fd873064bb60792d075f72b0d4efae2b1cf035433adef824801b25c011e6b47",
+  "receipt_source": "Successful job log JSON; input ledger ZIP and published tree blob authenticated in workflow; output digest from provider metadata",
+  "source_artifact_id": 15189521587,
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "matched_parent": 1258,
+  "matched_exact": 780,
+  "matched_genera": 455,
+  "backbone_tips": 73420,
+  "zero_edges_floored": 0,
+  "tree_commit": "7af3fb5152f691af2e4ec9d5e2e467d1b50505e9",
+  "primary_family": 8,
+  "phylolm_version": "2.6.5",
+  "ape_version": "5.8.1",
+  "scope": "Post hoc exact-tip PGLS of previously specified climate spatial organization hypotheses, common taxa and parent scaling across radii/outcomes. Both thermal and moisture partition included. Primary eight approximate Bonferroni Wald coefficients. Count-omission checks descriptive; absence of significance is not equivalence. No observer splits, no causal adaptation inference.",
+  "results": {
+    "categorical_50": {
+      "full": {
+        "outcome": "colour_partition_50",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.01345581404516643,
+        "omits_classifiable_photo_count": false,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.00945269533286104,
+            "exact_ols": 0.007295306578533437,
+            "pgls": 0.0075055090782027555,
+            "se": 0.005284174144600795,
+            "lo95": -0.0028512819332525297,
+            "hi95": 0.017862300089658043,
+            "family8_lo": -0.0069433717653993015,
+            "family8_hi": 0.02195438992180481
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.010602224026474627,
+            "exact_ols": -0.013004730561625022,
+            "pgls": -0.012644765345556757,
+            "se": 0.005771385608224954,
+            "lo95": -0.023956473278570437,
+            "hi95": -0.0013330574125430764,
+            "family8_lo": -0.02842586200773386,
+            "family8_hi": 0.0031363313166203454
+          }
+        ]
+      },
+      "without_classifiable_count": {
+        "outcome": "colour_partition_50",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.011498077876255668,
+        "omits_classifiable_photo_count": true,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.009694129363520348,
+            "exact_ols": 0.0070043475376962774,
+            "pgls": 0.007168226576200935,
+            "se": 0.005318343687384492,
+            "lo95": -0.0032555355084785955,
+            "hi95": 0.017591988660880464,
+            "family8_lo": -0.007374086398638974,
+            "family8_hi": 0.021710539551040842
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.009300479803342776,
+            "exact_ols": -0.011104618283042237,
+            "pgls": -0.01076044600503536,
+            "se": 0.005780567924817712,
+            "lo95": -0.02209015094786549,
+            "hi95": 0.000569258937794772,
+            "family8_lo": -0.02656665050709177,
+            "family8_hi": 0.0050457584970210485
+          }
+        ]
+      }
+    },
+    "continuous_50": {
+      "full": {
+        "outcome": "hellinger_partition_50",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.06317500636559313,
+        "omits_classifiable_photo_count": false,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.004725186163334803,
+            "exact_ols": 0.0013904915565537657,
+            "pgls": 0.0017456208279793112,
+            "se": 0.0025384902308472996,
+            "lo95": -0.0032297285995881533,
+            "hi95": 0.006720970255546776,
+            "family8_lo": -0.0051955476241689405,
+            "family8_hi": 0.008686789280127564
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.004989534139332446,
+            "exact_ols": -0.004462956886192415,
+            "pgls": -0.004093746702645953,
+            "se": 0.0027642731827229173,
+            "lo95": -0.00951162258421277,
+            "hi95": 0.001324129178920862,
+            "family8_lo": -0.011652289010934217,
+            "family8_hi": 0.0034647956056423103
+          }
+        ]
+      },
+      "without_classifiable_count": {
+        "outcome": "hellinger_partition_50",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.09060939698446355,
+        "omits_classifiable_photo_count": true,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.004880383783116347,
+            "exact_ols": 0.0012881808769824462,
+            "pgls": 0.0016688678422976731,
+            "se": 0.002565903458130105,
+            "lo95": -0.0033602105234441008,
+            "hi95": 0.0066979462080394465,
+            "family8_lo": -0.005347258482870822,
+            "family8_hi": 0.008684994167466167
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.004233730341872488,
+            "exact_ols": -0.003502220023848279,
+            "pgls": -0.0031508925798817092,
+            "se": 0.002789902898635482,
+            "lo95": -0.008619001781571144,
+            "hi95": 0.0023172166218077255,
+            "family8_lo": -0.010779515983369,
+            "family8_hi": 0.004477730823605583
+          }
+        ]
+      }
+    },
+    "categorical_250": {
+      "full": {
+        "outcome": "colour_partition_250",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 1.0000000918617857e-7,
+        "omits_classifiable_photo_count": false,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.009539798328778468,
+            "exact_ols": 0.012492216729004156,
+            "pgls": 0.012492216897827483,
+            "se": 0.003112322117554979,
+            "lo95": 0.0063921776391323,
+            "hi95": 0.018592256156522664,
+            "family8_lo": 0.003981980445948311,
+            "family8_hi": 0.021002453349706657
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.004537153295508042,
+            "exact_ols": -0.004842159782360092,
+            "pgls": -0.004842159235333163,
+            "se": 0.00321488048489449,
+            "lo95": -0.011143209200327017,
+            "hi95": 0.0014588907296606895,
+            "family8_lo": -0.013632828085663297,
+            "family8_hi": 0.003948509614996971
+          }
+        ]
+      },
+      "without_classifiable_count": {
+        "outcome": "colour_partition_250",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 9.999999999999994e-8,
+        "omits_classifiable_photo_count": true,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.009739161159012636,
+            "exact_ols": 0.012603528153651759,
+            "pgls": 0.012603528012860533,
+            "se": 0.0031326174049995203,
+            "lo95": 0.006463710721718162,
+            "hi95": 0.018743345304002904,
+            "family8_lo": 0.004037796760479289,
+            "family8_hi": 0.021169259265241776
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.0045133079229051545,
+            "exact_ols": -0.004939070108885747,
+            "pgls": -0.00493906965096318,
+            "se": 0.0032358988750116734,
+            "lo95": -0.011281314903599725,
+            "hi95": 0.0014031756016733652,
+            "family8_lo": -0.013787210531172918,
+            "family8_hi": 0.003909071229246558
+          }
+        ]
+      }
+    },
+    "continuous_250": {
+      "full": {
+        "outcome": "hellinger_partition_250",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.06362259582836412,
+        "omits_classifiable_photo_count": false,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.004038421374607449,
+            "exact_ols": 0.003363589240904983,
+            "pgls": 0.003456689692277224,
+            "se": 0.001635982458263046,
+            "lo95": 0.0002502229947423584,
+            "hi95": 0.00666315638981209,
+            "family8_lo": -0.0010166896769130632,
+            "family8_hi": 0.007930069061467511
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.0026562340203496906,
+            "exact_ols": -0.0013161710808562894,
+            "pgls": -0.0011484508790567572,
+            "se": 0.0016919165474366376,
+            "lo95": -0.004464546376879914,
+            "hi95": 0.0021676446187663995,
+            "family8_lo": -0.005774774675786477,
+            "family8_hi": 0.0034778729176729623
+          }
+        ]
+      },
+      "without_classifiable_count": {
+        "outcome": "hellinger_partition_250",
+        "n_parent": 1258,
+        "n_exact": 780,
+        "lambda": 0.0676918259400754,
+        "omits_classifiable_photo_count": true,
+        "coefficients": [
+          {
+            "axis": "thermal",
+            "parent_ols": 0.0042163262172125225,
+            "exact_ols": 0.0035108599911267482,
+            "pgls": 0.003529161431403353,
+            "se": 0.0016588642259882018,
+            "lo95": 0.00027784729322457083,
+            "hi95": 0.006780475569582135,
+            "family8_lo": -0.0010067851292353022,
+            "family8_hi": 0.008065107992042008
+          },
+          {
+            "axis": "moisture",
+            "parent_ols": -0.002668845530067023,
+            "exact_ols": -0.0014684078089269362,
+            "pgls": -0.0013059628509170139,
+            "se": 0.0017154990369333514,
+            "lo95": -0.004668279178819524,
+            "hi95": 0.002056353476985496,
+            "family8_lo": -0.0059967698708352935,
+            "family8_hi": 0.003384844169001266
+          }
+        ]
+      }
+    }
+  }
+}
