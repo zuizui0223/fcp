@@ -1,0 +1,68 @@
+name: FCP pooled interannual temperature macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_pooled_interannual_temperature_20261201.py
+      - .github/workflows/fcp-pooled-interannual-temperature-20261201.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pooled:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 pillow==11.0.0 scipy==1.14.1 netCDF4==1.7.2
+      - name: Verify fixed-effect coefficient recovery and identifiability
+        run: python scripts/analysis/fcp4475_pooled_interannual_temperature_20261201.py --self-test
+      - name: Authenticate original photos and previous NOAA snapshot
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-pooled/{release,measured,noaa,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir /tmp/fcp-pooled/release
+          echo "$SOURCE_ARCHIVE_SHA  /tmp/fcp-pooled/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf /tmp/fcp-pooled/release/$SOURCE_FILE -C /tmp/fcp-pooled measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  /tmp/fcp-pooled/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15390604259/zip > /tmp/fcp-pooled/noaa.zip
+          echo '0b3ad527a5e59a1d070f2a3d6b4486aa37819c2013a58f6f89dcaa9f28a0c233  /tmp/fcp-pooled/noaa.zip' | sha256sum -c -
+          unzip -q /tmp/fcp-pooled/noaa.zip -d /tmp/fcp-pooled/noaa
+          echo '8dbe8e8ce86729f56a2234dec7420b94aecba804aa7df599c8fea68ade70802b  /tmp/fcp-pooled/noaa/air.mon.mean.nc' | sha256sum -c -
+      - name: Common interannual response with species-cell-month and species-year effects
+        run: |
+          set -euo pipefail
+          python scripts/analysis/fcp4475_pooled_interannual_temperature_20261201.py --photos /tmp/fcp-pooled/measured/fcp_all4730_original_method_measured_photos.csv.gz --noaa /tmp/fcp-pooled/noaa/air.mon.mean.nc --out /tmp/fcp-pooled/out
+          python - <<'PY'
+          import json
+          import pandas as pd
+          from pathlib import Path
+          p=Path('/tmp/fcp-pooled/out')
+          d=pd.read_csv(p/'species_pooled_temporal_information.csv.gz')
+          j=json.loads((p/'results.json').read_text())
+          assert len(d)==4475 and d.inat_taxon_id.is_unique
+          assert d.climate_photos.sum()==199575 and d.previous_strict_temporal.sum()==58
+          assert sum(j['status_counts'].values())==4475
+          assert j['primary_family']==2
+          q=d[d.status=='contributes']
+          assert len(q)==j['primary_common_slope']['species']
+          assert q.repeated_units.sum()==j['primary_common_slope']['units']
+          assert not {'latitude','longitude','photo_id','observer_id','latcell','loncell','block'}.intersection(d.columns)
+          print('FCP_POOLED_TEMPORAL_LEDGER_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-pooled-interannual-temperature-20261201
+          path: /tmp/fcp-pooled/out/
+          retention-days: 90
