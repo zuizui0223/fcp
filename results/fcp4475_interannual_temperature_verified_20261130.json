@@ -1,0 +1,137 @@
+{
+  "run_id": 46444841322,
+  "job_id": 141939363353,
+  "head_sha": "790119480e02e75779a519fcf5e150a79fa8e2f0",
+  "result_artifact_id": 15390649072,
+  "result_artifact_digest": "sha256:b8ddac512439d041c32f0c4d0fe8f849f8ab5bde22d8cbac33402fbdb9c14b5",
+  "noaa_snapshot_artifact_id": 15390604259,
+  "noaa_snapshot_artifact_digest": "sha256:0b3ad527a5e59a1d070f2a3d6b4486aa37819c2013a58f6f89dcaa9f28a0c233",
+  "receipt_source": "Successful original-source workflow log JSON; NOAA downloaded bytes SHA and provider ZIP digests retained, ZIPs not independently downloaded in this turn",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "noaa": {
+    "title": "NOAA/NCEP GHCN CAMS Monthly Temperature",
+    "dataset_title": "Climate Prediction Center (CPC) Global Land Surface Air Temperature Analysis",
+    "units": "degK",
+    "time_first": [
+      1948,
+      1
+    ],
+    "time_last": [
+      2026,
+      10
+    ],
+    "grid": [
+      360,
+      720
+    ],
+    "baseline_min_month_observations": 24,
+    "source_url": "https://psl.noaa.gov/thredds/fileServer/Datasets/ghcncams/air.mon.mean.nc",
+    "source_sha256": "8dbe8e8ce86729f56a2234dec7420b94aecba804aa7df599c8fea68ade70802b",
+    "source_bytes": 187237500
+  },
+  "photo_years": [
+    2000,
+    2025
+  ],
+  "baseline_years": [
+    1981,
+    2010
+  ],
+  "geo_date_photo_n": 199919,
+  "climate_complete_photo_n": 199575,
+  "bootstrap": 3999,
+  "scope": "Exploratory species-equal comparison of colour associations with preceding full month's interannual temperature anomaly (primary, within species x cell x calendar month, year FE) and climatological temperature (secondary, same repeated cell-month-year units, month/year, anomaly and XYZ adjustment). Two primary temporal outcomes with approximate Bonferroni intervals. Both spatial and common-species panels descriptive. Cells 0.5 degree; gridded air temperature is not local flower temperature. Unit means of all photos, no observer split, no causal selection or plasticity inference. NOAA source is mutable; original downloaded bytes retained as run artifact and SHA recorded.",
+  "temporal_status_counts": {
+    "insufficient_repeated_units": 4023,
+    "insufficient_unique_temperature_support": 394,
+    "estimable": 58
+  },
+  "spatial_status_counts": {
+    "insufficient_repeated_units": 4023,
+    "insufficient_unique_temperature_support": 390,
+    "estimable": 62
+  },
+  "primary_temporal": {
+    "status": "estimable",
+    "n": 58,
+    "genera": 50,
+    "units": 2028,
+    "photos": 2795,
+    "effects": {
+      "label_white": {
+        "mean_per_C": 0.01372529314475018,
+        "median_per_C": 0,
+        "fraction_positive": 0.46551724137931033,
+        "marginal95": [
+          -0.005649528143903962,
+          0.033081658098929864
+        ],
+        "bonferroni2_approx95": [
+          -0.008502634481471923,
+          0.03621042535572388
+        ]
+      },
+      "palette_white": {
+        "mean_per_C": 0.010214655245354353,
+        "median_per_C": 0.002835129899174548,
+        "fraction_positive": 0.5344827586206896,
+        "marginal95": [
+          -0.00218542617815704,
+          0.023800365591049574
+        ],
+        "bonferroni2_approx95": [
+          -0.003967705708056145,
+          0.025887423304551873
+        ]
+      }
+    }
+  },
+  "secondary_spatial": {
+    "status": "estimable",
+    "n": 62,
+    "genera": 53,
+    "units": 2025,
+    "photos": 2568,
+    "effects": {
+      "label_white": {
+        "mean_per_C": 0.006299179816380857,
+        "median_per_C": 0,
+        "fraction_positive": 0.4032258064516129,
+        "marginal95": [
+          -0.011848603530948586,
+          0.027198121387269923
+        ],
+        "bonferroni2_approx95": [
+          -0.014223259789543207,
+          0.0311197866977956
+        ]
+      },
+      "palette_white": {
+        "mean_per_C": 0.003978462242511204,
+        "median_per_C": -0.0004317224931953706,
+        "fraction_positive": 0.45161290322580644,
+        "marginal95": [
+          -0.011038999672559223,
+          0.020970697406708753
+        ],
+        "bonferroni2_approx95": [
+          -0.012623823539225464,
+          0.023049615139715166
+        ]
+      }
+    }
+  },
+  "matched_temporal": {
+    "status": "insufficient_species",
+    "n": 21,
+    "genera": 19
+  },
+  "matched_spatial": {
+    "status": "insufficient_species",
+    "n": 21,
+    "genera": 19
+  }
+}
