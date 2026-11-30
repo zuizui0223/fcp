@@ -1,0 +1,225 @@
+{
+  "run_id": 46441461238,
+  "job_id": 141927332425,
+  "head_sha": "9078541ad87de6a243f432f2825b3cecc18e9c47",
+  "artifact_id": 15389138807,
+  "artifact_digest": "sha256:ae67ef4777bf1cbe186ff758f5f92607d771301c3b8ab139f3103923f9cb0599",
+  "receipt_source": "Successful job log JSON; original source, landscape and previous pair artifact authenticated, all prior coefficients reproduced; output artifact digest from GitHub metadata",
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_taxa": 4475,
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "landscape_sha256": "a3398a827f9d8b5a3478c3096f94d15752d858cfd95c62be2fa4e48c0b45adf4",
+  "prior_pair_artifact": 15316325215,
+  "prior_pair_sha256": "ceceba8900078ad2dc83c8f36ce3bbe938d164fafc33d5bfe397508a1fe0ce8b",
+  "max_prior_coefficient_abs_error": 4.963807143099075e-13,
+  "radius_km": 250,
+  "min_near_far_pairs": 15,
+  "bootstrap": 3999,
+  "primary_family": 8,
+  "scope": "Post hoc descriptive additive decomposition on the exact prior supported pair graph. Observed range-wide minus within-250km colour dissimilarity = signed thermal-associated component + moisture-associated component + remaining observed contrast. Climate components are within-species conditional fitted pair-distance coefficients times observed global-minus-near climate-distance contrasts. Remaining includes geography, season, model residuals and all other processes, not an identified historical component. No mediation, causal attribution, variance explained or independent validation; all eligible photos, no observer split. Matched landscape parent sensitivity overlaps the primary species.",
+  "decomposition_status_counts": {
+    "pair_model_not_estimable": 2436,
+    "estimable": 1640,
+    "insufficient_near_far_support": 399
+  },
+  "all_eligible": {
+    "status": "estimable",
+    "n": 1640,
+    "genera": 755,
+    "near_pair_instances_not_independent": 539283,
+    "far_pair_instances_not_independent": 1595476,
+    "mean_thermal_distance_contrast_sd": 0.5535276615186141,
+    "mean_moisture_distance_contrast_sd": 0.5893872536053342,
+    "effects": {
+      "categorical_observed_250": {
+        "species_equal_mean": 0.017096042458143862,
+        "genus_ci95": [
+          0.013651697451144145,
+          0.02044556620433661
+        ],
+        "bonferroni8_approx95": [
+          0.0124556719853731,
+          0.021694054932056304
+        ]
+      },
+      "categorical_thermal_250": {
+        "species_equal_mean": 0.002423580497631681,
+        "genus_ci95": [
+          0.0008406844918048798,
+          0.004084725431736572
+        ],
+        "bonferroni8_approx95": [
+          0.0001366835074926776,
+          0.004699977009421985
+        ]
+      },
+      "categorical_moisture_250": {
+        "species_equal_mean": -0.00016689093096474854,
+        "genus_ci95": [
+          -0.0019098378901229965,
+          0.0015790527954686673
+        ],
+        "bonferroni8_approx95": [
+          -0.002428382716467941,
+          0.0021238950499620785
+        ]
+      },
+      "categorical_remaining_250": {
+        "species_equal_mean": 0.014839352891476929,
+        "genus_ci95": [
+          0.011009402117108031,
+          0.01880287587581711
+        ],
+        "bonferroni8_approx95": [
+          0.009223475991041067,
+          0.0203147834205757
+        ]
+      },
+      "continuous_observed_250": {
+        "species_equal_mean": 0.01085115383006768,
+        "genus_ci95": [
+          0.00904797968161463,
+          0.012654940665504337
+        ],
+        "bonferroni8_approx95": [
+          0.008437042658607518,
+          0.01334793578792193
+        ]
+      },
+      "continuous_thermal_250": {
+        "species_equal_mean": 0.0008107735930029749,
+        "genus_ci95": [
+          -0.0000777455879477346,
+          0.0017250808536584854
+        ],
+        "bonferroni8_approx95": [
+          -0.00045616867971582357,
+          0.0021563292655478214
+        ]
+      },
+      "continuous_moisture_250": {
+        "species_equal_mean": -0.0001663540689375996,
+        "genus_ci95": [
+          -0.001066954364406349,
+          0.000713002313918337
+        ],
+        "bonferroni8_approx95": [
+          -0.0013914050947048666,
+          0.0010368043943374014
+        ]
+      },
+      "continuous_remaining_250": {
+        "species_equal_mean": 0.010206734306002305,
+        "genus_ci95": [
+          0.008165238407374617,
+          0.012218045595383847
+        ],
+        "bonferroni8_approx95": [
+          0.00737797349793303,
+          0.013132921834265288
+        ]
+      }
+    }
+  },
+  "matched_landscape_parent": {
+    "status": "estimable",
+    "n": 1153,
+    "genera": 603,
+    "near_pair_instances_not_independent": 507547,
+    "far_pair_instances_not_independent": 990662,
+    "mean_thermal_distance_contrast_sd": 0.4461454114160345,
+    "mean_moisture_distance_contrast_sd": 0.5195668538851981,
+    "effects": {
+      "categorical_observed_250": {
+        "species_equal_mean": 0.01790282325887359,
+        "genus_ci95": [
+          0.014285928581493546,
+          0.021552474444438308
+        ],
+        "bonferroni8_approx95": [
+          0.012951675245601594,
+          0.023105779349277083
+        ]
+      },
+      "categorical_thermal_250": {
+        "species_equal_mean": 0.0013529428607264354,
+        "genus_ci95": [
+          -0.0005690741443548111,
+          0.003167481722727894
+        ],
+        "bonferroni8_approx95": [
+          -0.0013109415956665228,
+          0.0039196928414003416
+        ]
+      },
+      "categorical_moisture_250": {
+        "species_equal_mean": 0.00046482934288013053,
+        "genus_ci95": [
+          -0.0015414093904390054,
+          0.002473448743549732
+        ],
+        "bonferroni8_approx95": [
+          -0.002433973702751301,
+          0.0032625576544855124
+        ]
+      },
+      "categorical_remaining_250": {
+        "species_equal_mean": 0.016085051055267023,
+        "genus_ci95": [
+          0.012049376995189496,
+          0.020300715330984476
+        ],
+        "bonferroni8_approx95": [
+          0.010779583134949595,
+          0.022192637917903685
+        ]
+      },
+      "continuous_observed_250": {
+        "species_equal_mean": 0.010908386101853356,
+        "genus_ci95": [
+          0.008803286439702032,
+          0.012981344174841317
+        ],
+        "bonferroni8_approx95": [
+          0.008129746965802143,
+          0.013791954804715246
+        ]
+      },
+      "continuous_thermal_250": {
+        "species_equal_mean": 0.00040910413740365934,
+        "genus_ci95": [
+          -0.0006568296956750561,
+          0.0015301413658972392
+        ],
+        "bonferroni8_approx95": [
+          -0.001132091943098524,
+          0.0019635439351233922
+        ]
+      },
+      "continuous_moisture_250": {
+        "species_equal_mean": -0.00014323182019166254,
+        "genus_ci95": [
+          -0.0012496167760721604,
+          0.0009205716163947814
+        ],
+        "bonferroni8_approx95": [
+          -0.001674669061244092,
+          0.0012519608998684685
+        ]
+      },
+      "continuous_remaining_250": {
+        "species_equal_mean": 0.01064251378464136,
+        "genus_ci95": [
+          0.008282725435497374,
+          0.013167192162628452
+        ],
+        "bonferroni8_approx95": [
+          0.007510504698907087,
+          0.014019983710814138
+        ]
+      }
+    }
+  }
+}
