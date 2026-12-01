@@ -1,0 +1,144 @@
+{
+  "run_id": 46541510621,
+  "job_id": 142281098481,
+  "head_sha": "7b6c90713159543abd626aa9f67d138a5014a8bb",
+  "artifact_id": 15437036474,
+  "artifact_digest": "sha256:1e9acc6b7a623b4d8bdf5b4e7c9f5017599ff3a301f2d7b6e42fc005a06ef5d7",
+  "receipt_source": "Successful job log JSON; original photo and NOAA snapshot authenticated in workflow; output ZIP digest from provider metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "climate_complete_photos": 199575,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "noaa": {
+    "title": "NOAA/NCEP GHCN CAMS Monthly Temperature",
+    "dataset_title": "Climate Prediction Center (CPC) Global Land Surface Air Temperature Analysis",
+    "units": "degK",
+    "time_first": [
+      1948,
+      1
+    ],
+    "time_last": [
+      2026,
+      10
+    ],
+    "grid": [
+      360,
+      720
+    ],
+    "baseline_min_month_observations": 24,
+    "source_url": "https://psl.noaa.gov/thredds/fileServer/Datasets/ghcncams/air.mon.mean.nc",
+    "source_sha256": "8dbe8e8ce86729f56a2234dec7420b94aecba804aa7df599c8fea68ade70802b",
+    "source_bytes": 187237500
+  },
+  "noaa_artifact_id": 15390604259,
+  "noaa_zip_sha256": "0b3ad527a5e59a1d070f2a3d6b4486aa37819c2013a58f6f89dcaa9f28a0c233",
+  "baseline_years": [
+    1981,
+    2010
+  ],
+  "photo_years": [
+    2000,
+    2025
+  ],
+  "operational_knot_C": 15,
+  "primary_family": 6,
+  "bootstrap": 3999,
+  "scope": "Exploratory, fixed 15 C knot operational comparison; not an estimated physiological threshold. Species-specific continuous two-arm regression of photographic white outcomes on preceding full month's 1981–2010 climatological air temperature, conditional on calendar month, year, anomaly and broad XYZ geography. Equal species mean on exact same eligible species for both arms and outcomes. Require both arms and unique exposure support; no observer split. No causal plasticity, pigment regulation or genetic morph inference. Spatial association and prior temporal model have different support and estimands.",
+  "status_counts": {
+    "insufficient_support_on_both_sides": 2155,
+    "estimable": 1223,
+    "insufficient_units": 932,
+    "insufficient_unique_exposure": 126,
+    "insufficient_residual_df": 39
+  },
+  "primary": {
+    "status": "estimable",
+    "n": 1223,
+    "genera": 607,
+    "units": 63248,
+    "photos": 65263,
+    "median_cold_unique_sd_C": 1.0064590577646633,
+    "median_warm_unique_sd_C": 0.8674514432606817,
+    "effects": {
+      "label_white_cold": {
+        "mean_per_C": 0.0016418617682501526,
+        "median_per_C": 0,
+        "fraction_positive": 0.4652493867538839,
+        "genus_ci95": [
+          -0.0015036851512439918,
+          0.004804678137570513
+        ],
+        "bonferroni6_approx95": [
+          -0.0027023433740057234,
+          0.0058101904401830565
+        ]
+      },
+      "label_white_warm": {
+        "mean_per_C": 0.0035129672164401814,
+        "median_per_C": 0,
+        "fraction_positive": 0.4652493867538839,
+        "genus_ci95": [
+          0.0002403544479152294,
+          0.006827004772168681
+        ],
+        "bonferroni6_approx95": [
+          -0.0009634287233967727,
+          0.007944788078779134
+        ]
+      },
+      "label_white_warm_minus_cold": {
+        "mean_per_C": 0.0018711054481900292,
+        "median_per_C": 0,
+        "fraction_positive": 0.4578904333605887,
+        "genus_ci95": [
+          -0.002753443302259943,
+          0.006624834895903944
+        ],
+        "bonferroni6_approx95": [
+          -0.004310172569609074,
+          0.008150956248050853
+        ]
+      },
+      "palette_white_cold": {
+        "mean_per_C": 0.0026962818794697,
+        "median_per_C": 0.0010443757545573324,
+        "fraction_positive": 0.5298446443172526,
+        "genus_ci95": [
+          0.0003581777172485646,
+          0.004968553946413227
+        ],
+        "bonferroni6_approx95": [
+          -0.000450705051706723,
+          0.005801400834203517
+        ]
+      },
+      "palette_white_warm": {
+        "mean_per_C": 0.0029133593622504166,
+        "median_per_C": 0.001121339790690482,
+        "fraction_positive": 0.5233033524121014,
+        "genus_ci95": [
+          0.0005860669463105974,
+          0.005253529633448819
+        ],
+        "bonferroni6_approx95": [
+          -0.00034089243219363117,
+          0.006003635221420494
+        ]
+      },
+      "palette_white_warm_minus_cold": {
+        "mean_per_C": 0.00021707748278071667,
+        "median_per_C": -0.0008327355221187209,
+        "fraction_positive": 0.48405560098119377,
+        "genus_ci95": [
+          -0.0032261579322041276,
+          0.003773474932171879
+        ],
+        "bonferroni6_approx95": [
+          -0.00446680419950671,
+          0.004981776962830819
+        ]
+      }
+    }
+  }
+}

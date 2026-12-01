@@ -1,0 +1,72 @@
+name: FCP flowering thermal context macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_flowering_thermal_context_20261201.py
+      - .github/workflows/fcp-flowering-thermal-context-20261201.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pooled:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 pillow==11.0.0 scipy==1.14.1 netCDF4==1.7.2
+      - name: Verify piecewise thermal coefficient recovery
+        run: python scripts/analysis/fcp4475_flowering_thermal_context_20261201.py --self-test
+      - name: Authenticate original photos and previous NOAA snapshot
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-thermal-context/{release,measured,noaa,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir /tmp/fcp-thermal-context/release
+          echo "$SOURCE_ARCHIVE_SHA  /tmp/fcp-thermal-context/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf /tmp/fcp-thermal-context/release/$SOURCE_FILE -C /tmp/fcp-thermal-context measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  /tmp/fcp-thermal-context/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15390604259/zip > /tmp/fcp-thermal-context/noaa.zip
+          echo '0b3ad527a5e59a1d070f2a3d6b4486aa37819c2013a58f6f89dcaa9f28a0c233  /tmp/fcp-thermal-context/noaa.zip' | sha256sum -c -
+          unzip -q /tmp/fcp-thermal-context/noaa.zip -d /tmp/fcp-thermal-context/noaa
+          echo '8dbe8e8ce86729f56a2234dec7420b94aecba804aa7df599c8fea68ade70802b  /tmp/fcp-thermal-context/noaa/air.mon.mean.nc' | sha256sum -c -
+      - name: Compare cold and warm slopes on identical taxa
+        run: |
+          set -euo pipefail
+          python scripts/analysis/fcp4475_flowering_thermal_context_20261201.py --photos /tmp/fcp-thermal-context/measured/fcp_all4730_original_method_measured_photos.csv.gz --noaa /tmp/fcp-thermal-context/noaa/air.mon.mean.nc --out /tmp/fcp-thermal-context/out
+          python - <<'PY'
+          import json
+          import pandas as pd
+          from pathlib import Path
+          p=Path('/tmp/fcp-thermal-context/out')
+          d=pd.read_csv(p/'species_thermal_context.csv.gz')
+          j=json.loads((p/'results.json').read_text())
+          assert len(d)==4475 and d.inat_taxon_id.is_unique
+          assert d.climate_photos.sum()==199575
+          assert sum(j['status_counts'].values())==4475
+          assert j['primary_family']==6 and j['operational_knot_C']==15
+          q=d[d.status=='estimable']
+          assert len(q)==j['primary']['n']
+          assert (q[['cold_units','warm_units']]>=8).all().all()
+          assert (q[['cold_cells','warm_cells']]>=3).all().all()
+          import numpy as np
+          for y in ('label_white','palette_white'):
+              assert np.allclose(q[y+'_warm']-q[y+'_cold'],q[y+'_warm_minus_cold'],atol=1e-10)
+          assert not {'latitude','longitude','photo_id','observer_id','latcell','loncell','block'}.intersection(d.columns)
+          print('FCP_THERMAL_CONTEXT_LEDGER_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-flowering-thermal-context-20261201
+          path: /tmp/fcp-thermal-context/out/
+          retention-days: 90

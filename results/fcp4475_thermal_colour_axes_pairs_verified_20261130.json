@@ -1,0 +1,293 @@
+{
+  "run_id": 46443362967,
+  "job_id": 141934077285,
+  "head_sha": "ef4c12d02d1a48e560bce540049665c7ed073d0a",
+  "artifact_id": 15389528311,
+  "artifact_digest": "sha256:27a0af16dc7aaf5b015f313d812b5723b52045647984ac69b755f70d961376ef",
+  "receipt_source": "Successful job log JSON; source archives authenticated and prior components reproduced; output artifact digest from provider metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "landscape_sha256": "a3398a827f9d8b5a3478c3096f94d15752d858cfd95c62be2fa4e48c0b45adf4",
+  "prior_spatial_artifact": 15389138807,
+  "prior_spatial_sha256": "ae67ef4777bf1cbe186ff758f5f92607d771301c3b8ab139f3103923f9cb0599",
+  "max_prior_component_abs_error": 4.991007607202391e-13,
+  "spatial_taxa": 1640,
+  "radius_km": 250,
+  "component_baseline_floor": 0.01,
+  "primary_family": 6,
+  "bootstrap": 3999,
+  "scope": "Exploratory species-equal conditional thermal-distance contributions on exactly reproduced 250-km pair graph. Decompose colour mismatch into white/rest and chromatic components with same model design; compare relative contribution to each component's own range-wide pair baseline on identical eligible taxa within each colour metric. Absolute components are descriptive and exactly additive. Family6 applies only to primary relative contrasts (two colour measures x three contrasts); matched absolute estimates not additional confirmations. White photo contrast is not molecular pigment loss. No causal selection, genetic morph or independent validation inference; no observer split.",
+  "results": {
+    "categorical": {
+      "full_absolute_descriptive": {
+        "status": "estimable",
+        "n": 1640,
+        "genera": 755,
+        "mean_baseline": {
+          "white": 0.33357986085162883,
+          "chromatic": 0.08985414123002482
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.0024753269306892517,
+            "marginal95": [
+              0.0009457870815242729,
+              0.004040502876618482
+            ],
+            "bonferroni6_approx95": [
+              0.0005067447608179831,
+              0.004598782964428931
+            ]
+          },
+          "chromatic": {
+            "estimate": -0.00005174643305756874,
+            "marginal95": [
+              -0.000962906233493259,
+              0.0008363990649140141
+            ],
+            "bonferroni6_approx95": [
+              -0.0013414316642721478,
+              0.0012214304684095643
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.0025270733637468208,
+            "marginal95": [
+              0.0006013936753225816,
+              0.0044997245325057176
+            ],
+            "bonferroni6_approx95": [
+              0.000057611520170822785,
+              0.005357664049395979
+            ]
+          }
+        }
+      },
+      "matched_absolute_descriptive": {
+        "status": "estimable",
+        "n": 1027,
+        "genera": 506,
+        "mean_baseline": {
+          "white": 0.3527083826653272,
+          "chromatic": 0.13576904520208563
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.002445458583514613,
+            "marginal95": [
+              0.0005296642255439174,
+              0.004447022076894688
+            ],
+            "bonferroni6_approx95": [
+              -0.0001058724417140776,
+              0.005077502883848903
+            ]
+          },
+          "chromatic": {
+            "estimate": -0.000227889176001567,
+            "marginal95": [
+              -0.0016642482349449518,
+              0.0011684248373646023
+            ],
+            "bonferroni6_approx95": [
+              -0.002163632531856085,
+              0.0017596085947854995
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.00267334775951618,
+            "marginal95": [
+              -0.000003598802391204911,
+              0.005513583276067452
+            ],
+            "bonferroni6_approx95": [
+              -0.0008057370877575691,
+              0.006348948508638031
+            ]
+          }
+        }
+      },
+      "primary_relative": {
+        "status": "estimable",
+        "n": 1027,
+        "genera": 506,
+        "mean_baseline": {
+          "white": 0.3527083826653272,
+          "chromatic": 0.13576904520208563
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.009982856341787501,
+            "marginal95": [
+              0.0017642660298149582,
+              0.018309997708078857
+            ],
+            "bonferroni6_approx95": [
+              -0.0011714472264366875,
+              0.02117355925716417
+            ]
+          },
+          "chromatic": {
+            "estimate": 0.0064113348947358335,
+            "marginal95": [
+              -0.012134358080645193,
+              0.026851885751102113
+            ],
+            "bonferroni6_approx95": [
+              -0.017714077309226067,
+              0.034258978603825346
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.003571521447051667,
+            "marginal95": [
+              -0.01994303008600088,
+              0.02454171615198475
+            ],
+            "bonferroni6_approx95": [
+              -0.027064425205738343,
+              0.031687025134067015
+            ]
+          }
+        }
+      }
+    },
+    "continuous": {
+      "full_absolute_descriptive": {
+        "status": "estimable",
+        "n": 1640,
+        "genera": 755,
+        "mean_baseline": {
+          "white": 0.11389214803326743,
+          "chromatic": 0.12510043954182135
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.0007618771572970748,
+            "marginal95": [
+              0.0001230899422261342,
+              0.0014087493312122262
+            ],
+            "bonferroni6_approx95": [
+              -0.00013910504467480004,
+              0.0016920261204367594
+            ]
+          },
+          "chromatic": {
+            "estimate": 0.000048896435705900085,
+            "marginal95": [
+              -0.0005772452722069387,
+              0.000695172339551574
+            ],
+            "bonferroni6_approx95": [
+              -0.000848716682673948,
+              0.000913698134543084
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.0007129807215911749,
+            "marginal95": [
+              -0.00015732833366678673,
+              0.0015512345263895117
+            ],
+            "bonferroni6_approx95": [
+              -0.0004421440616325353,
+              0.001882102801187356
+            ]
+          }
+        }
+      },
+      "matched_absolute_descriptive": {
+        "status": "estimable",
+        "n": 1636,
+        "genera": 755,
+        "mean_baseline": {
+          "white": 0.11407105858303315,
+          "chromatic": 0.1250760657204888
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.0007664223742826225,
+            "marginal95": [
+              0.0001195224897006176,
+              0.0013839329636759973
+            ],
+            "bonferroni6_approx95": [
+              -0.00012617726813142754,
+              0.0015902510441019365
+            ]
+          },
+          "chromatic": {
+            "estimate": 0.00004207498403575345,
+            "marginal95": [
+              -0.0005999827823580522,
+              0.0006701091528493368
+            ],
+            "bonferroni6_approx95": [
+              -0.0008202210419888432,
+              0.0008742652700814304
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.000724347390246869,
+            "marginal95": [
+              -0.00014816208022929776,
+              0.0016192262846963057
+            ],
+            "bonferroni6_approx95": [
+              -0.00045657469720126337,
+              0.001924042994646165
+            ]
+          }
+        }
+      },
+      "primary_relative": {
+        "status": "estimable",
+        "n": 1636,
+        "genera": 755,
+        "mean_baseline": {
+          "white": 0.11407105858303315,
+          "chromatic": 0.1250760657204888
+        },
+        "effects": {
+          "white": {
+            "estimate": 0.006824325331550202,
+            "marginal95": [
+              0.0014272977604376472,
+              0.012543244095349395
+            ],
+            "bonferroni6_approx95": [
+              -0.0007289434288860389,
+              0.014716672962449334
+            ]
+          },
+          "chromatic": {
+            "estimate": 0.0017465896186779101,
+            "marginal95": [
+              -0.0037364542619071827,
+              0.007612201750963197
+            ],
+            "bonferroni6_approx95": [
+              -0.005746473882343068,
+              0.00943438396757031
+            ]
+          },
+          "white_minus_chromatic": {
+            "estimate": 0.005077735712872292,
+            "marginal95": [
+              -0.00255841745623461,
+              0.012615602439783744
+            ],
+            "bonferroni6_approx95": [
+              -0.004775892796922578,
+              0.015227156370986452
+            ]
+          }
+        }
+      }
+    }
+  }
+}
