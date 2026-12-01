@@ -1,0 +1,194 @@
+{
+  "run_id": 46597087673,
+  "job_id": 142468786935,
+  "head_sha": "cdac0bc44ceface7899179c2bea20f4247d6d4cb",
+  "artifact_id": 15462610960,
+  "artifact_digest": "sha256:de0e7d5cdbb10ce993d470564f9d95d1ac1381547cb3daa4e19fbc41f53a38e1",
+  "receipt_source": "Successful job log JSON; frozen source archives authenticated; output ZIP digest from GitHub metadata",
+  "source_photos": 447500,
+  "source_taxa": 4475,
+  "source_classified": 227107,
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "climate_scaling": {
+    "columns": [
+      "BIO1",
+      "BIO5",
+      "BIO12",
+      "BIO14",
+      "BIO4",
+      "BIO15"
+    ],
+    "mean": [
+      12.577590749858636,
+      27.245765121942785,
+      6.700492877319493,
+      3.1615314159296326,
+      6.329412805127662,
+      3.605520216313567
+    ],
+    "sd": [
+      6.061166974482265,
+      5.279546764748251,
+      0.5671753802676377,
+      1.1851403193177763,
+      0.5358921052028819,
+      0.646884733460127
+    ],
+    "transformation": "BIO12,14,4,15 log1p; all axes standardized on all climate-complete original sampled photographs, not global raster background",
+    "complete_photos": 447446
+  },
+  "block_degrees": 5,
+  "buffer_km": 250,
+  "climate_analog_rms": 0.5,
+  "ridge_penalty_mean_loss_scale": 0.1,
+  "bootstrap": 3999,
+  "primary_family": 4,
+  "scope": "Post hoc out-of-region predictive estimand. Fixed geographic folds and 250-km exclusion buffer. Train-only outcome and covariate scaling; fixed ridge penalty and probability-simplex projection, no test-colour tuning. Four primary loss reductions on climate-analog held-out photos: two outcomes, combined climate/geography/season vs geography/season and vs season alone. Same taxa and folds across models; all held-out test photos descriptive. Species-equal mean loss reductions, genus bootstrap. Eligibility depends on sampling and climate support, not observed colour variation. A positive gain implies transfer within sampled analog environments, not causal local adaptation, generalization to novel climate, inherited polymorphism or independent-platform validation. No observer split.",
+  "status_counts": {
+    "estimable": 1853,
+    "insufficient_matched_photos": 1178,
+    "insufficient_spatial_holdouts": 784,
+    "insufficient_climate_analog_holdouts": 660
+  },
+  "primary_analog": {
+    "status": "estimable",
+    "n": 1853,
+    "genera": 848,
+    "test_photos": 59023,
+    "median_eligible_folds": 4,
+    "median_analog_folds": 3,
+    "mean_losses": {
+      "categorical_season": 0.11543523886444385,
+      "categorical_geography": 0.12299852628628319,
+      "categorical_climate_geography": 0.1284213204094931,
+      "continuous_season": 0.06725180983428002,
+      "continuous_geography": 0.07261752554703593,
+      "continuous_climate_geography": 0.0773217089115358
+    },
+    "effects": {
+      "categorical_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": -0.005422794123209908,
+        "median": -0.0007079642112053485,
+        "positive_fraction": 0.3011332973556395,
+        "genus_ci95": [
+          -0.0067841084401409546,
+          -0.003984977971974163
+        ],
+        "bonferroni4_approx95": [
+          -0.007150979112589095,
+          -0.0036038276744344627
+        ]
+      },
+      "categorical_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.012986081545049264,
+        "median": -0.0019013160883653846,
+        "positive_fraction": 0.26227738801942796,
+        "genus_ci95": [
+          -0.014985751944124139,
+          -0.011063807903897127
+        ],
+        "bonferroni4_approx95": [
+          -0.015542582114534787,
+          -0.010547850946265435
+        ]
+      },
+      "continuous_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": -0.004704183364499855,
+        "median": -0.001891903824527844,
+        "positive_fraction": 0.28656233135456016,
+        "genus_ci95": [
+          -0.0053955111737670125,
+          -0.004026681748889523
+        ],
+        "bonferroni4_approx95": [
+          -0.00559068875600752,
+          -0.0038279817991441934
+        ]
+      },
+      "continuous_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.010069899077255764,
+        "median": -0.003996636377528437,
+        "positive_fraction": 0.2142471667566109,
+        "genus_ci95": [
+          -0.011229797768786534,
+          -0.008945786404652462
+        ],
+        "bonferroni4_approx95": [
+          -0.011562128122585605,
+          -0.00862686392378204
+        ]
+      }
+    }
+  },
+  "all_test_same_species_descriptive": {
+    "status": "estimable",
+    "n": 1853,
+    "genera": 848,
+    "test_photos": 62646,
+    "median_eligible_folds": 4,
+    "median_analog_folds": 3,
+    "mean_losses": {
+      "categorical_season": 0.11545101573511031,
+      "categorical_geography": 0.12362697270719997,
+      "categorical_climate_geography": 0.12950218134949387,
+      "continuous_season": 0.06731135926893511,
+      "continuous_geography": 0.07320046585727343,
+      "continuous_climate_geography": 0.07849817992580355
+    },
+    "effects": {
+      "categorical_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": -0.005875208642293898,
+        "median": -0.0007226460854332997,
+        "positive_fraction": 0.30167296276308686,
+        "genus_ci95": [
+          -0.007356109483194256,
+          -0.00439758871470256
+        ],
+        "bonferroni4_approx95": [
+          -0.007738366262622849,
+          -0.0039053544599183653
+        ]
+      },
+      "categorical_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.014051165614383578,
+        "median": -0.0019889779428914345,
+        "positive_fraction": 0.26065839179708583,
+        "genus_ci95": [
+          -0.016177489544340003,
+          -0.011930737828234258
+        ],
+        "bonferroni4_approx95": [
+          -0.0168325304859858,
+          -0.011380005158699191
+        ]
+      },
+      "continuous_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": -0.005297714068530117,
+        "median": -0.0020082037127752556,
+        "positive_fraction": 0.28656233135456016,
+        "genus_ci95": [
+          -0.006095204748332797,
+          -0.004555761492905788
+        ],
+        "bonferroni4_approx95": [
+          -0.006313378170014226,
+          -0.004370753920858434
+        ]
+      },
+      "continuous_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.011186820656868428,
+        "median": -0.004174219650958891,
+        "positive_fraction": 0.20291419320021586,
+        "genus_ci95": [
+          -0.012533250871638292,
+          -0.009918275603143279
+        ],
+        "bonferroni4_approx95": [
+          -0.012928855716535204,
+          -0.009620768751987774
+        ]
+      }
+    }
+  }
+}
