@@ -1,0 +1,19 @@
+# Independent herbarium comparator: Sullivan & Koski (2021)
+
+## Stage 1: completed published-table overlap
+
+Source paper: https://doi.org/10.1098/rspb.2020.2693 ; Table 1: https://pmc.ncbi.nlm.nih.gov/articles/PMC7935138/ ; author-deposited dataset: https://doi.org/10.5061/dryad.7wm37pvrq (10 February 2021). Clemson University also identifies Zenodo mirror record 4533328 (https://open.clemson.edu/all_data/526/).
+
+Published Table 1 counts sum to 1,944 accessions across 12 species. The fixed FCP species register has eight name matches after correcting two printed genus spellings and applying the verified Polygonum persicaria -> Persicaria maculosa synonym (Kew POWO: https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:696241-1). Five matches are literal binomial matches, two are spelling corrections and one is a nomenclatural synonym; the other four are unmatched under these rules. The eight matched species contain 1,482 published herbarium accessions and 441 classified FCP photographs. See the numerical receipt [results/fcp_sullivan_koski_table1_overlap_20261201.json](../results/fcp_sullivan_koski_table1_overlap_20261201.json).
+
+Across the eight, equal-species mean white-only herbarium accession fraction is 0.273801 and mean FCP photographic white-label fraction is 0.768948. FCP has the higher raw fraction in all eight. These are intentionally unmatched descriptive summaries, not accuracy estimates: the herbarium records span 1895–2019 in North America, while the FCP register is a different global photographic sampling frame. Collector text descriptions and flower-region colour labels are not interchangeable. The original study groups mixed and pigmented accessions as pigmentation present; an individual photograph cannot be assumed to represent the full population or accession. The comparison cannot identify a biological frequency change, classification bias magnitude, or heritability. The eight species were selected for known polymorphism in the external study, not a random sample of the FCP register.
+
+## Stage 2: source intake and schema check
+
+Acquire the named original workbook and R code from the Dryad API or the institutionally identified Zenodo mirror; check source identity, checksums when available, file format, and workbook/code schema. Archive exact source bytes and source hashes as a workflow artifact when acquisition succeeds. If both public routes fail, record that explicitly. No row-level values, locations or empirical association are assumed before opening the files.
+
+## Stage 3: comparison design, conditional on usable source schema
+
+Use record-level geographic coordinates, observation year/month, and original colour descriptions or scores only where supported by the deposited data and code. First audit overlap of dates, geographic support and observation definitions. If a sufficient common sample exists, use the same climate raster, climate units, covariate design and species weights for both sources, with pre-specified geographic/seasonal support restriction and explicit inclusion ledger. Primary directional comparison concerns the white-only versus pigmentation-recorded distinction, with mixed accessions separately described; this is not one-to-one specimen/image label accuracy. Keep photo-based white pixel fraction as a separate response. Report the eight-species limit, uncertainty and unestimable taxa, without attempting to rescue results via threshold or synonym searches informed by outcomes. If matched support is sparse, report the constraint rather than claiming independent replication. The original 2021 temporal model and FCP spatial climatic association are distinct estimands.
+
+No manuscript conclusion upgraded until the external records are acquired and their comparison is actually performed. No observer-split tests.
