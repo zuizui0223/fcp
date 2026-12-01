@@ -1,0 +1,171 @@
+{
+  "run_id": 46594553004,
+  "job_id": 142460323006,
+  "head_sha": "5720bb279cd021726ac149a143ab12954dfc130a",
+  "artifact_id": 15459789149,
+  "artifact_digest": "sha256:3069546d29e4a14893cca4a88bba7f73bab4c97fd7b07274a173d02f129aefb2",
+  "receipt_source": "Successful original-source workflow job log; original photo and WorldClim bytes authenticated by workflow; output ZIP digest from provider metadata, not independently downloaded here",
+  "source_photos": 447500,
+  "source_taxa": 4475,
+  "source_classified": 227107,
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "climate_scaling": {
+    "columns": [
+      "BIO1",
+      "BIO5",
+      "BIO12",
+      "BIO14",
+      "BIO4",
+      "BIO15"
+    ],
+    "mean": [
+      12.577590749858636,
+      27.245765121942785,
+      6.700492877319493,
+      3.1615314159296326,
+      6.329412805127662,
+      3.605520216313567
+    ],
+    "sd": [
+      6.061166974482265,
+      5.279546764748251,
+      0.5671753802676377,
+      1.1851403193177763,
+      0.5358921052028819,
+      0.646884733460127
+    ],
+    "transformation": "BIO12,14,4,15 log1p; all axes standardized on all climate-complete original sampled photographs, not global raster background",
+    "complete_photos": 447446
+  },
+  "bootstrap": 3999,
+  "primary_family": 4,
+  "scope": "Exploratory within-species association of leave-one-out photographic colour unusualness with thermal and moisture distance from centroid of all original sampled climate-complete photo locations, including unclassified photos. Margins standardized on each species' full reference. Jointly adjusted margins, six directional climate normals, broad XYZ geography, geographic centrality and calendar month. Species equal means; genus bootstrap family4. No outcome-variation gate; repeated5 descriptive. Photographic sampled climate centroid is not a true niche optimum or geographic range boundary. Colour unusualness is measured against the same classified records; no genetic morph rarity, selection or fitness inference, no observer split.",
+  "status_counts": {
+    "estimable": 3565,
+    "insufficient_matched_photos": 542,
+    "insufficient_unique_margin_support": 368
+  },
+  "primary": {
+    "status": "estimable",
+    "n": 3565,
+    "genera": 1323,
+    "matched_photos": 197406,
+    "environment_reference_photos": 356457,
+    "effects": {
+      "categorical_thermal": {
+        "mean_per_reference_margin_sd": 0.0006291181615331302,
+        "median": 0,
+        "positive_fraction": 0.4622720897615708,
+        "genus_ci95": [
+          -0.001490820201305186,
+          0.0027247374361790387
+        ],
+        "bonferroni4_approx95": [
+          -0.0021299579643849344,
+          0.00322061163467554
+        ]
+      },
+      "categorical_moisture": {
+        "mean_per_reference_margin_sd": 0.0013937065496618677,
+        "median": 0,
+        "positive_fraction": 0.46395511921458626,
+        "genus_ci95": [
+          -0.0007292308952301023,
+          0.003538820581332411
+        ],
+        "bonferroni4_approx95": [
+          -0.0013511078208839917,
+          0.004266233053120245
+        ]
+      },
+      "continuous_thermal": {
+        "mean_per_reference_margin_sd": -0.00011826300323942562,
+        "median": -0.0005893492362738626,
+        "positive_fraction": 0.48695652173913045,
+        "genus_ci95": [
+          -0.0013071288070544585,
+          0.0010559412025967867
+        ],
+        "bonferroni4_approx95": [
+          -0.0016060766361754206,
+          0.0014688713613390306
+        ]
+      },
+      "continuous_moisture": {
+        "mean_per_reference_margin_sd": 0.000009180880721995784,
+        "median": -0.0006447263307506053,
+        "positive_fraction": 0.4894810659186536,
+        "genus_ci95": [
+          -0.0011732961228769763,
+          0.001236112815306109
+        ],
+        "bonferroni4_approx95": [
+          -0.0015324812361700714,
+          0.0016191878243730228
+        ]
+      }
+    }
+  },
+  "repeated5_descriptive": {
+    "status": "estimable",
+    "n": 1831,
+    "genera": 823,
+    "matched_photos": 93400,
+    "environment_reference_photos": 183076,
+    "effects": {
+      "categorical_thermal": {
+        "mean_per_reference_margin_sd": -0.00016232801357280878,
+        "median": -0.0014201357092732186,
+        "positive_fraction": 0.4898962315674495,
+        "genus_ci95": [
+          -0.003485478923376129,
+          0.0031373983353767277
+        ],
+        "bonferroni4_approx95": [
+          -0.0044638370411540645,
+          0.004028047980816577
+        ]
+      },
+      "categorical_moisture": {
+        "mean_per_reference_margin_sd": 0.0012861667699442005,
+        "median": 0.001020527832213146,
+        "positive_fraction": 0.5073730202075368,
+        "genus_ci95": [
+          -0.001828522914902711,
+          0.0045496610065661625
+        ],
+        "bonferroni4_approx95": [
+          -0.0027619788040431133,
+          0.005608030108393703
+        ]
+      },
+      "continuous_thermal": {
+        "mean_per_reference_margin_sd": -0.0004357328474097669,
+        "median": -0.000944942119339118,
+        "positive_fraction": 0.4844347351174222,
+        "genus_ci95": [
+          -0.0022690729026245584,
+          0.0013646632344211434
+        ],
+        "bonferroni4_approx95": [
+          -0.0027692041660327396,
+          0.0018510003829156645
+        ]
+      },
+      "continuous_moisture": {
+        "mean_per_reference_margin_sd": 0.00003704315485341163,
+        "median": -0.00098123538472416,
+        "positive_fraction": 0.4871654833424358,
+        "genus_ci95": [
+          -0.0018286663840504638,
+          0.0018954874477097553
+        ],
+        "bonferroni4_approx95": [
+          -0.0023598940329073756,
+          0.0024549077613586286
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "run_id": 46636036129,
+  "job_id": 142602658307,
+  "head_sha": "e670c946eda428d1117fa834933a2d5c3c7b71e2",
+  "artifact_id": 15480484435,
+  "artifact_digest": "sha256:5c3cddc1b3cc4748dda9a062d085a91f673a1475209bef13736a8e73059ff44d",
+  "receipt_source": "Successful job log JSON; original photographs, WorldClim archive and prior prediction ledger authenticated in workflow; output ZIP digest from GitHub metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "prior_transfer_artifact": 15462610960,
+  "prior_transfer_sha256": "de0e7d5cdbb10ce993d470564f9d95d1ac1381547cb3daa4e19fbc41f53a38e1",
+  "climate_scaling": {
+    "columns": [
+      "BIO1",
+      "BIO5",
+      "BIO12",
+      "BIO14",
+      "BIO4",
+      "BIO15"
+    ],
+    "mean": [
+      12.577590749858636,
+      27.245765121942785,
+      6.700492877319493,
+      3.1615314159296326,
+      6.329412805127662,
+      3.605520216313567
+    ],
+    "sd": [
+      6.061166974482265,
+      5.279546764748251,
+      0.5671753802676377,
+      1.1851403193177763,
+      0.5358921052028819,
+      0.646884733460127
+    ],
+    "transformation": "BIO12,14,4,15 log1p; all axes standardized on all climate-complete original sampled photographs, not global raster background",
+    "complete_photos": 447446
+  },
+  "prior_training_species_total": 3297,
+  "prior_training_genera": 1229,
+  "min_prior_training_species": 3250,
+  "primary_family": 4,
+  "bootstrap": 3999,
+  "scope": "Post hoc leave-entire-genus-out pooled climate slopes plus within-species training-only geography/season baseline. Four primary paired loss reductions on EXACT earlier 1853 species and 59023 climate-analog test photos. Prior uses other genera across sampled regions, including regions held out for focal species; this is not geographic holdout of the entire flora. Prior coefficients in fixed global climate units, equal species sufficient-statistic weight with residual exposure-dependent information. No test focal-genus outcomes in prior, no observer split or tuning on test. Negative or positive results concern this specific transfer estimator, not absence/presence of all environmental information or causal genetic adaptation.",
+  "primary": {
+    "n": 1853,
+    "genera": 848,
+    "analog_test_photos": 59023,
+    "mean_losses": {
+      "categorical_season": 0.11543523886444385,
+      "categorical_geography": 0.12299852628628319,
+      "categorical_original": 0.1284213204094931,
+      "categorical_pooled": 0.12295867795355658,
+      "continuous_season": 0.06725180983428002,
+      "continuous_geography": 0.07261752554703593,
+      "continuous_original": 0.0773217089115358,
+      "continuous_pooled": 0.07258768135952512
+    },
+    "effects": {
+      "categorical_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": 0.0000398483327266166,
+        "positive_fraction": 0.4991905018888289,
+        "genus_ci95": [
+          0.0000183939002094129,
+          0.0000624199738007898
+        ],
+        "bonferroni4_approx95": [
+          0.000012779470576568539,
+          0.00006827062029676863
+        ]
+      },
+      "categorical_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.007523439089112739,
+        "positive_fraction": 0.32433890987587694,
+        "genus_ci95": [
+          -0.009348529886503813,
+          -0.005784212088547961
+        ],
+        "bonferroni4_approx95": [
+          -0.009899924012100348,
+          -0.005374157726929851
+        ]
+      },
+      "continuous_gain_vs_geography": {
+        "species_equal_mean_loss_reduction": 0.000029844187510827365,
+        "positive_fraction": 0.5472207231516459,
+        "genus_ci95": [
+          0.000011155959879903037,
+          0.00005084501798699398
+        ],
+        "bonferroni4_approx95": [
+          0.000006807886910463181,
+          0.000056320636294618966
+        ]
+      },
+      "continuous_gain_vs_season": {
+        "species_equal_mean_loss_reduction": -0.005335871525245084,
+        "positive_fraction": 0.3005936319481921,
+        "genus_ci95": [
+          -0.0063640928172447875,
+          -0.004397242331642513
+        ],
+        "bonferroni4_approx95": [
+          -0.006632900739571041,
+          -0.004160246657951943
+        ]
+      }
+    }
+  }
+}

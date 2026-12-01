@@ -1,0 +1,106 @@
+{
+  "run_id": 46546970487,
+  "job_id": 142300164018,
+  "head_sha": "54e5d1638d62951798ea69243dac6ba20000fc17",
+  "artifact_id": 15438962932,
+  "artifact_digest": "sha256:61b0759297c5c0b0868a23b4e2a9dfb8f324c9e4fc55d82e498ed5a0239930d6",
+  "receipt_source": "Successful job log JSON; original photo archive authenticated in workflow; output ZIP digest from provider metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "years": [
+    2000,
+    2025
+  ],
+  "radius_km": 25,
+  "cell_degrees": 0.5,
+  "same_year_pairs_excluded": true,
+  "calendar_period_days": 366,
+  "min_stratum_pairs": 5,
+  "min_pairs": 30,
+  "min_photos": 10,
+  "min_resid_sd_days": 7,
+  "bootstrap": 3999,
+  "primary_family": 2,
+  "scope": "Post hoc cross-year seasonal organization of photographic colour: different calendar years within same 0.5-degree cell and 25 km, condition on exact unordered year pair, cell, geographic distance bins, and continuous within-bin log distance. Circular date gap on common leap-year calendar, unit 30 days. Species-equal mean conditional slopes; genus bootstrap, pair instances not independent. No primary colour variation gate; repeated5 panel descriptive. Cross-year associations do not prove recurring year-specific phenological trajectories, individual flowering times, biological morphs, or reproductive isolation. Same source as within-year analysis, no observer split.",
+  "status_counts": {
+    "insufficient_local_pairs": 4254,
+    "estimable": 213,
+    "insufficient_unique_date_variation": 8
+  },
+  "primary": {
+    "status": "estimable",
+    "n": 213,
+    "genera": 165,
+    "pair_instances_not_independent": 29157,
+    "participating_photos": 5727,
+    "median_species_pairs": 77,
+    "median_residual_day_sd": 20.767672230245594,
+    "effects": {
+      "categorical": {
+        "species_equal_mean_per30days": 0.00308221510829229,
+        "median_per30days": 0,
+        "fraction_positive": 0.36619718309859156,
+        "genus_ci95": [
+          -0.009748298455431074,
+          0.01678786855966696
+        ],
+        "bonferroni2_approx95": [
+          -0.011810824537262562,
+          0.01902393848922558
+        ]
+      },
+      "continuous": {
+        "species_equal_mean_per30days": 0.00582110142925514,
+        "median_per30days": 0.0012747972469401678,
+        "fraction_positive": 0.539906103286385,
+        "genus_ci95": [
+          0.0000629241863090057,
+          0.012004360613924637
+        ],
+        "bonferroni2_approx95": [
+          -0.0008396579515439308,
+          0.013101530678398617
+        ]
+      }
+    }
+  },
+  "repeated5_descriptive": {
+    "status": "estimable",
+    "n": 91,
+    "genera": 73,
+    "pair_instances_not_independent": 12986,
+    "participating_photos": 2350,
+    "median_species_pairs": 76,
+    "median_residual_day_sd": 22.54300975247259,
+    "effects": {
+      "categorical": {
+        "species_equal_mean_per30days": 0.011288503361498005,
+        "median_per30days": -0.00025037846177362026,
+        "fraction_positive": 0.4945054945054945,
+        "genus_ci95": [
+          -0.01098170957731263,
+          0.034226165204299365
+        ],
+        "bonferroni2_approx95": [
+          -0.014481546009892085,
+          0.038227485810119956
+        ]
+      },
+      "continuous": {
+        "species_equal_mean_per30days": 0.008447318126780545,
+        "median_per30days": 0.0019965144285344714,
+        "fraction_positive": 0.5494505494505495,
+        "genus_ci95": [
+          -0.0009628768563381424,
+          0.01855096681680279
+        ],
+        "bonferroni2_approx95": [
+          -0.0021855138248708514,
+          0.02054422727600546
+        ]
+      }
+    }
+  }
+}

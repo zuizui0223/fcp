@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="784" viewBox="0 0 1120 784" role="img" aria-labelledby="title desc"><title id="title">Climate and geographic colour organization</title><desc id="desc">Four forest plots showing family-adjusted intervals for thermal and moisture climate partition, pairwise climate distances, and additive spatial contrasts. Values multiplied by 100; categorical values are percentage points, continuous values are scaled dissimilarity units.</desc><rect width="1120" height="784" fill="#FFFFFF"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#202A33">Climate associations with geographic colour organization</text>
+<text x="20" y="54" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#59636C">T = thermal; M = moisture. Points: estimates; bars: within-family adjusted 95% intervals.</text>
+<text x="20" y="97" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">a</text>
+<text x="50" y="97" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Climate partition (PGLS)</text>
+<text x="50" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">780 species · 455 genera · family of 8</text>
+<line x1="245" y1="140" x2="245" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="245" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-3</text>
+<line x1="298.0909090909091" y1="140" x2="298.0909090909091" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="298.0909090909091" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-2</text>
+<line x1="351.1818181818182" y1="140" x2="351.1818181818182" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="351.1818181818182" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-1</text>
+<line x1="404.27272727272725" y1="140" x2="404.27272727272725" y2="396" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="404.27272727272725" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0</text>
+<line x1="457.3636363636364" y1="140" x2="457.3636363636364" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="457.3636363636364" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1</text>
+<line x1="510.45454545454544" y1="140" x2="510.45454545454544" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="510.45454545454544" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">2</text>
+<line x1="245" y1="396" x2="537" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="26" y="164.6875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour 50 km · T</text>
+<line x1="367.40973535460734" y1="159.6875" x2="520.8305792212183" y2="159.6875" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="367.40973535460734" y1="155.6875" x2="367.40973535460734" y2="163.6875" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="520.8305792212183" y1="155.6875" x2="520.8305792212183" y2="163.6875" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="444.1201572879128" cy="159.6875" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="196.0625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour 50 km · M</text>
+<line x1="253.3572417043948" y1="191.0625" x2="420.92379535369344" y2="191.0625" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="253.3572417043948" y1="187.0625" x2="253.3572417043948" y2="195.0625" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="420.92379535369344" y1="187.0625" x2="420.92379535369344" y2="195.0625" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="337.14051852904413" cy="191.0625" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="227.4375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour 250 km · T</text>
+<line x1="425.4134234584892" y1="222.4375" x2="515.7766614202608" y2="222.4375" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="425.4134234584892" y1="218.4375" x2="425.4134234584892" y2="226.4375" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="515.7766614202608" y1="218.4375" x2="515.7766614202608" y2="226.4375" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="470.595042439375" cy="222.4375" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="258.8125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour 250 km · M</text>
+<line x1="331.894803617933" y1="253.8125" x2="425.23572377416576" y2="253.8125" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="331.894803617933" y1="249.8125" x2="331.894803617933" y2="257.8125" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="425.23572377416576" y1="249.8125" x2="425.23572377416576" y2="257.8125" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="378.5652636960494" cy="253.8125" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="290.1875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour 50 km · T</text>
+<line x1="376.6890926135031" y1="285.1875" x2="450.3916812690409" y2="285.1875" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="376.6890926135031" y1="281.1875" x2="376.6890926135031" y2="289.1875" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="450.3916812690409" y1="281.1875" x2="450.3916812690409" y2="289.1875" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="413.540386941272" cy="285.1875" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="321.5625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour 50 km · M</text>
+<line x1="342.40966561467656" y1="316.5625" x2="422.667642124501" y2="316.5625" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="342.40966561467656" y1="312.5625" x2="342.40966561467656" y2="320.5625" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="422.667642124501" y1="312.5625" x2="422.667642124501" y2="320.5625" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="382.53865386958876" cy="316.5625" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="352.9375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour 250 km · T</text>
+<line x1="398.87502935166157" y1="347.9375" x2="446.3741848354275" y2="347.9375" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="398.87502935166157" y1="343.9375" x2="398.87502935166157" y2="351.9375" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="446.3741848354275" y1="343.9375" x2="446.3741848354275" y2="351.9375" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="422.6246070935445" cy="347.9375" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="384.3125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour 250 km · M</text>
+<line x1="373.61392353946087" y1="379.3125" x2="422.7370707629183" y2="379.3125" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="373.61392353946087" y1="375.3125" x2="373.61392353946087" y2="383.3125" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="422.7370707629183" y1="375.3125" x2="422.7370707629183" y2="383.3125" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="398.1754971511896" cy="379.3125" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="391" y="439" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Coefficient × 100</text>
+<text x="570" y="97" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">b</text>
+<text x="600" y="97" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Within-species climate distance</text>
+<text x="600" y="122" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">2,039 species · 902 genera · family of 6</text>
+<line x1="790" y1="140" x2="790" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="790" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-0.5</text>
+<line x1="889" y1="140" x2="889" y2="396" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="889" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.0</text>
+<line x1="988" y1="140" x2="988" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="988" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.5</text>
+<line x1="1087" y1="140" x2="1087" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="1087" y="418" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1.0</text>
+<line x1="790" y1="396" x2="1087" y2="396" stroke="#DCE1E4" stroke-width="1"/>
+<text x="576" y="169.91666666666666" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour · T</text>
+<line x1="915.4254006111436" y1="164.91666666666666" x2="1027.8557346497826" y2="164.91666666666666" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="915.4254006111436" y1="160.91666666666666" x2="915.4254006111436" y2="168.91666666666666" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="1027.8557346497826" y1="160.91666666666666" x2="1027.8557346497826" y2="168.91666666666666" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="971.5115725871988" cy="164.91666666666666" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="211.75" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour · M</text>
+<line x1="829.1212551221248" y1="206.75" x2="948.2290792502815" y2="206.75" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="829.1212551221248" y1="202.75" x2="829.1212551221248" y2="210.75" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="948.2290792502815" y1="202.75" x2="948.2290792502815" y2="210.75" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="889.2692992587465" cy="206.75" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="253.58333333333331" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">4-colour · T − M</text>
+<line x1="880.5337701438226" y1="248.58333333333331" x2="1060.757347739985" y2="248.58333333333331" stroke="#6F7983" stroke-width="2.5"/>
+<line x1="880.5337701438226" y1="244.58333333333331" x2="880.5337701438226" y2="252.58333333333331" stroke="#6F7983" stroke-width="1.6"/>
+<line x1="1060.757347739985" y1="244.58333333333331" x2="1060.757347739985" y2="252.58333333333331" stroke="#6F7983" stroke-width="1.6"/>
+<circle cx="971.2422733284523" cy="248.58333333333331" r="5.5" fill="#6F7983" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="295.41666666666663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour · T</text>
+<line x1="888.5438996649951" y1="290.41666666666663" x2="953.0557892983832" y2="290.41666666666663" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="888.5438996649951" y1="286.41666666666663" x2="888.5438996649951" y2="294.41666666666663" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="953.0557892983832" y1="286.41666666666663" x2="953.0557892983832" y2="294.41666666666663" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="920.345384194927" cy="290.41666666666663" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="337.25" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour · M</text>
+<line x1="860.8656150211175" y1="332.25" x2="925.5055278408851" y2="332.25" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="860.8656150211175" y1="328.25" x2="860.8656150211175" y2="336.25" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="925.5055278408851" y1="328.25" x2="925.5055278408851" y2="336.25" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="892.7914622354356" cy="332.25" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="379.08333333333337" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">9-colour · T − M</text>
+<line x1="868.1505418950218" y1="374.08333333333337" x2="966.835803224351" y2="374.08333333333337" stroke="#6F7983" stroke-width="2.5"/>
+<line x1="868.1505418950218" y1="370.08333333333337" x2="868.1505418950218" y2="378.08333333333337" stroke="#6F7983" stroke-width="1.6"/>
+<line x1="966.835803224351" y1="370.08333333333337" x2="966.835803224351" y2="378.08333333333337" stroke="#6F7983" stroke-width="1.6"/>
+<circle cx="916.5539219594914" cy="374.08333333333337" r="5.5" fill="#6F7983" stroke="#FFFFFF" stroke-width="1"/>
+<text x="938.5" y="439" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Coefficient × 100</text>
+<text x="20" y="485" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">c</text>
+<text x="50" y="485" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Four-category spatial contrast</text>
+<text x="50" y="510" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">1,640 species · 250 km · family of 8</text>
+<line x1="258.44444444444446" y1="528" x2="258.44444444444446" y2="700" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="258.44444444444446" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.0</text>
+<line x1="319" y1="528" x2="319" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="319" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.5</text>
+<line x1="379.55555555555554" y1="528" x2="379.55555555555554" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="379.55555555555554" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1.0</text>
+<line x1="440.1111111111111" y1="528" x2="440.1111111111111" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="440.1111111111111" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1.5</text>
+<line x1="500.6666666666667" y1="528" x2="500.6666666666667" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="500.6666666666667" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">2.0</text>
+<line x1="210" y1="700" x2="537" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="26" y="557.875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Observed</text>
+<line x1="409.296471822852" y1="552.875" x2="521.1835541771263" y2="552.875" stroke="#202A33" stroke-width="2.5"/>
+<line x1="409.296471822852" y1="548.875" x2="409.296471822852" y2="556.875" stroke="#202A33" stroke-width="1.6"/>
+<line x1="521.1835541771263" y1="548.875" x2="521.1835541771263" y2="556.875" stroke="#202A33" stroke-width="1.6"/>
+<circle cx="465.4965142152979" cy="552.875" r="5.5" fill="#202A33" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="599.625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Thermal</text>
+<line x1="260.09983359074465" y1="594.625" x2="315.36638822522184" y2="594.625" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="260.09983359074465" y1="590.625" x2="260.09983359074465" y2="598.625" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="315.36638822522184" y1="590.625" x2="315.36638822522184" y2="598.625" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="287.7966971379837" cy="594.625" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="641.375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Moisture</text>
+<line x1="229.03403154499938" y1="636.375" x2="284.16717338287407" y2="636.375" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="229.03403154499938" y1="632.375" x2="229.03403154499938" y2="640.375" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="284.16717338287407" y1="632.375" x2="284.16717338287407" y2="640.375" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="256.42320983609363" cy="636.375" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="683.125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Remaining</text>
+<line x1="370.15098700260853" y1="678.125" x2="504.4790436491946" y2="678.125" stroke="#6F7983" stroke-width="2.5"/>
+<line x1="370.15098700260853" y1="674.125" x2="370.15098700260853" y2="682.125" stroke="#6F7983" stroke-width="1.6"/>
+<line x1="504.4790436491946" y1="674.125" x2="504.4790436491946" y2="682.125" stroke="#6F7983" stroke-width="1.6"/>
+<circle cx="438.16549613010955" cy="678.125" r="5.5" fill="#6F7983" stroke="#FFFFFF" stroke-width="1"/>
+<text x="373.5" y="743" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Difference (percentage points)</text>
+<text x="570" y="485" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">d</text>
+<text x="600" y="485" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Nine-palette spatial contrast</text>
+<text x="600" y="510" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Same 1,640 species · 250 km · family of 8</text>
+<line x1="798.4705882352941" y1="528" x2="798.4705882352941" y2="700" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="798.4705882352941" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.0</text>
+<line x1="894.6470588235294" y1="528" x2="894.6470588235294" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="894.6470588235294" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0.5</text>
+<line x1="990.8235294117648" y1="528" x2="990.8235294117648" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="990.8235294117648" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1.0</text>
+<line x1="1087" y1="528" x2="1087" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="1087" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">1.5</text>
+<line x1="760" y1="700" x2="1087" y2="700" stroke="#DCE1E4" stroke-width="1"/>
+<text x="576" y="557.875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Observed</text>
+<line x1="960.7595852567446" y1="552.875" x2="1055.2220589794395" y2="552.875" stroke="#202A33" stroke-width="2.5"/>
+<line x1="960.7595852567446" y1="548.875" x2="960.7595852567446" y2="556.875" stroke="#202A33" stroke-width="1.6"/>
+<line x1="1055.2220589794395" y1="548.875" x2="1055.2220589794395" y2="556.875" stroke="#202A33" stroke-width="1.6"/>
+<circle cx="1007.1957236724783" cy="552.875" r="5.5" fill="#202A33" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="599.625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Thermal</text>
+<line x1="789.6960495137015" y1="594.625" x2="839.9482158725963" y2="594.625" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="789.6960495137015" y1="590.625" x2="789.6960495137015" y2="598.625" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="839.9482158725963" y1="590.625" x2="839.9482158725963" y2="598.625" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="814.0660567595278" cy="594.625" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="641.375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Moisture</text>
+<line x1="771.7065020018534" y1="636.375" x2="818.4138257028429" y2="636.375" stroke="#347EA4" stroke-width="2.5"/>
+<line x1="771.7065020018534" y1="632.375" x2="771.7065020018534" y2="640.375" stroke="#347EA4" stroke-width="1.6"/>
+<line x1="818.4138257028429" y1="632.375" x2="818.4138257028429" y2="640.375" stroke="#347EA4" stroke-width="1.6"/>
+<circle cx="795.270718791612" cy="636.375" r="5.5" fill="#347EA4" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="683.125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Remaining</text>
+<line x1="940.3880784602412" y1="678.125" x2="1051.0862023414559" y2="678.125" stroke="#6F7983" stroke-width="2.5"/>
+<line x1="940.3880784602412" y1="674.125" x2="940.3880784602412" y2="682.125" stroke="#6F7983" stroke-width="1.6"/>
+<line x1="1051.0862023414559" y1="674.125" x2="1051.0862023414559" y2="682.125" stroke="#6F7983" stroke-width="1.6"/>
+<circle cx="994.8001245919268" cy="678.125" r="5.5" fill="#6F7983" stroke="#FFFFFF" stroke-width="1"/>
+<text x="923.5" y="743" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Hellinger dissimilarity difference × 100</text>
+<text x="20" y="777" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#59636C">Panels c–d: signed fitted components and remainder; not a causal or variance decomposition.</text>
+</svg>

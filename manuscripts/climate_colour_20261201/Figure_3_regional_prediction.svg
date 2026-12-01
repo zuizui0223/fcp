@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="861" viewBox="0 0 1120 861" role="img" aria-labelledby="title desc"><title id="title">Regional prediction with species-specific and shared climate slopes</title><desc id="desc">Same 1853 species and 59023 climate-analog test photographs. Means and paired gain intervals are shown, including magnified shared climate increment relative to the geography baseline.</desc><rect width="1120" height="861" fill="#FFFFFF"/>
+<text x="20" y="30" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#202A33">Predicting colour in geographically held-out regions</text>
+<text x="20" y="54" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#59636C">1,853 species · 848 genera · 59,023 climate-analog photographs · 250-km focal-species buffer</text>
+<text x="20" y="97" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">a</text>
+<text x="50" y="97" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Four-category loss</text>
+<text x="50" y="121" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Lower loss is better · species-equal means</text>
+<line x1="285" y1="138" x2="285" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="285" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.110</text>
+<line x1="376.49999999999994" y1="138" x2="376.49999999999994" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="376.49999999999994" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.120</text>
+<line x1="468" y1="138" x2="468" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="468" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.130</text>
+<line x1="285" y1="258" x2="468" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="24" y="158" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Season only</text>
+<circle cx="334.7324356096612" cy="153" r="5.5" fill="#6F7983"/>
+<text x="546" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.115435</text>
+<text x="24" y="188" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Season + geography</text>
+<circle cx="403.93651551949114" cy="183" r="5.5" fill="#6F7983"/>
+<text x="546" y="188" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.122999</text>
+<text x="24" y="218" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Species-specific climate</text>
+<circle cx="453.5550817468619" cy="213" r="5.5" fill="#BC642A"/>
+<text x="546" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.128421</text>
+<text x="24" y="248" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Other-genus shared climate</text>
+<circle cx="403.5719032750427" cy="243" r="5.5" fill="#287D75"/>
+<text x="546" y="248" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.122959</text>
+<text x="570" y="97" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">b</text>
+<text x="600" y="97" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Nine-palette loss</text>
+<text x="600" y="121" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Lower loss is better · species-equal means</text>
+<line x1="835" y1="138" x2="835" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="835" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.065</text>
+<line x1="896" y1="138" x2="896" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="896" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.070</text>
+<line x1="957" y1="138" x2="957" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="957" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.075</text>
+<line x1="1018" y1="138" x2="1018" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="1018" y="281" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#59636C">0.080</text>
+<line x1="835" y1="258" x2="1018" y2="258" stroke="#DCE1E4" stroke-width="1"/>
+<text x="574" y="158" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Season only</text>
+<circle cx="862.4720799782161" cy="153" r="5.5" fill="#6F7983"/>
+<text x="1096" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.067252</text>
+<text x="574" y="188" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Season + geography</text>
+<circle cx="927.9338116738384" cy="183" r="5.5" fill="#6F7983"/>
+<text x="1096" y="188" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.072618</text>
+<text x="574" y="218" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Species-specific climate</text>
+<circle cx="985.3248487207367" cy="213" r="5.5" fill="#BC642A"/>
+<text x="1096" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.077322</text>
+<text x="574" y="248" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#202A33">Other-genus shared climate</text>
+<circle cx="927.5697125862064" cy="243" r="5.5" fill="#287D75"/>
+<text x="1096" y="248" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="end" fill="#202A33">0.072588</text>
+<text x="20" y="320" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">c</text>
+<text x="50" y="320" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Four-category paired gains</text>
+<text x="50" y="345" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Reference loss − climate-model loss</text>
+<line x1="293.63157894736844" y1="363" x2="293.63157894736844" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="293.63157894736844" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-15</text>
+<line x1="365.2105263157895" y1="363" x2="365.2105263157895" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="365.2105263157895" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-10</text>
+<line x1="436.7894736842105" y1="363" x2="436.7894736842105" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="436.7894736842105" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-5</text>
+<line x1="508.36842105263156" y1="363" x2="508.36842105263156" y2="525" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="508.36842105263156" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0</text>
+<line x1="265" y1="525" x2="537" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="26" y="391.625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Species-specific · geo</text>
+<line x1="405.99650954609297" y1="386.625" x2="456.77678276599084" y2="386.625" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="405.99650954609297" y1="382.625" x2="405.99650954609297" y2="390.625" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="456.77678276599084" y1="382.625" x2="456.77678276599084" y2="390.625" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="430.73684202562663" cy="386.625" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="430.875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Species-specific · season</text>
+<line x1="285.86408762350203" y1="425.875" x2="357.3676075060948" y2="425.875" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="285.86408762350203" y1="421.875" x2="285.86408762350203" y2="429.875" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="357.3676075060948" y1="421.875" x2="357.3676075060948" y2="429.875" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="322.4624115656105" cy="425.875" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="470.125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared · geo</text>
+<line x1="508.5513692629909" y1="465.125" x2="509.34576888003795" y2="465.125" stroke="#287D75" stroke-width="2.5"/>
+<line x1="508.5513692629909" y1="461.125" x2="508.5513692629909" y2="469.125" stroke="#287D75" stroke-width="1.6"/>
+<line x1="509.34576888003795" y1="461.125" x2="509.34576888003795" y2="469.125" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="508.93888139482317" cy="465.125" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="26" y="509.375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared · season</text>
+<line x1="366.64319308993186" y1="504.375" x2="431.4331104355306" y2="504.375" stroke="#287D75" stroke-width="2.5"/>
+<line x1="366.64319308993186" y1="500.375" x2="366.64319308993186" y2="508.375" stroke="#287D75" stroke-width="1.6"/>
+<line x1="431.4331104355306" y1="500.375" x2="431.4331104355306" y2="508.375" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="400.6644509348071" cy="504.375" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="401" y="568" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Loss reduction × 1,000</text>
+<text x="570" y="320" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">d</text>
+<text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Nine-palette paired gains</text>
+<text x="600" y="345" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Reference loss − climate-model loss</text>
+<line x1="871.2758620689655" y1="363" x2="871.2758620689655" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="871.2758620689655" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-10</text>
+<line x1="965.0689655172414" y1="363" x2="965.0689655172414" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="965.0689655172414" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">-5</text>
+<line x1="1058.8620689655172" y1="363" x2="1058.8620689655172" y2="525" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="1058.8620689655172" y="547" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0</text>
+<line x1="815" y1="525" x2="1087" y2="525" stroke="#DCE1E4" stroke-width="1"/>
+<text x="576" y="391.625" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Species-specific · geo</text>
+<line x1="953.988459197652" y1="386.625" x2="987.0544103884675" y2="386.625" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="953.988459197652" y1="382.625" x2="953.988459197652" y2="390.625" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="987.0544103884675" y1="382.625" x2="987.0544103884675" y2="390.625" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="970.6180775762786" cy="386.625" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="430.875" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Species-specific · season</text>
+<line x1="841.972493148739" y1="425.875" x2="897.0340008780197" y2="425.875" stroke="#BC642A" stroke-width="2.5"/>
+<line x1="841.972493148739" y1="421.875" x2="841.972493148739" y2="429.875" stroke="#BC642A" stroke-width="1.6"/>
+<line x1="897.0340008780197" y1="421.875" x2="897.0340008780197" y2="429.875" stroke="#BC642A" stroke-width="1.6"/>
+<circle cx="869.9646517921677" cy="425.875" r="5.5" fill="#BC642A" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="470.125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared · geo</text>
+<line x1="1058.9897755337688" y1="465.125" x2="1059.918566418768" y2="465.125" stroke="#287D75" stroke-width="2.5"/>
+<line x1="1058.9897755337688" y1="461.125" x2="1058.9897755337688" y2="469.125" stroke="#287D75" stroke-width="1.6"/>
+<line x1="1059.918566418768" y1="461.125" x2="1059.918566418768" y2="469.125" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="1059.4219047588238" cy="465.125" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="576" y="509.375" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared · season</text>
+<line x1="934.4379999197708" y1="504.375" x2="980.8215799335911" y2="504.375" stroke="#287D75" stroke-width="2.5"/>
+<line x1="934.4379999197708" y1="500.375" x2="934.4379999197708" y2="508.375" stroke="#287D75" stroke-width="1.6"/>
+<line x1="980.8215799335911" y1="500.375" x2="980.8215799335911" y2="508.375" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="958.7684789747129" cy="504.375" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="951" y="568" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Loss reduction × 1,000</text>
+<text x="20" y="618" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">e</text>
+<text x="50" y="618" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Magnified shared increment</text>
+<text x="50" y="643" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Four-category · relative to geography</text>
+<line x1="241.88888888888889" y1="661" x2="241.88888888888889" y2="733" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="241.88888888888889" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0</text>
+<line x1="315.66666666666663" y1="661" x2="315.66666666666663" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="315.66666666666663" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">20</text>
+<line x1="389.44444444444446" y1="661" x2="389.44444444444446" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="389.44444444444446" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">40</text>
+<line x1="463.22222222222223" y1="661" x2="463.22222222222223" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="463.22222222222223" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">60</text>
+<line x1="537" y1="661" x2="537" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="537" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">80</text>
+<line x1="205" y1="733" x2="537" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="26" y="703.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared climate</text>
+<line x1="289.03093590467506" y1="698.5" x2="493.73162153919094" y2="698.5" stroke="#287D75" stroke-width="2.5"/>
+<line x1="289.03093590467506" y1="694.5" x2="289.03093590467506" y2="702.5" stroke="#287D75" stroke-width="1.6"/>
+<line x1="493.73162153919094" y1="694.5" x2="493.73162153919094" y2="702.5" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="388.88496072485236" cy="698.5" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="371" y="776" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Loss reduction × 1,000,000</text>
+<text x="570" y="618" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#202A33">f</text>
+<text x="600" y="618" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#202A33">Magnified shared increment</text>
+<text x="600" y="643" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Nine-palette · relative to geography</text>
+<line x1="791.8888888888889" y1="661" x2="791.8888888888889" y2="733" stroke="#59636C" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="791.8888888888889" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">0</text>
+<line x1="865.6666666666666" y1="661" x2="865.6666666666666" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="865.6666666666666" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">20</text>
+<line x1="939.4444444444445" y1="661" x2="939.4444444444445" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="939.4444444444445" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">40</text>
+<line x1="1013.2222222222222" y1="661" x2="1013.2222222222222" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="1013.2222222222222" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">60</text>
+<line x1="1087" y1="661" x2="1087" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="1087" y="755" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#59636C">80</text>
+<line x1="755" y1="733" x2="1087" y2="733" stroke="#DCE1E4" stroke-width="1"/>
+<text x="576" y="703.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#202A33">Shared climate</text>
+<line x1="817.0024272697086" y1="698.5" x2="999.649458331261" y2="698.5" stroke="#287D75" stroke-width="2.5"/>
+<line x1="817.0024272697086" y1="694.5" x2="817.0024272697086" y2="702.5" stroke="#287D75" stroke-width="1.6"/>
+<line x1="999.649458331261" y1="694.5" x2="999.649458331261" y2="702.5" stroke="#287D75" stroke-width="1.6"/>
+<circle cx="901.9807805954965" cy="698.5" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="921" y="776" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#59636C">Loss reduction × 1,000,000</text>
+<text x="20" y="815" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Panels c–f: approximate four-comparison family intervals within each fitted model analysis.</text>
+<text x="20" y="840" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#59636C">Positive gains indicate lower loss. Shared slopes omit the focal genus; uncertainty is conditional on fitted priors.</text>
+</svg>
