@@ -1,0 +1,72 @@
+{
+  "run_id": 46542259090,
+  "job_id": 142283718463,
+  "head_sha": "c7aa308d10ad6f412ed663ef66a4c798096eb3b6",
+  "artifact_id": 15436189120,
+  "artifact_digest": "sha256:3151d54e5405fc0ce55682cc70e8de358811ab722916b4772da0fadb69979660",
+  "receipt_source": "Successful job log JSON; source photo archive authenticated in workflow; output ZIP digest from provider metadata",
+  "source_taxa": 4475,
+  "source_photos": 447500,
+  "source_classified": 227107,
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "years": [
+    2000,
+    2025
+  ],
+  "radius_km": 25,
+  "cell_degrees": 0.5,
+  "min_stratum_pairs": 5,
+  "min_pairs": 30,
+  "min_photos": 10,
+  "min_resid_sd_days": 7,
+  "bootstrap": 3999,
+  "primary_family": 2,
+  "scope": "Exploratory within-species temporal sorting of photographic colour in the same 0.5-degree cell and calendar year, <=25 km, conditional on cell-year-distance bins and continuous log distance. Actual elapsed observation dates, not individual flowering phenology or onset/duration. Exclude pairs from the same known observation, no observer split. Species-equal mean of colour-dissimilarity slopes per 30 days, genus bootstrap; pair instances not independent. No outcome variation gate in primary, repeated5 subset descriptive; both share source. Calendar-year boundary and residual local geography, flower age, sampling/organ variation can affect results. Not realized reproductive isolation or inherited morphs.",
+  "status_counts": {
+    "insufficient_local_pairs": 4389,
+    "estimable": 83,
+    "insufficient_unique_date_variation": 3
+  },
+  "primary": {
+    "status": "estimable",
+    "n": 83,
+    "genera": 70,
+    "pair_instances_not_independent": 5855,
+    "participating_photos": 1847,
+    "median_species_pairs": 53,
+    "median_residual_day_sd": 18.41033891284085,
+    "effects": {
+      "categorical": {
+        "species_equal_mean_per30days": 0.01443097126397001,
+        "median_per30days": 0,
+        "fraction_positive": 0.3493975903614458,
+        "genus_ci95": [
+          -0.015252312361047526,
+          0.05215118246529289
+        ],
+        "bonferroni2_approx95": [
+          -0.01887657636156561,
+          0.05768130681725862
+        ]
+      },
+      "continuous": {
+        "species_equal_mean_per30days": 0.007134607200770386,
+        "median_per30days": -0.00044552820617278056,
+        "fraction_positive": 0.4939759036144578,
+        "genus_ci95": [
+          -0.00589634273963253,
+          0.023320869553781723
+        ],
+        "bonferroni2_approx95": [
+          -0.007832878203291885,
+          0.02558589625859777
+        ]
+      }
+    }
+  },
+  "repeated5_descriptive": {
+    "status": "insufficient_species",
+    "n": 35,
+    "genera": 28
+  }
+}
