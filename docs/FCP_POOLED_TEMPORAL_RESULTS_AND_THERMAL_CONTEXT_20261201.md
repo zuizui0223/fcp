@@ -1,0 +1,9 @@
+# Pooled temporal response and thermal context (1 December 2026)
+
+## Completed temporal analysis
+Run 46452536502 / job 141966622497 succeeded with exact frozen photo and NOAA source. Receipt: results/fcp4475_pooled_interannual_temperature_verified_20261201.json. 199575 climate-complete photos, 34691 photos in repeated cell-month units, 27383 photos in informative species (1252 species, 653 genera, 22084 units, 104 spatial blocks). Information-effective species 255.57; top ten species information share .1081. Previous strict 58 species reproduced. Common pooled slope is not equal to the mean of individually fitted slopes.
+
+White label .007187 per C, genus family2 interval [-.003300,.018076], two-way family2 interval [-.000913,.015287]. White palette .005020, genus family2 [-.002330,.012721], two-way family2 [-.001030,.011071]. Both positive point estimates, both unresolved. Do not infer absence of plasticity or a genetic cause for the spatial signal. The temporal question is closed on this design rather than repeatedly relaxing inferential criteria.
+
+## New ecological comparison
+Use the frozen NOAA snapshot and 199575 complete photo records. Aggregate by species, 0.5-degree cell, calendar month and year. Fixed operational 15 C knot in preceding month's 1981–2010 climatology; compare below/above slopes on identical species with >=30 units, >=8 units and >=3 cells each side, >=10 residual df and both unique hinge SDs >=.3 C after nuisance and opposite arm. Adjust species-specific calendar month, year, broad XYZ geography and actual preceding-month anomaly. Equal-species mean of slopes, six genus-bootstrap family intervals (cold, warm, paired difference for each of two white outcomes). No inference of a 15 C physiological threshold, not an estimated optimum, no selection/causation/genetic inference. Results pending. No observer division, original manuscript unchanged.
