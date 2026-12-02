@@ -1,0 +1,246 @@
+{
+  "run_id": 46842191256,
+  "job_id": 143325335924,
+  "head_sha": "930bd0db5b477a2bf0f195ced2ceb5e2f87ad2da",
+  "artifact_id": 15585342740,
+  "artifact_digest": "sha256:963d8f14da7e05f5f9ce39adc26592b97e909e5c497a63db95f2e995805f6a25",
+  "source_scores_frozen_commits": [
+    "eedbbd84993f8ba8ac9db6470b4705992df3122e",
+    "3cc3327891ef7d90a701682ff4606954737f4d4d"
+  ],
+  "receipt_source": "Successful workflow comparison log; both intake archives, image and contact-sheet hashes, original keys and frozen scores authenticated; original 32 counts reproduced; output ZIP digest from provider metadata.",
+  "stage": "complete fixed singleton queue, single-AI descriptive review",
+  "source_form_sha256": "ea3d4a5f63b435e959185806841cee8beaa059784993f9794894c2057b16f127",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "key_zip_sha256": "9b12c0873f77113c70b3255e4eb8c8452a1b0d7f74e80d747f90a8577fee6aee",
+  "prior_32_reconstructed": true,
+  "first_intake": {
+    "intake_sha256": "2a0a0f68968270f60a077371d577255ff19e3a8a83bf12d5bf0748e034e530e3",
+    "score_sha256": "0f4ef34f9340b81bdafbe1c7ee785e7f0e92b4c7be0ca3279229f0dd8ca24e14",
+    "source_intake_run": 46836949765,
+    "source_intake_status": {
+      "license_not_eligible": 26,
+      "image_acquired": 6
+    }
+  },
+  "remaining_intake": {
+    "intake_sha256": "c309fa15806b439b60c8004fef61f674924125478468153140dad1f52a7bec92",
+    "score_sha256": "a0de34bff006fca98bd77b25d40c1855d96f3d91a1b8ec1c3edb812cbf8406af",
+    "source_intake_run": 46841674203,
+    "source_intake_status": {
+      "license_not_eligible": 82,
+      "image_acquired": 13,
+      "image_unavailable": 1
+    }
+  },
+  "first_32": {
+    "slots": 32,
+    "images_acquired": 6,
+    "readable": 3,
+    "by_source_classifiability": {
+      "classified": {
+        "slots": 19,
+        "image_acquired": 4,
+        "not_reviewed_license": 15,
+        "not_reviewed_unavailable": 0,
+        "unresolved_organ": 2,
+        "readable": 2,
+        "colour_agreement": 1,
+        "colour_disagreement": 1
+      },
+      "unclassified": {
+        "slots": 13,
+        "image_acquired": 2,
+        "not_reviewed_license": 11,
+        "not_reviewed_unavailable": 0,
+        "unresolved_organ": 1,
+        "readable": 1,
+        "colour_agreement": 0,
+        "colour_disagreement": 0
+      }
+    },
+    "original_vs_ai_colour_counts": {
+      "white": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "yellow_orange": {
+        "white": 1,
+        "yellow_orange": 1,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "red_pink": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "blue_purple": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      }
+    },
+    "visually_readable_unclassified_colour_counts": {
+      "white": 1
+    },
+    "source_white_ai_nonwhite": 0,
+    "source_nonwhite_ai_white": 1,
+    "image_status_counts": {
+      "license_not_eligible": 26,
+      "image_acquired": 6
+    },
+    "licence_counts": {
+      "cc-by-nc": 26,
+      "cc0": 2,
+      "cc-by": 4
+    }
+  },
+  "remaining_96": {
+    "slots": 96,
+    "images_acquired": 13,
+    "readable": 4,
+    "by_source_classifiability": {
+      "classified": {
+        "slots": 45,
+        "image_acquired": 5,
+        "not_reviewed_license": 40,
+        "not_reviewed_unavailable": 0,
+        "unresolved_organ": 5,
+        "readable": 0,
+        "colour_agreement": 0,
+        "colour_disagreement": 0
+      },
+      "unclassified": {
+        "slots": 51,
+        "image_acquired": 8,
+        "not_reviewed_license": 42,
+        "not_reviewed_unavailable": 1,
+        "unresolved_organ": 4,
+        "readable": 4,
+        "colour_agreement": 0,
+        "colour_disagreement": 0
+      }
+    },
+    "original_vs_ai_colour_counts": {
+      "white": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "yellow_orange": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "red_pink": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "blue_purple": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      }
+    },
+    "visually_readable_unclassified_colour_counts": {
+      "white": 1,
+      "yellow_orange": 1,
+      "red_pink": 2
+    },
+    "source_white_ai_nonwhite": 0,
+    "source_nonwhite_ai_white": 0,
+    "image_status_counts": {
+      "license_not_eligible": 82,
+      "image_acquired": 13,
+      "image_unavailable": 1
+    },
+    "licence_counts": {
+      "cc-by-nc": 81,
+      "cc-by": 11,
+      "cc0": 3,
+      "cc-by-sa": 1
+    }
+  },
+  "all_128": {
+    "slots": 128,
+    "images_acquired": 19,
+    "readable": 7,
+    "by_source_classifiability": {
+      "classified": {
+        "slots": 64,
+        "image_acquired": 9,
+        "not_reviewed_license": 55,
+        "not_reviewed_unavailable": 0,
+        "unresolved_organ": 7,
+        "readable": 2,
+        "colour_agreement": 1,
+        "colour_disagreement": 1
+      },
+      "unclassified": {
+        "slots": 64,
+        "image_acquired": 10,
+        "not_reviewed_license": 53,
+        "not_reviewed_unavailable": 1,
+        "unresolved_organ": 5,
+        "readable": 5,
+        "colour_agreement": 0,
+        "colour_disagreement": 0
+      }
+    },
+    "original_vs_ai_colour_counts": {
+      "white": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "yellow_orange": {
+        "white": 1,
+        "yellow_orange": 1,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "red_pink": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      },
+      "blue_purple": {
+        "white": 0,
+        "yellow_orange": 0,
+        "red_pink": 0,
+        "blue_purple": 0
+      }
+    },
+    "visually_readable_unclassified_colour_counts": {
+      "white": 2,
+      "yellow_orange": 1,
+      "red_pink": 2
+    },
+    "source_white_ai_nonwhite": 0,
+    "source_nonwhite_ai_white": 1,
+    "image_status_counts": {
+      "license_not_eligible": 108,
+      "image_acquired": 19,
+      "image_unavailable": 1
+    },
+    "licence_counts": {
+      "cc-by-nc": 107,
+      "cc0": 5,
+      "cc-by": 15,
+      "cc-by-sa": 1
+    }
+  },
+  "scope": "Fixed original singleton queue, 64 per original classifiability stratum. Current CC0/CC BY copying gate unchanged; excluded slots never replaced. Actual contact sheet assessments frozen before each batch's source-label join. One AI visual reader, not independent human validation; later batch scored after aggregate first-batch results were known. Current photo versions may differ from historical source pixels. No population-wide accuracy, calibration, climate refit, pigment inference or p-values. Agreement conditional on source-classified, acquired and readable images; source failures can contain readable corollas. Original human review gate remains unchanged. Individual original labels are not disclosed."
+}
