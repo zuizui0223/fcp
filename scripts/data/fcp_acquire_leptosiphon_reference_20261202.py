@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Acquire published white/pink reference data and inspect original schemas.
 
-Grossenbacher et al. (AJB 2026), author-cited Dryad version 6. Only official
+Grossenbacher et al. (AJB 2026), author-cited Dryad version 6. Enumerate
+public versions; label any alternative version explicitly. Only official
 public download URLs advertised by repositories; do not circumvent access
 controls or guess file names. Intake is not a colour or climate result.
 """
@@ -45,9 +46,31 @@ def dryad():
     d=api(DRYAD+"/api/v2/datasets/"+quote("doi:"+DOI,safe=""))
     assert str(d.get("identifier","")).lower()=="doi:"+DOI or str(d.get("doi","")).lower()==DOI
     assert identity(d.get("title"))
-    version_url=urljoin(DRYAD,d["_links"]["stash:version"]["href"])
-    v=api(version_url)
-    if v.get("versionNumber") is not None:assert int(v["versionNumber"])==6,"article-cited version mismatch"
+    # The dataset endpoint returns the latest visible version, not all
+    # versions. Enumerate the documented version-list endpoint explicitly.
+    # Do not equate a current public version with the article-cited v6.
+    latest_url=urljoin(DRYAD,d["_links"]["stash:version"]["href"])
+    latest=api(latest_url)
+    versions_url=DRYAD+"/api/v2/datasets/"+quote("doi:"+DOI,safe="")+"/versions"
+    listing=api(versions_url,{"per_page":100})
+    versions=listing.get("_embedded",{}).get("stash:versions",[])
+    inventory=[{k:x.get(k) for k in ("id","versionNumber","versionStatus","curationStatus","visibility","publicationDate","lastModificationDate","_links")} for x in versions]
+    latest_info={k:latest.get(k) for k in ("id","versionNumber","versionStatus","curationStatus","visibility","publicationDate","lastModificationDate")}
+    print("FCP_LEPTOSIPHON_DRYAD_VERSION_INVENTORY",json.dumps({"latest":latest_info,"versions":inventory,"embedded_keys":list(listing.get("_embedded",{}))},allow_nan=False),flush=True)
+    matches=[x for x in versions if str(x.get("versionNumber"))=="6"]
+    if len(matches)>1:raise ValueError("ambiguous article-cited version")
+    if len(matches)==1:
+        chosen=matches[0]
+        version_url=urljoin(DRYAD,chosen.get("_links",{}).get("self",{}).get("href") or "/api/v2/versions/"+str(chosen["id"]))
+        v=api(version_url)
+        assert str(v.get("versionNumber"))=="6"
+        mode="article_cited_v6"
+    elif str(latest.get("versionNumber"))=="6":
+        version_url=latest_url;v=latest;mode="article_cited_v6"
+    else:
+        # Public latest is an independently labelled candidate reference,
+        # not a substitute claimed to reproduce the article's version.
+        version_url=latest_url;v=latest;mode="current_public_version_not_article_v6"
     file_url=urljoin(DRYAD,v.get("_links",{}).get("stash:files",{}).get("href") or version_url.rstrip("/")+"/files")
     f=api(file_url,{"per_page":100})
     fs=f.get("_embedded",{}).get("stash:files",[])
@@ -71,7 +94,7 @@ def dryad():
                 rec.update(download_status="blocked",error_type=type(e).__name__,error=str(e)[:220])
         files.append(rec)
     return {"provider":"Dryad","dataset_identifier":d.get("identifier"),"version":v.get("versionNumber"),
-            "version_api":version_url,"files":files},available
+            "version_api":version_url,"version_selection":mode,"latest_version_metadata":latest_info,"visible_version_inventory":inventory,"files":files},available
 def zenodo():
     # Only accept a public author mirror explicitly identifying the exact
     # Dryad DOI and title. A different dataset/version is not a fallback.
