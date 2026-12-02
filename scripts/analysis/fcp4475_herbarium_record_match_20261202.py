@@ -143,7 +143,15 @@ def describe(a,b,i,j,km,dy,cd):
     if not n:return out
     p=a.iloc[i];h=b.iloc[j]
     wp=p.white.to_numpy(float);wh=h.white.to_numpy(float)
-    out.update(photo_white=int(wp.sum()),herbarium_white_only=int(wh.sum()),
+    col=pd.to_numeric(h.colornum,errors="raise").to_numpy(float)
+    mixed=(col==.5)
+    permissive=(col<1.).astype(float)
+    assert np.array_equal(wh,(col==0.).astype(float))
+    out.update(herbarium_mixed=int(mixed.sum()),herbarium_fully_pigmented=int((col==1.).sum()),
+               herbarium_white_or_mixed=int(permissive.sum()),
+               herbarium_white_or_mixed_fraction=float(permissive.mean()),
+               photo_minus_white_or_mixed=float((wp-permissive).mean()),
+               photo_white=int(wp.sum()),herbarium_white_only=int(wh.sum()),
                photo_white_fraction=float(wp.mean()),herbarium_white_fraction=float(wh.mean()),
                difference=float((wp-wh).mean()),photo_white_only_pair=int(((wp==1)&(wh==0)).sum()),
                herbarium_white_only_pair=int(((wp==0)&(wh==1)).sum()),
@@ -260,6 +268,40 @@ def main():
                    "analog_rms":ANALOG_RMS,"min_pairs_for_secondary_species_summary":MIN_SUMMARY_PAIRS},
        "scope":"Outcome-blind maximum-cardinality one-to-one matches among different source records. Primary includes all four fixed geographic, calendar month, date and climate restrictions. Historical descriptive omits decade restriction only. No p-values, no paired specimens, no measurement accuracy or biological frequency-change inference. Source definitions differ (herbarium white/cream-only accession vs photographic white class). Nonwhite photographs may include yellow/orange; count reported. Climate normals fixed to original photo archive scales. Herbarium coordinate uncertainty unavailable; matched observations need not be independent populations. No observer split.",
        "primary":summarize(rows,"primary"),"historical_descriptive":summarize(rows,"historical_descriptive"),"species":rows}
+    # Exact reconstruction gate: preserve every existing matched summary.
+    prior_path=Path(__file__).resolve().parents[2]/"results"/"fcp_sullivan_koski_record_match_verified_20261202.json"
+    prior=json.loads(prior_path.read_text())
+    assert prior["run_id"]==46821083835
+    assert prior["primary"]==j["primary"] and prior["historical_descriptive"]==j["historical_descriptive"]
+    before={q["inat_taxon_id"]:q for q in prior["species"]}
+    for row in rows:
+        old=before[row["inat_taxon_id"]]
+        for k in ("primary","historical_descriptive"):
+            q=row[k]
+            for field,val in old[k].items():
+                assert q[field]==val,(row["species"],k,field,q[field],val)
+            if q["pairs"]:
+                assert q["herbarium_white_only"]+q["herbarium_mixed"]+q["herbarium_fully_pigmented"]==q["pairs"]
+                assert q["herbarium_white_or_mixed"]==q["herbarium_white_only"]+q["herbarium_mixed"]
+    def mixed_panel(key):
+        a=[r[key] for r in rows if r[key]["pairs"]]
+        n=sum(q["pairs"] for q in a)
+        return {"species":len(a),"pairs":n,
+                "photo_white":sum(q["photo_white"] for q in a),
+                "herbarium_white_only":sum(q["herbarium_white_only"] for q in a),
+                "herbarium_mixed":sum(q["herbarium_mixed"] for q in a),
+                "herbarium_fully_pigmented":sum(q["herbarium_fully_pigmented"] for q in a),
+                "species_equal_photo_white":float(np.mean([q["photo_white_fraction"] for q in a])),
+                "species_equal_herbarium_white_only":float(np.mean([q["herbarium_white_fraction"] for q in a])),
+                "species_equal_herbarium_white_or_mixed":float(np.mean([q["herbarium_white_or_mixed_fraction"] for q in a])),
+                "species_equal_difference_permissive":float(np.mean([q["photo_minus_white_or_mixed"] for q in a])),
+                "species_positive":sum(q["photo_minus_white_or_mixed"]>1e-12 for q in a),
+                "species_zero":sum(abs(q["photo_minus_white_or_mixed"])<=1e-12 for q in a),
+                "species_negative":sum(q["photo_minus_white_or_mixed"]< -1e-12 for q in a)}
+    j["posthoc_mixed_definition_sensitivity"]={
+        "original_comparator_run":46821083835,"original_matched_summary_reconstructed":True,
+        "scope":"Same matched summaries and deterministic matching as original run. Recode every mixed herbarium accession as white-present (permissive record indicator), not an estimate or bound on individual morph frequency. Post hoc descriptive sensitivity, no additional inference.",
+        "primary":mixed_panel("primary"),"historical_descriptive":mixed_panel("historical_descriptive")}
     (a.out/"results.json").write_text(json.dumps(j,indent=2,allow_nan=False)+"\n")
     print("FCP_HERBARIUM_MATCH_COMPLETE",json.dumps(j,allow_nan=False),flush=True)
 if __name__=="__main__":main()
