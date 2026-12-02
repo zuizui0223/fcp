@@ -68,10 +68,27 @@ def load_herbarium(path,table):
     for epithet,t in expected.items():
         m=h.epithet.eq(epithet)
         genera={t["published"].split()[0].lower(),t["accepted"].split()[0].lower()}
-        assert set(h.loc[m,"source_genus"])<=genera,(epithet,h.loc[m,"source_genus"].unique().tolist())
         q=h.loc[m]
+        # The author's sp field explicitly assigns the two documented
+        # exceptional rows to C.sepium and S.carolinense. Validate their
+        # exact original spelling and counts, not outcome-driven identity.
+        if epithet=="sepium":
+            legacy=q.source_genus.eq("convolvulus")
+            assert legacy.sum()==1 and q.loc[legacy,"species"].eq("sepium").all()
+            genera.add("convolvulus")
+        if epithet=="carolinense":
+            typo=q.species.eq("caroliniense")
+            assert typo.sum()==1 and q.loc[typo,"source_genus"].eq("solanum").all()
+        expected_code=t["published"].split()[0][0]+"."+epithet
+        assert q.sp.astype(str).str.strip().eq(expected_code).all(),(epithet,q.sp.unique().tolist())
+        assert set(q.source_genus)<=genera,(epithet,q.source_genus.unique().tolist())
         assert len(q)==t["herbarium_total"],(epithet,len(q),t["herbarium_total"])
         assert int(q.white.sum())==t["herbarium_unpigmented"],(epithet,q.white.sum())
+        col=pd.to_numeric(q.colornum,errors="raise")
+        assert col.isin([0.,.5,1.]).all()
+        assert int(col.eq(.5).sum())==t["herbarium_mixed"]
+        assert int(col.eq(1.).sum())==t["herbarium_pigmented"]
+        assert np.array_equal(col.gt(0).to_numpy(),q.ncm.eq(1).to_numpy())
         h.loc[m,"accepted"]=t["accepted"]
         if t["fcp_taxon_id"] is not None:h.loc[m,"tid"]=t["fcp_taxon_id"]
         checks.append({"species":t["accepted"],"rows":len(q),"unpigmented":int(q.white.sum()),
