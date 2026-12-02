@@ -1,0 +1,63 @@
+name: FCP manual RGB failure diagnosis and white-pink reference intake
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_manual_rgb_failure_diagnostic_20261202.py
+      - scripts/data/fcp_acquire_leptosiphon_reference_20261202.py
+      - .github/workflows/fcp-white-pink-reference-intake-20261202.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rgb-failures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3
+      - name: Authenticate exact original photo archive and matched RGB ledger
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-rgb-diagnostic
+          mkdir -p "$D"/{release,measured,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15589880657/zip > "$D/prior.zip"
+          echo "e94ae85aedcabc2343ab41518b27d9a3ed277de0b914bf8747e53711b0075137  $D/prior.zip" | sha256sum -c -
+      - name: Inspect original archived failure flags
+        run: |
+          D=/tmp/fcp-rgb-diagnostic
+          python scripts/analysis/fcp_manual_rgb_failure_diagnostic_20261202.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --prior "$D/prior.zip" --out "$D/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-manual-rgb-failure-diagnostic-20261202
+          path: /tmp/fcp-rgb-diagnostic/out/
+          retention-days: 90
+  white-pink-intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests==2.32.3 pandas==2.2.3 openpyxl==3.1.5
+      - name: Acquire public white-pink reference and inspect schema
+        run: python scripts/data/fcp_acquire_leptosiphon_reference_20261202.py --out /tmp/fcp-white-pink-intake
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-leptosiphon-reference-intake-20261202
+          path: /tmp/fcp-white-pink-intake/
+          retention-days: 90
