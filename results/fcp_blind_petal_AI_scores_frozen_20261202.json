@@ -1,0 +1,400 @@
+{
+  "stage": "AI-only visual scores frozen before investigator key access",
+  "reviewer": "ChatGPT single visual reader",
+  "not_human_review": true,
+  "source_intake_run": 46836949765,
+  "source_intake_job": 143307640701,
+  "source_intake_artifact_id": 15582576614,
+  "source_intake_zip_sha256": "2a0a0f68968270f60a077371d577255ff19e3a8a83bf12d5bf0748e034e530e3",
+  "source_forms_sha256": "ea3d4a5f63b435e959185806841cee8beaa059784993f9794894c2057b16f127",
+  "source_photos_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "contact_sheets": [
+    {
+      "page": 1,
+      "file": "blind_page_01.jpg",
+      "sha256": "2445813cfdb538e97cd6b44411ea5f52a9aef91877b88f2f6ee2ab9a1bd73ee2",
+      "slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "page": 2,
+      "file": "blind_page_02.jpg",
+      "sha256": "cf6c194c78547e3525a4f45f1e5298bf5f759e8181f7205a54495170ff2138ae",
+      "slots": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "page": 3,
+      "file": "blind_page_03.jpg",
+      "sha256": "46c700a098b396b9d095939b6d12072b24b468bf0c34265e64c251946dc09d11",
+      "slots": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "page": 4,
+      "file": "blind_page_04.jpg",
+      "sha256": "104af3a116c6a5c8920abf46a47908a578c3206bde578babdffbeb3bf0b4137b",
+      "slots": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "source_intake_status": {
+    "license_not_eligible": 26,
+    "image_acquired": 6
+  },
+  "scoring_basis": "Actual retrieved contact-sheet pixels for slots 10,13,19,23,25,29 viewed before original-classifier key access. No source label, classifiability, climate, or taxon used. Score predominant visible open petals or petal-like perianth; ray corollas in radiate heads are the scored visible organ; ambiguous or indistinguishable organs marked unreadable. This is not an organ-homology comparison across paired images or botanical ground truth. No replacement of excluded slots.",
+  "rows": [
+    {
+      "slot": 1,
+      "blind_id": "69057134ec8d",
+      "photo_id": 468153798,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 2,
+      "blind_id": "8982299cc0cd",
+      "photo_id": 254128089,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 3,
+      "blind_id": "439d2a215552",
+      "photo_id": 55457701,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 4,
+      "blind_id": "5f52e42312ab",
+      "photo_id": 350563386,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 5,
+      "blind_id": "45356cb9c31d",
+      "photo_id": 371997257,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 6,
+      "blind_id": "e0c209aae541",
+      "photo_id": 315264676,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 7,
+      "blind_id": "5f1527ae43da",
+      "photo_id": 395197515,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 8,
+      "blind_id": "2a7d1ae973d6",
+      "photo_id": 305732730,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 9,
+      "blind_id": "7791c8eead50",
+      "photo_id": 523527500,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 10,
+      "blind_id": "055676438ff7",
+      "photo_id": 413545640,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Pale white/cream clustered narrow floral structures; cannot confidently distinguish corolla/tepals from other floral organs in the displayed contact-sheet image."
+    },
+    {
+      "slot": 11,
+      "blind_id": "888f786ef58d",
+      "photo_id": 99301978,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 12,
+      "blind_id": "05bba3f59178",
+      "photo_id": 596485639,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 13,
+      "blind_id": "851ba3250de7",
+      "photo_id": 648257499,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Purple spike-like floral display; individual open corollas and their boundaries are too small/uncertain to identify homologous petals reliably."
+    },
+    {
+      "slot": 14,
+      "blind_id": "e08fe521c577",
+      "photo_id": 214910556,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 15,
+      "blind_id": "947d702d1539",
+      "photo_id": 382265307,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 16,
+      "blind_id": "acb59e061fbe",
+      "photo_id": 293261880,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 17,
+      "blind_id": "dc0c5fa181af",
+      "photo_id": 219720633,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 18,
+      "blind_id": "61c770fd8604",
+      "photo_id": 460832979,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 19,
+      "blind_id": "7b111580ae84",
+      "photo_id": 5330991,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "yellow_orange",
+      "confidence": "medium",
+      "notes": "Two open yellow heads with visibly yellow peripheral ray-like corollas; score the visible peripheral corolla tissue, not foliage."
+    },
+    {
+      "slot": 20,
+      "blind_id": "58045c25daf1",
+      "photo_id": 363602212,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 21,
+      "blind_id": "2fd98609e035",
+      "photo_id": 337136182,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 22,
+      "blind_id": "09161e722a24",
+      "photo_id": 687051674,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 23,
+      "blind_id": "045068236312",
+      "photo_id": 592826387,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Small greenish-white clustered floral structures on an elongated spike; open petal tissue not distinguishable confidently from other organs."
+    },
+    {
+      "slot": 24,
+      "blind_id": "cdca929f33fb",
+      "photo_id": 678217700,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 25,
+      "blind_id": "5feea9f27193",
+      "photo_id": 374028221,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "white",
+      "confidence": "high",
+      "notes": "Two fully open broad, predominantly white/pale perianth surfaces with dark/purple speckles and slight pale tint. Predominant category white; speckles not treated as separate dominant hue."
+    },
+    {
+      "slot": 26,
+      "blind_id": "368c7644b87f",
+      "photo_id": 213327244,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 27,
+      "blind_id": "7c3fdc85f65f",
+      "photo_id": 146708663,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 28,
+      "blind_id": "001cdc732425",
+      "photo_id": 275691657,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 29,
+      "blind_id": "ff3e74caf776",
+      "photo_id": 48635178,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "white",
+      "confidence": "medium",
+      "notes": "Open radiate heads with predominantly white to very pale lilac ray corollas; exclude yellow/orange/brown central disc florets from the visible peripheral ray-corolla score."
+    },
+    {
+      "slot": 30,
+      "blind_id": "5c8bf68c469a",
+      "photo_id": 574808796,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 31,
+      "blind_id": "b463c90cdb4b",
+      "photo_id": 387491670,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    },
+    {
+      "slot": 32,
+      "blind_id": "ab675612cbaa",
+      "photo_id": 313911716,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license outside CC0/CC BY copying gate."
+    }
+  ]
+}
