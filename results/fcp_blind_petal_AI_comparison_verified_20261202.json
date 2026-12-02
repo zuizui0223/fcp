@@ -1,0 +1,69 @@
+{
+  "run_id": 46837317412,
+  "job_id": 143308890284,
+  "head_sha": "07da19e1d1727f04cf17a25f6b1dede752816cef",
+  "artifact_id": 15582292603,
+  "artifact_digest": "sha256:9d5b84eb6f05fd73d3be1f58a3998a04e349c6693a5a777cc58b35ddc3be6060",
+  "receipt_source": "Successful job log JSON; source photo files and contact-sheet hashes authenticated by comparison workflow; output ZIP digest from GitHub metadata.",
+  "stage": "frozen single-AI visual pilot unblinded",
+  "score_sha256": "0f4ef34f9340b81bdafbe1c7ee785e7f0e92b4c7be0ca3279229f0dd8ca24e14",
+  "intake_zip_sha256": "2a0a0f68968270f60a077371d577255ff19e3a8a83bf12d5bf0748e034e530e3",
+  "investigator_key_zip_sha256": "9b12c0873f77113c70b3255e4eb8c8452a1b0d7f74e80d747f90a8577fee6aee",
+  "source_intake_run": 46836949765,
+  "source_scores_frozen_commit": "eedbbd84993f8ba8ac9db6470b4705992df3122e",
+  "slots": 32,
+  "images_acquired": 6,
+  "readable": 3,
+  "by_source_classifiability": {
+    "classified": {
+      "slots": 19,
+      "image_acquired": 4,
+      "not_reviewed_license": 15,
+      "unresolved_organ": 2,
+      "readable": 2,
+      "colour_agreement": 1,
+      "colour_disagreement": 1
+    },
+    "unclassified": {
+      "slots": 13,
+      "image_acquired": 2,
+      "not_reviewed_license": 11,
+      "unresolved_organ": 1,
+      "readable": 1,
+      "colour_agreement": 0,
+      "colour_disagreement": 0
+    }
+  },
+  "original_vs_ai_colour_counts": {
+    "white": {
+      "white": 0,
+      "yellow_orange": 0,
+      "red_pink": 0,
+      "blue_purple": 0
+    },
+    "yellow_orange": {
+      "white": 1,
+      "yellow_orange": 1,
+      "red_pink": 0,
+      "blue_purple": 0
+    },
+    "red_pink": {
+      "white": 0,
+      "yellow_orange": 0,
+      "red_pink": 0,
+      "blue_purple": 0
+    },
+    "blue_purple": {
+      "white": 0,
+      "yellow_orange": 0,
+      "red_pink": 0,
+      "blue_purple": 0
+    }
+  },
+  "visually_readable_unclassified_colour_counts": {
+    "white": 1
+  },
+  "source_white_ai_nonwhite": 0,
+  "source_nonwhite_ai_white": 1,
+  "scope": "Exact frozen prior reviewer A singleton slots, only currently CC BY/CC0 copying eligible; 26 license-excluded, three of six images organ-unresolved. One AI reader, actual contact sheet pixels, not independent human adjudication. No individual-level ground truth or quantitative global error estimate. No spatial or climatic refit; no inferential p-values. Counts conditional on acquired and readable images. Per-photo investigator labels withheld from the receipt to preserve the separate human review."
+}
