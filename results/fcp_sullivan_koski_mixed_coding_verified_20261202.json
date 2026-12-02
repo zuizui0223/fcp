@@ -1,0 +1,861 @@
+{
+  "run_id": 46821373011,
+  "job_id": 143255649036,
+  "head_sha": "930ac77b8adf5ddb531977b524e569adbe5ef7cf",
+  "artifact_id": 15574868885,
+  "artifact_digest": "sha256:5e5e2c3d29fe2f8edddebe5b97e24f546e12f349ccd56ae42ad2899eb71c9161",
+  "receipt_source": "Successful source-backed workflow; input archives verified and all prior matched summary fields reproduced. Output ZIP digest from GitHub metadata.",
+  "stage": "matched record-level descriptive comparator",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "source_bio_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "workbook_sha256": "5c14a22c4e653e559c12c72a2d91e1203d6625b91189e091eaaa9f6069f7374d",
+  "intake_zip_sha256": "a6a9691aed585e09566d36ab1e82652f73a660d0d5331aaeaf41affa6b184161",
+  "source_table_checks": [
+    {
+      "species": "Allium cernuum",
+      "rows": 187,
+      "unpigmented": 11,
+      "pigmentation_recorded": 176
+    },
+    {
+      "species": "Symphyotrichum lanceolatum",
+      "rows": 452,
+      "unpigmented": 225,
+      "pigmentation_recorded": 227
+    },
+    {
+      "species": "Symphyotrichum racemosum",
+      "rows": 34,
+      "unpigmented": 26,
+      "pigmentation_recorded": 8
+    },
+    {
+      "species": "Hydrophyllum virginianum",
+      "rows": 38,
+      "unpigmented": 17,
+      "pigmentation_recorded": 21
+    },
+    {
+      "species": "Boechera stricta",
+      "rows": 134,
+      "unpigmented": 89,
+      "pigmentation_recorded": 45
+    },
+    {
+      "species": "Hesperis matronalis",
+      "rows": 128,
+      "unpigmented": 7,
+      "pigmentation_recorded": 121
+    },
+    {
+      "species": "Raphanus sativus",
+      "rows": 179,
+      "unpigmented": 40,
+      "pigmentation_recorded": 139
+    },
+    {
+      "species": "Calystegia sepium",
+      "rows": 186,
+      "unpigmented": 91,
+      "pigmentation_recorded": 95
+    },
+    {
+      "species": "Linanthus dianthiflorus",
+      "rows": 104,
+      "unpigmented": 6,
+      "pigmentation_recorded": 98
+    },
+    {
+      "species": "Linanthus parryae",
+      "rows": 115,
+      "unpigmented": 55,
+      "pigmentation_recorded": 60
+    },
+    {
+      "species": "Persicaria maculosa",
+      "rows": 219,
+      "unpigmented": 29,
+      "pigmentation_recorded": 190
+    },
+    {
+      "species": "Solanum carolinense",
+      "rows": 168,
+      "unpigmented": 76,
+      "pigmentation_recorded": 92
+    }
+  ],
+  "source_metadata_relevant": {
+    "lat.x": "latitudinal coordinate of  collected specimen used to get climatic data from PRISM",
+    "lon.x": "longitudinal coordinate of collected specimen used to get climatic data in PRISM",
+    "month": "month of specimen collection, provided by collector",
+    "year": "year of specimen collection, provided by collector",
+    "lat.y": "latitudinal coordinate of collected specimen, provided by collector or georeferenced from information provided by collector",
+    "lon.y": "longitudinal coordinate of collected specimen, provided by collector or georeferenced from information provided by collector",
+    "color": "notes if a population was scored an \"unpigmented,\" \"pigmented,\" or \"mixed\" based on descriptions provided by collectors",
+    "colornum": "original numeric color score given to populations to indicate unpigmented (0), pigmented (1), and mixed (0.5)",
+    "ncm": "final numeric color score used in analysis to indicated the presence or absence of pigmented specimens in populations: '0' = unpigmented and '1' = pigmented or mixed"
+  },
+  "matched_species_register": 8,
+  "original_photo_n": 441,
+  "original_herbarium_n": 1482,
+  "duplicate_photo_observations_removed": 0,
+  "climate_date_complete_photo_n": 400,
+  "climate_date_complete_herbarium_n": 1482,
+  "matching": {
+    "radius_km": 100,
+    "same_calendar_month": true,
+    "max_year_gap": 10,
+    "analog_rms": 0.5,
+    "min_pairs_for_secondary_species_summary": 5
+  },
+  "scope": "Outcome-blind maximum-cardinality one-to-one matches among different source records. Primary includes all four fixed geographic, calendar month, date and climate restrictions. Historical descriptive omits decade restriction only. No p-values, no paired specimens, no measurement accuracy or biological frequency-change inference. Source definitions differ (herbarium white/cream-only accession vs photographic white class). Nonwhite photographs may include yellow/orange; count reported. Climate normals fixed to original photo archive scales. Herbarium coordinate uncertainty unavailable; matched observations need not be independent populations. No observer split.",
+  "primary": {
+    "species_with_any_pairs": 7,
+    "total_pairs": 26,
+    "species_with_at_least_five_pairs": 1,
+    "all_supported_species_equal_difference_descriptive": 0.5293040293040293,
+    "five_pair_species_equal_difference_descriptive": 0.5384615384615384,
+    "five_pair_species_equal_photo_white": 0.6923076923076923,
+    "five_pair_species_equal_herbarium_white": 0.15384615384615385
+  },
+  "historical_descriptive": {
+    "species_with_any_pairs": 8,
+    "total_pairs": 114,
+    "species_with_at_least_five_pairs": 8,
+    "all_supported_species_equal_difference_descriptive": 0.5351045918565202,
+    "five_pair_species_equal_difference_descriptive": 0.5351045918565202,
+    "five_pair_species_equal_photo_white": 0.77847512722456,
+    "five_pair_species_equal_herbarium_white": 0.2433705353680399
+  },
+  "species": [
+    {
+      "species": "Allium cernuum",
+      "inat_taxon_id": 116364,
+      "original_photo_n": 51,
+      "original_herbarium_n": 187,
+      "eligible_photo_n": 46,
+      "eligible_herbarium_n": 187,
+      "eligible_photo_white_fraction": 0.782608695652174,
+      "eligible_herbarium_white_fraction": 0.058823529411764705,
+      "support": {
+        "geography": {
+          "candidate_pairs": 99,
+          "max_one_to_one_pairs": 21
+        },
+        "geography_month": {
+          "candidate_pairs": 43,
+          "max_one_to_one_pairs": 16
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 6,
+          "max_one_to_one_pairs": 3
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 39,
+          "max_one_to_one_pairs": 15
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 6,
+          "max_one_to_one_pairs": 3
+        }
+      },
+      "primary": {
+        "pairs": 3,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 3,
+        "herbarium_white_or_mixed": 0,
+        "herbarium_white_or_mixed_fraction": 0,
+        "photo_minus_white_or_mixed": 0.6666666666666666,
+        "photo_white": 2,
+        "herbarium_white_only": 0,
+        "photo_white_fraction": 0.6666666666666666,
+        "herbarium_white_fraction": 0,
+        "difference": 0.6666666666666666,
+        "photo_white_only_pair": 2,
+        "herbarium_white_only_pair": 0,
+        "both_white": 0,
+        "both_nonwhite": 1,
+        "mean_photo_white_palette": 0.7710096196716744,
+        "mean_km": 53.71386005867129,
+        "max_km": 76.11649056071768,
+        "mean_absolute_year_gap": 8.666666666666666,
+        "max_absolute_year_gap": 9,
+        "mean_climate_rms": 0.13011027732022531,
+        "max_climate_rms": 0.24338087431172223,
+        "photo_year_min": 2007,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1998,
+        "herbarium_year_max": 2017,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 15,
+        "herbarium_mixed": 2,
+        "herbarium_fully_pigmented": 13,
+        "herbarium_white_or_mixed": 2,
+        "herbarium_white_or_mixed_fraction": 0.13333333333333333,
+        "photo_minus_white_or_mixed": 0.6,
+        "photo_white": 11,
+        "herbarium_white_only": 0,
+        "photo_white_fraction": 0.7333333333333333,
+        "herbarium_white_fraction": 0,
+        "difference": 0.7333333333333333,
+        "photo_white_only_pair": 11,
+        "herbarium_white_only_pair": 0,
+        "both_white": 0,
+        "both_nonwhite": 4,
+        "mean_photo_white_palette": 0.6965171340758489,
+        "mean_km": 44.501256646287075,
+        "max_km": 96.34291775402552,
+        "mean_absolute_year_gap": 33.333333333333336,
+        "max_absolute_year_gap": 63,
+        "mean_climate_rms": 0.18681833770631023,
+        "max_climate_rms": 0.4229534611855273,
+        "photo_year_min": 2007,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1949,
+        "herbarium_year_max": 2017,
+        "photo_yellow_orange_count": 0
+      }
+    },
+    {
+      "species": "Symphyotrichum lanceolatum",
+      "inat_taxon_id": 79301,
+      "original_photo_n": 75,
+      "original_herbarium_n": 452,
+      "eligible_photo_n": 70,
+      "eligible_herbarium_n": 452,
+      "eligible_photo_white_fraction": 0.8857142857142857,
+      "eligible_herbarium_white_fraction": 0.497787610619469,
+      "support": {
+        "geography": {
+          "candidate_pairs": 96,
+          "max_one_to_one_pairs": 16
+        },
+        "geography_month": {
+          "candidate_pairs": 46,
+          "max_one_to_one_pairs": 14
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 1,
+          "max_one_to_one_pairs": 1
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 43,
+          "max_one_to_one_pairs": 13
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 1,
+          "max_one_to_one_pairs": 1
+        }
+      },
+      "primary": {
+        "pairs": 1,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 0,
+        "herbarium_white_or_mixed": 1,
+        "herbarium_white_or_mixed_fraction": 1,
+        "photo_minus_white_or_mixed": 0,
+        "photo_white": 1,
+        "herbarium_white_only": 1,
+        "photo_white_fraction": 1,
+        "herbarium_white_fraction": 1,
+        "difference": 0,
+        "photo_white_only_pair": 0,
+        "herbarium_white_only_pair": 0,
+        "both_white": 1,
+        "both_nonwhite": 0,
+        "mean_photo_white_palette": 0.740254986884646,
+        "mean_km": 2.2279915786926274,
+        "max_km": 2.2279915786926274,
+        "mean_absolute_year_gap": 5,
+        "max_absolute_year_gap": 5,
+        "mean_climate_rms": 0,
+        "max_climate_rms": 0,
+        "photo_year_min": 2020,
+        "photo_year_max": 2020,
+        "herbarium_year_min": 2015,
+        "herbarium_year_max": 2015,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 13,
+        "herbarium_mixed": 1,
+        "herbarium_fully_pigmented": 4,
+        "herbarium_white_or_mixed": 9,
+        "herbarium_white_or_mixed_fraction": 0.6923076923076923,
+        "photo_minus_white_or_mixed": 0.23076923076923078,
+        "photo_white": 12,
+        "herbarium_white_only": 8,
+        "photo_white_fraction": 0.9230769230769231,
+        "herbarium_white_fraction": 0.6153846153846154,
+        "difference": 0.3076923076923077,
+        "photo_white_only_pair": 4,
+        "herbarium_white_only_pair": 0,
+        "both_white": 8,
+        "both_nonwhite": 1,
+        "mean_photo_white_palette": 0.7513824827452383,
+        "mean_km": 56.223219242203896,
+        "max_km": 99.01471536155452,
+        "mean_absolute_year_gap": 44.30769230769231,
+        "max_absolute_year_gap": 115,
+        "mean_climate_rms": 0.157107172578351,
+        "max_climate_rms": 0.4273362834628316,
+        "photo_year_min": 2019,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1909,
+        "herbarium_year_max": 2015,
+        "photo_yellow_orange_count": 1
+      }
+    },
+    {
+      "species": "Hydrophyllum virginianum",
+      "inat_taxon_id": 81711,
+      "original_photo_n": 45,
+      "original_herbarium_n": 38,
+      "eligible_photo_n": 42,
+      "eligible_herbarium_n": 38,
+      "eligible_photo_white_fraction": 0.8809523809523809,
+      "eligible_herbarium_white_fraction": 0.4473684210526316,
+      "support": {
+        "geography": {
+          "candidate_pairs": 40,
+          "max_one_to_one_pairs": 14
+        },
+        "geography_month": {
+          "candidate_pairs": 18,
+          "max_one_to_one_pairs": 9
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 2,
+          "max_one_to_one_pairs": 2
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 18,
+          "max_one_to_one_pairs": 9
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 2,
+          "max_one_to_one_pairs": 2
+        }
+      },
+      "primary": {
+        "pairs": 2,
+        "herbarium_mixed": 1,
+        "herbarium_fully_pigmented": 0,
+        "herbarium_white_or_mixed": 2,
+        "herbarium_white_or_mixed_fraction": 1,
+        "photo_minus_white_or_mixed": 0,
+        "photo_white": 2,
+        "herbarium_white_only": 1,
+        "photo_white_fraction": 1,
+        "herbarium_white_fraction": 0.5,
+        "difference": 0.5,
+        "photo_white_only_pair": 1,
+        "herbarium_white_only_pair": 0,
+        "both_white": 1,
+        "both_nonwhite": 0,
+        "mean_photo_white_palette": 0.8820209932797052,
+        "mean_km": 66.91450245130027,
+        "max_km": 68.2726825697742,
+        "mean_absolute_year_gap": 7.5,
+        "max_absolute_year_gap": 8,
+        "mean_climate_rms": 0.101737763973765,
+        "max_climate_rms": 0.1800607917767068,
+        "photo_year_min": 2015,
+        "photo_year_max": 2024,
+        "herbarium_year_min": 2007,
+        "herbarium_year_max": 2017,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 9,
+        "herbarium_mixed": 2,
+        "herbarium_fully_pigmented": 2,
+        "herbarium_white_or_mixed": 7,
+        "herbarium_white_or_mixed_fraction": 0.7777777777777778,
+        "photo_minus_white_or_mixed": 0.2222222222222222,
+        "photo_white": 9,
+        "herbarium_white_only": 5,
+        "photo_white_fraction": 1,
+        "herbarium_white_fraction": 0.5555555555555556,
+        "difference": 0.4444444444444444,
+        "photo_white_only_pair": 4,
+        "herbarium_white_only_pair": 0,
+        "both_white": 5,
+        "both_nonwhite": 0,
+        "mean_photo_white_palette": 0.948110615878917,
+        "mean_km": 51.39701464532648,
+        "max_km": 80.78960821123776,
+        "mean_absolute_year_gap": 40.55555555555556,
+        "max_absolute_year_gap": 84,
+        "mean_climate_rms": 0.07191180660410451,
+        "max_climate_rms": 0.1800607917767068,
+        "photo_year_min": 2015,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1938,
+        "herbarium_year_max": 2017,
+        "photo_yellow_orange_count": 0
+      }
+    },
+    {
+      "species": "Hesperis matronalis",
+      "inat_taxon_id": 47697,
+      "original_photo_n": 65,
+      "original_herbarium_n": 128,
+      "eligible_photo_n": 61,
+      "eligible_herbarium_n": 128,
+      "eligible_photo_white_fraction": 0.5245901639344263,
+      "eligible_herbarium_white_fraction": 0.0546875,
+      "support": {
+        "geography": {
+          "candidate_pairs": 83,
+          "max_one_to_one_pairs": 18
+        },
+        "geography_month": {
+          "candidate_pairs": 46,
+          "max_one_to_one_pairs": 16
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 2,
+          "max_one_to_one_pairs": 2
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 46,
+          "max_one_to_one_pairs": 16
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 2,
+          "max_one_to_one_pairs": 2
+        }
+      },
+      "primary": {
+        "pairs": 2,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 2,
+        "herbarium_white_or_mixed": 0,
+        "herbarium_white_or_mixed_fraction": 0,
+        "photo_minus_white_or_mixed": 0.5,
+        "photo_white": 1,
+        "herbarium_white_only": 0,
+        "photo_white_fraction": 0.5,
+        "herbarium_white_fraction": 0,
+        "difference": 0.5,
+        "photo_white_only_pair": 1,
+        "herbarium_white_only_pair": 0,
+        "both_white": 0,
+        "both_nonwhite": 1,
+        "mean_photo_white_palette": 0.5050008150405751,
+        "mean_km": 37.90152965290126,
+        "max_km": 72.38063491319207,
+        "mean_absolute_year_gap": 7.5,
+        "max_absolute_year_gap": 8,
+        "mean_climate_rms": 0.017100666340946917,
+        "max_climate_rms": 0.034201332681893834,
+        "photo_year_min": 2021,
+        "photo_year_max": 2024,
+        "herbarium_year_min": 2014,
+        "herbarium_year_max": 2016,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 16,
+        "herbarium_mixed": 5,
+        "herbarium_fully_pigmented": 9,
+        "herbarium_white_or_mixed": 7,
+        "herbarium_white_or_mixed_fraction": 0.4375,
+        "photo_minus_white_or_mixed": 0.25,
+        "photo_white": 11,
+        "herbarium_white_only": 2,
+        "photo_white_fraction": 0.6875,
+        "herbarium_white_fraction": 0.125,
+        "difference": 0.5625,
+        "photo_white_only_pair": 9,
+        "herbarium_white_only_pair": 0,
+        "both_white": 2,
+        "both_nonwhite": 5,
+        "mean_photo_white_palette": 0.6064101738391124,
+        "mean_km": 46.60832056464241,
+        "max_km": 96.43773822858917,
+        "mean_absolute_year_gap": 31.3125,
+        "max_absolute_year_gap": 66,
+        "mean_climate_rms": 0.06902355236659981,
+        "max_climate_rms": 0.25127428100125876,
+        "photo_year_min": 2019,
+        "photo_year_max": 2024,
+        "herbarium_year_min": 1954,
+        "herbarium_year_max": 2016,
+        "photo_yellow_orange_count": 0
+      }
+    },
+    {
+      "species": "Calystegia sepium",
+      "inat_taxon_id": 57481,
+      "original_photo_n": 48,
+      "original_herbarium_n": 186,
+      "eligible_photo_n": 39,
+      "eligible_herbarium_n": 186,
+      "eligible_photo_white_fraction": 0.8205128205128205,
+      "eligible_herbarium_white_fraction": 0.489247311827957,
+      "support": {
+        "geography": {
+          "candidate_pairs": 31,
+          "max_one_to_one_pairs": 10
+        },
+        "geography_month": {
+          "candidate_pairs": 17,
+          "max_one_to_one_pairs": 7
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 0,
+          "max_one_to_one_pairs": 0
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 16,
+          "max_one_to_one_pairs": 7
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 0,
+          "max_one_to_one_pairs": 0
+        }
+      },
+      "primary": {
+        "pairs": 0
+      },
+      "historical_descriptive": {
+        "pairs": 7,
+        "herbarium_mixed": 1,
+        "herbarium_fully_pigmented": 5,
+        "herbarium_white_or_mixed": 2,
+        "herbarium_white_or_mixed_fraction": 0.2857142857142857,
+        "photo_minus_white_or_mixed": 0.2857142857142857,
+        "photo_white": 4,
+        "herbarium_white_only": 1,
+        "photo_white_fraction": 0.5714285714285714,
+        "herbarium_white_fraction": 0.14285714285714285,
+        "difference": 0.42857142857142855,
+        "photo_white_only_pair": 3,
+        "herbarium_white_only_pair": 0,
+        "both_white": 1,
+        "both_nonwhite": 3,
+        "mean_photo_white_palette": 0.6193906088352519,
+        "mean_km": 44.55203377293696,
+        "max_km": 87.74291866432581,
+        "mean_absolute_year_gap": 47.285714285714285,
+        "max_absolute_year_gap": 83,
+        "mean_climate_rms": 0.12198318622495018,
+        "max_climate_rms": 0.28813035410923493,
+        "photo_year_min": 2018,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1942,
+        "herbarium_year_max": 2004,
+        "photo_yellow_orange_count": 2
+      }
+    },
+    {
+      "species": "Linanthus dianthiflorus",
+      "inat_taxon_id": 77766,
+      "original_photo_n": 44,
+      "original_herbarium_n": 104,
+      "eligible_photo_n": 39,
+      "eligible_herbarium_n": 104,
+      "eligible_photo_white_fraction": 0.6153846153846154,
+      "eligible_herbarium_white_fraction": 0.057692307692307696,
+      "support": {
+        "geography": {
+          "candidate_pairs": 1716,
+          "max_one_to_one_pairs": 35
+        },
+        "geography_month": {
+          "candidate_pairs": 570,
+          "max_one_to_one_pairs": 29
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 84,
+          "max_one_to_one_pairs": 14
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 443,
+          "max_one_to_one_pairs": 29
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 61,
+          "max_one_to_one_pairs": 13
+        }
+      },
+      "primary": {
+        "pairs": 13,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 11,
+        "herbarium_white_or_mixed": 2,
+        "herbarium_white_or_mixed_fraction": 0.15384615384615385,
+        "photo_minus_white_or_mixed": 0.5384615384615384,
+        "photo_white": 9,
+        "herbarium_white_only": 2,
+        "photo_white_fraction": 0.6923076923076923,
+        "herbarium_white_fraction": 0.15384615384615385,
+        "difference": 0.5384615384615384,
+        "photo_white_only_pair": 8,
+        "herbarium_white_only_pair": 1,
+        "both_white": 1,
+        "both_nonwhite": 3,
+        "mean_photo_white_palette": 0.5567593380030522,
+        "mean_km": 49.99697785400382,
+        "max_km": 84.71941902191122,
+        "mean_absolute_year_gap": 5.6923076923076925,
+        "max_absolute_year_gap": 10,
+        "mean_climate_rms": 0.23864538900673235,
+        "max_climate_rms": 0.4785512851341142,
+        "photo_year_min": 2016,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 2009,
+        "herbarium_year_max": 2019,
+        "photo_yellow_orange_count": 1
+      },
+      "historical_descriptive": {
+        "pairs": 29,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 28,
+        "herbarium_white_or_mixed": 1,
+        "herbarium_white_or_mixed_fraction": 0.034482758620689655,
+        "photo_minus_white_or_mixed": 0.6551724137931034,
+        "photo_white": 20,
+        "herbarium_white_only": 1,
+        "photo_white_fraction": 0.6896551724137931,
+        "herbarium_white_fraction": 0.034482758620689655,
+        "difference": 0.6551724137931034,
+        "photo_white_only_pair": 20,
+        "herbarium_white_only_pair": 1,
+        "both_white": 0,
+        "both_nonwhite": 8,
+        "mean_photo_white_palette": 0.5604807248756027,
+        "mean_km": 43.217219980398085,
+        "max_km": 99.75193581277115,
+        "mean_absolute_year_gap": 14.413793103448276,
+        "max_absolute_year_gap": 39,
+        "mean_climate_rms": 0.15686754748230597,
+        "max_climate_rms": 0.37196749672660934,
+        "photo_year_min": 2016,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1981,
+        "herbarium_year_max": 2019,
+        "photo_yellow_orange_count": 2
+      }
+    },
+    {
+      "species": "Persicaria maculosa",
+      "inat_taxon_id": 56166,
+      "original_photo_n": 56,
+      "original_herbarium_n": 219,
+      "eligible_photo_n": 53,
+      "eligible_herbarium_n": 219,
+      "eligible_photo_white_fraction": 0.7358490566037735,
+      "eligible_herbarium_white_fraction": 0.1324200913242009,
+      "support": {
+        "geography": {
+          "candidate_pairs": 61,
+          "max_one_to_one_pairs": 11
+        },
+        "geography_month": {
+          "candidate_pairs": 11,
+          "max_one_to_one_pairs": 6
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 1,
+          "max_one_to_one_pairs": 1
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 11,
+          "max_one_to_one_pairs": 6
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 1,
+          "max_one_to_one_pairs": 1
+        }
+      },
+      "primary": {
+        "pairs": 1,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 1,
+        "herbarium_white_or_mixed": 0,
+        "herbarium_white_or_mixed_fraction": 0,
+        "photo_minus_white_or_mixed": 1,
+        "photo_white": 1,
+        "herbarium_white_only": 0,
+        "photo_white_fraction": 1,
+        "herbarium_white_fraction": 0,
+        "difference": 1,
+        "photo_white_only_pair": 1,
+        "herbarium_white_only_pair": 0,
+        "both_white": 0,
+        "both_nonwhite": 0,
+        "mean_photo_white_palette": 0.5371494595018017,
+        "mean_km": 53.55796304915025,
+        "max_km": 53.55796304915025,
+        "mean_absolute_year_gap": 1,
+        "max_absolute_year_gap": 1,
+        "mean_climate_rms": 0.08568541230148716,
+        "max_climate_rms": 0.08568541230148716,
+        "photo_year_min": 2013,
+        "photo_year_max": 2013,
+        "herbarium_year_min": 2012,
+        "herbarium_year_max": 2012,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 6,
+        "herbarium_mixed": 0,
+        "herbarium_fully_pigmented": 6,
+        "herbarium_white_or_mixed": 0,
+        "herbarium_white_or_mixed_fraction": 0,
+        "photo_minus_white_or_mixed": 0.8333333333333334,
+        "photo_white": 5,
+        "herbarium_white_only": 0,
+        "photo_white_fraction": 0.8333333333333334,
+        "herbarium_white_fraction": 0,
+        "difference": 0.8333333333333334,
+        "photo_white_only_pair": 5,
+        "herbarium_white_only_pair": 0,
+        "both_white": 0,
+        "both_nonwhite": 1,
+        "mean_photo_white_palette": 0.5784639283270877,
+        "mean_km": 55.41327739612891,
+        "max_km": 85.04614027855837,
+        "mean_absolute_year_gap": 32.5,
+        "max_absolute_year_gap": 61,
+        "mean_climate_rms": 0.17957111249839286,
+        "max_climate_rms": 0.3827312898938249,
+        "photo_year_min": 2013,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1964,
+        "herbarium_year_max": 2012,
+        "photo_yellow_orange_count": 1
+      }
+    },
+    {
+      "species": "Solanum carolinense",
+      "inat_taxon_id": 52899,
+      "original_photo_n": 57,
+      "original_herbarium_n": 168,
+      "eligible_photo_n": 50,
+      "eligible_herbarium_n": 168,
+      "eligible_photo_white_fraction": 0.82,
+      "eligible_herbarium_white_fraction": 0.4523809523809524,
+      "support": {
+        "geography": {
+          "candidate_pairs": 138,
+          "max_one_to_one_pairs": 34
+        },
+        "geography_month": {
+          "candidate_pairs": 44,
+          "max_one_to_one_pairs": 19
+        },
+        "geography_month_decade": {
+          "candidate_pairs": 4,
+          "max_one_to_one_pairs": 4
+        },
+        "geography_month_climate": {
+          "candidate_pairs": 44,
+          "max_one_to_one_pairs": 19
+        },
+        "primary_all_conditions": {
+          "candidate_pairs": 4,
+          "max_one_to_one_pairs": 4
+        }
+      },
+      "primary": {
+        "pairs": 4,
+        "herbarium_mixed": 1,
+        "herbarium_fully_pigmented": 1,
+        "herbarium_white_or_mixed": 3,
+        "herbarium_white_or_mixed_fraction": 0.75,
+        "photo_minus_white_or_mixed": 0.25,
+        "photo_white": 4,
+        "herbarium_white_only": 2,
+        "photo_white_fraction": 1,
+        "herbarium_white_fraction": 0.5,
+        "difference": 0.5,
+        "photo_white_only_pair": 2,
+        "herbarium_white_only_pair": 0,
+        "both_white": 2,
+        "both_nonwhite": 0,
+        "mean_photo_white_palette": 0.8184001880619732,
+        "mean_km": 75.39951639906076,
+        "max_km": 99.41087268437064,
+        "mean_absolute_year_gap": 7.25,
+        "max_absolute_year_gap": 10,
+        "mean_climate_rms": 0.10608476490388266,
+        "max_climate_rms": 0.11739767614954018,
+        "photo_year_min": 2020,
+        "photo_year_max": 2024,
+        "herbarium_year_min": 2010,
+        "herbarium_year_max": 2018,
+        "photo_yellow_orange_count": 0
+      },
+      "historical_descriptive": {
+        "pairs": 19,
+        "herbarium_mixed": 4,
+        "herbarium_fully_pigmented": 6,
+        "herbarium_white_or_mixed": 13,
+        "herbarium_white_or_mixed_fraction": 0.6842105263157895,
+        "photo_minus_white_or_mixed": 0.10526315789473684,
+        "photo_white": 15,
+        "herbarium_white_only": 9,
+        "photo_white_fraction": 0.7894736842105263,
+        "herbarium_white_fraction": 0.47368421052631576,
+        "difference": 0.3157894736842105,
+        "photo_white_only_pair": 7,
+        "herbarium_white_only_pair": 1,
+        "both_white": 8,
+        "both_nonwhite": 3,
+        "mean_photo_white_palette": 0.722480570900192,
+        "mean_km": 66.47478709174284,
+        "max_km": 99.41087268437064,
+        "mean_absolute_year_gap": 30.68421052631579,
+        "max_absolute_year_gap": 99,
+        "mean_climate_rms": 0.11796675939909702,
+        "max_climate_rms": 0.34705770252192036,
+        "photo_year_min": 2020,
+        "photo_year_max": 2025,
+        "herbarium_year_min": 1925,
+        "herbarium_year_max": 2018,
+        "photo_yellow_orange_count": 3
+      }
+    }
+  ],
+  "posthoc_mixed_definition_sensitivity": {
+    "original_comparator_run": 46821083835,
+    "original_matched_summary_reconstructed": true,
+    "scope": "Same matched summaries and deterministic matching as original run. Recode every mixed herbarium accession as white-present (permissive record indicator), not an estimate or bound on individual morph frequency. Post hoc descriptive sensitivity, no additional inference.",
+    "primary": {
+      "species": 7,
+      "pairs": 26,
+      "photo_white": 20,
+      "herbarium_white_only": 6,
+      "herbarium_mixed": 2,
+      "herbarium_fully_pigmented": 18,
+      "species_equal_photo_white": 0.8369963369963369,
+      "species_equal_herbarium_white_only": 0.30769230769230765,
+      "species_equal_herbarium_white_or_mixed": 0.4148351648351648,
+      "species_equal_difference_permissive": 0.4221611721611721,
+      "species_positive": 5,
+      "species_zero": 2,
+      "species_negative": 0
+    },
+    "historical_descriptive": {
+      "species": 8,
+      "pairs": 114,
+      "photo_white": 87,
+      "herbarium_white_only": 26,
+      "herbarium_mixed": 15,
+      "herbarium_fully_pigmented": 73,
+      "species_equal_photo_white": 0.77847512722456,
+      "species_equal_herbarium_white_only": 0.2433705353680399,
+      "species_equal_herbarium_white_or_mixed": 0.380665796758696,
+      "species_equal_difference_permissive": 0.39780933046586403,
+      "species_positive": 8,
+      "species_zero": 0,
+      "species_negative": 0
+    }
+  }
+}
