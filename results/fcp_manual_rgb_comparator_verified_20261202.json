@@ -1,0 +1,239 @@
+{
+  "run_id": 46851421299,
+  "job_id": 143356833444,
+  "head_sha": "4a6363628d9a5ef26244f9bd2666ae3dc953c3d0",
+  "artifact_id": 15589880657,
+  "artifact_digest": "sha256:e94ae85aedcabc2343ab41518b27d9a3ed277de0b914bf8747e53711b0075137",
+  "receipt_source": "Successful workflow log; frozen FCP archives and pinned reference Git blob checked by workflow, result artifact digest from GitHub metadata.",
+  "source_reference_commit": "7b3e94da8dc4f0f19949d8c520c3d17b39da7b8a",
+  "source_reference_git_blob": "4708ced3ad26075aba6bd81a98c4cb3384676c63",
+  "source_reference_sha256": "c345b2b4176b632aa8c801c8039894fcc80b0d7bab7633d6276fb14d1bd61d60",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "source_photo_n": 447500,
+  "source_taxa": 4475,
+  "source_classified": 227107,
+  "reference_raw_rows": 6031,
+  "reference_valid_rows_before_duplicate_exclusion": 6030,
+  "reference_duplicate_id_rows_excluded": 0,
+  "reference_unique_valid_observations": 6030,
+  "reference_species_counts": {
+    "Erysimum capitatum": 4185,
+    "Erysimum": 1153,
+    "Erysimum asperum": 342,
+    "Erysimum perenne": 113,
+    "asperum": 104,
+    "Erysimum ammophilum": 69,
+    "Erysimum arenicola": 31,
+    "Erysimum × cheiri": 14,
+    "Erysimum capitatum capitatum": 12,
+    "Erysimum × marshallii": 3,
+    "Erysimum bicolor": 2,
+    "Erysimum inconspicuum": 1,
+    "Erysimum menziesii": 1
+  },
+  "all_id_matched_photos": 18,
+  "all_id_matched_observations": 18,
+  "exact_species_matched_photos": 18,
+  "exact_species_matched_observations": 18,
+  "other_taxonomic_labels_matched_photos": 0,
+  "metadata_error_batches": [],
+  "current_metadata_observations": 18,
+  "raw_photo_columns": [
+    "fcp_source_cohort",
+    "measurement_id",
+    "measurement_batch",
+    "species",
+    "inat_taxon_id",
+    "observation_id",
+    "photo_id",
+    "photo_license",
+    "attribution",
+    "latitude",
+    "longitude",
+    "positional_accuracy_m",
+    "observed_on",
+    "observer_id",
+    "observer",
+    "row_hash",
+    "global_row_index",
+    "shard_index",
+    "morph",
+    "measurement_status",
+    "roi_status",
+    "failure_reasons",
+    "image_sha256",
+    "flower_effective_pixels",
+    "background_effective_pixels",
+    "horizontal_flip_mask_iou",
+    "horizontal_flip_colour_delta_e",
+    "mask_pixels",
+    "nuisance_pixel_fraction",
+    "palette_count_white",
+    "palette_count_yellow",
+    "palette_count_orange",
+    "palette_count_red",
+    "palette_count_pink",
+    "palette_count_magenta",
+    "palette_count_purple",
+    "palette_count_blue",
+    "palette_count_bronze",
+    "palette_count_green",
+    "palette_count_brown",
+    "palette_count_black",
+    "flower_fraction_white",
+    "flower_fraction_yellow",
+    "flower_fraction_orange",
+    "flower_fraction_red",
+    "flower_fraction_pink",
+    "flower_fraction_magenta",
+    "flower_fraction_purple",
+    "flower_fraction_blue",
+    "flower_fraction_bronze",
+    "global_classifiable",
+    "colour_white",
+    "colour_yellow_orange",
+    "colour_red_pink",
+    "colour_blue_purple",
+    "background_palette_count_white",
+    "background_palette_count_yellow",
+    "background_palette_count_orange",
+    "background_palette_count_red",
+    "background_palette_count_pink",
+    "background_palette_count_magenta",
+    "background_palette_count_purple",
+    "background_palette_count_blue",
+    "background_palette_count_bronze",
+    "background_palette_count_green",
+    "background_palette_count_brown",
+    "background_palette_count_black",
+    "h9_selection_order",
+    "query_species",
+    "prospective_rank",
+    "bulk_shard"
+  ],
+  "operational_rgb_groups": {
+    "high_saturation_min": 0.5,
+    "high_value_min": 0.2,
+    "pale_saturation_max": 0.15,
+    "pale_value_min": 0.7
+  },
+  "observation_single_fcp_photo": {
+    "n": 18,
+    "species": 1,
+    "classified": 9,
+    "white_labels": 0,
+    "mean_white_palette": 0.05058091948774623,
+    "reference_groups": {
+      "high_saturation": {
+        "n": 18,
+        "classified": 9,
+        "white_labels": 0,
+        "mean_white_palette": 0.05058091948774623
+      },
+      "pale": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      },
+      "intermediate": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      }
+    },
+    "spearman_saturation_vs_white_palette_descriptive": null
+  },
+  "current_primary_match": {
+    "n": 15,
+    "species": 1,
+    "classified": 8,
+    "white_labels": 0,
+    "mean_white_palette": 0.03425471326961785,
+    "reference_groups": {
+      "high_saturation": {
+        "n": 15,
+        "classified": 8,
+        "white_labels": 0,
+        "mean_white_palette": 0.03425471326961785
+      },
+      "pale": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      },
+      "intermediate": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      }
+    },
+    "spearman_saturation_vs_white_palette_descriptive": null
+  },
+  "current_only_photo_match": {
+    "n": 9,
+    "species": 1,
+    "classified": 6,
+    "white_labels": 0,
+    "mean_white_palette": 0.034343900499196216,
+    "reference_groups": {
+      "high_saturation": {
+        "n": 9,
+        "classified": 6,
+        "white_labels": 0,
+        "mean_white_palette": 0.034343900499196216
+      },
+      "pale": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      },
+      "intermediate": {
+        "n": 0,
+        "classified": 0,
+        "white_labels": 0,
+        "mean_white_palette": null
+      }
+    },
+    "spearman_saturation_vs_white_palette_descriptive": null
+  },
+  "date_agreement_counts": {
+    "matched_photo_rows": 18,
+    "all_calendar_components_agree": 18
+  },
+  "per_species_current_primary": {
+    "Erysimum capitatum": {
+      "n": 15,
+      "species": 1,
+      "classified": 8,
+      "white_labels": 0,
+      "mean_white_palette": 0.03425471326961785,
+      "reference_groups": {
+        "high_saturation": {
+          "n": 15,
+          "classified": 8,
+          "white_labels": 0,
+          "mean_white_palette": 0.03425471326961785
+        },
+        "pale": {
+          "n": 0,
+          "classified": 0,
+          "white_labels": 0,
+          "mean_white_palette": null
+        },
+        "intermediate": {
+          "n": 0,
+          "classified": 0,
+          "white_labels": 0,
+          "mean_white_palette": null
+        }
+      },
+      "spearman_saturation_vs_white_palette_descriptive": null
+    }
+  },
+  "scope": "Author-provided manually selected RGB summaries from a western North American Erysimum complex, joined to FCP via exact iNaturalist observation ID and exact species name. The reference lacks historical photo IDs; current API primary/single-photo matches are stronger but not proof of historical image identity. Saturation and value are calculated from published mean RGB, not mean pixel saturation, and thresholds are descriptive operational indicators, not morph labels. No population-wide accuracy, individual true petal colour, chemical pigment inference, causal climate correction or p-values. No image copying, no observer split, no new human or AI scores."
+}
