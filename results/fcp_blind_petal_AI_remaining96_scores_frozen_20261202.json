@@ -1,0 +1,1161 @@
+{
+  "stage": "Remaining 96 AI-only visual scores frozen before original label access",
+  "reviewer": "ChatGPT single visual reader",
+  "not_human_review": true,
+  "source_intake_run": 46841674203,
+  "source_intake_job": 143323608594,
+  "source_intake_artifact_id": 15585425606,
+  "source_intake_zip_sha256": "c309fa15806b439b60c8004fef61f674924125478468153140dad1f52a7bec92",
+  "source_forms_sha256": "ea3d4a5f63b435e959185806841cee8beaa059784993f9794894c2057b16f127",
+  "source_photos_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "contact_sheets": [
+    {
+      "page": 5,
+      "file": "blind_page_05.jpg",
+      "sha256": "b0944fa44721819d308bd3da3af436fc8fe1778be45e358c562f40a00b09bd13",
+      "slots": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "page": 6,
+      "file": "blind_page_06.jpg",
+      "sha256": "b1b6dd033a26616e4014955a53ce7bf39c8f3b6abbc4b345f9c525614e47a028",
+      "slots": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "page": 7,
+      "file": "blind_page_07.jpg",
+      "sha256": "a15f0fb7bebc636ee3acf5bb8b5d8270ba9bde063fda886355e9ae6a9b4e7232",
+      "slots": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "page": 8,
+      "file": "blind_page_08.jpg",
+      "sha256": "68fa227d07281e952e33af47a34d76298b018dd89e4c240cd322a9308cf03321",
+      "slots": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "page": 9,
+      "file": "blind_page_09.jpg",
+      "sha256": "240307d903a8cca087ff5169bc867112be92eb6a908c1b126f41bb2de910280d",
+      "slots": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "page": 10,
+      "file": "blind_page_10.jpg",
+      "sha256": "49128dc850d0de515642daae61e35053e1c87f035546f2d386cb0ae1c034b8d6",
+      "slots": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "page": 11,
+      "file": "blind_page_11.jpg",
+      "sha256": "1e30944299439f9799f317b42ab0a5b31ccce7977d753ee4f3efe62d433d8cd1",
+      "slots": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "page": 12,
+      "file": "blind_page_12.jpg",
+      "sha256": "1bc019824a915baa9741bb903d263be14addb39f9d9d007f53e64234316fc427",
+      "slots": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "page": 13,
+      "file": "blind_page_13.jpg",
+      "sha256": "0223d3419adc316774fea35fb6a43396f9bc65e29489aba5f3f952d91cc43134",
+      "slots": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "page": 14,
+      "file": "blind_page_14.jpg",
+      "sha256": "4db87f01336e2490b3ab77ce44b79176f1ccedb3a8cf19322ba2bd2b543e6426",
+      "slots": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "page": 15,
+      "file": "blind_page_15.jpg",
+      "sha256": "5f03349ad86dcd6b724e816fd0b61e0d6fbcd0c0a0dbc0745c8ae91c64fbadbe",
+      "slots": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "page": 16,
+      "file": "blind_page_16.jpg",
+      "sha256": "4efd02c5c5499a3c786ac368472feaca80198d2b568d3d0c3e3f4d62a7dee6b4",
+      "slots": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ]
+    }
+  ],
+  "source_intake_status": {
+    "license_not_eligible": 82,
+    "image_acquired": 13,
+    "image_unavailable": 1
+  },
+  "scoring_basis": "Actual contact-sheet pixels in pages 5,6,7,10,11,12,13 viewed for all 13 acquired images. Same operational target as initial pilot: visible open petal/corolla or petal-like perianth; do not force categories when other organs/stages or organ boundaries are uncertain. Prior 32 aggregate results were known but no original classifier labels or key for remaining 96 accessed. Subjective near-boundary colour calls documented. Not independently verified botanical organ homology or human ground truth.",
+  "rows": [
+    {
+      "slot": 33,
+      "blind_id": "5f7cabefb216",
+      "photo_id": 382230181,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 34,
+      "blind_id": "62e6493edb85",
+      "photo_id": 282209393,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Numerous small pale white/pink bell-like floral structures; individual openings and corresponding corolla tissue not confidently resolved at contact-sheet scale."
+    },
+    {
+      "slot": 35,
+      "blind_id": "dd669d2273a5",
+      "photo_id": 251476981,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 36,
+      "blind_id": "93f3d631010a",
+      "photo_id": 718953032,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 37,
+      "blind_id": "5debf3ce19b1",
+      "photo_id": 362380683,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 38,
+      "blind_id": "de7856dab27c",
+      "photo_id": 32573494,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 39,
+      "blind_id": "8083554ba8ac",
+      "photo_id": 243878660,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Distant reddish inflorescences, with buds or slender floral structures; open corolla boundaries and stage cannot be resolved."
+    },
+    {
+      "slot": 40,
+      "blind_id": "7030cb15b54f",
+      "photo_id": 275207606,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 41,
+      "blind_id": "260a4d6b8b55",
+      "photo_id": 672814694,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 42,
+      "blind_id": "0adc80315c85",
+      "photo_id": 473256660,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 43,
+      "blind_id": "6aea963bc707",
+      "photo_id": 160602930,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Yellow clustered small heads seen mainly from the side; cannot reliably isolate open corolla tissue from reproductive structures in this view."
+    },
+    {
+      "slot": 44,
+      "blind_id": "101d4e84390a",
+      "photo_id": 358393210,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 45,
+      "blind_id": "52e6f1c5c62b",
+      "photo_id": 589997545,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 46,
+      "blind_id": "8f436a6aee08",
+      "photo_id": 318347663,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "white",
+      "confidence": "medium",
+      "notes": "Large open fused corolla. Broad lobes predominantly pale cream/off-white with faint pink/lilac shading; localized yellow throat and darker spots excluded from dominant hue. Near white/pale-colour boundary."
+    },
+    {
+      "slot": 47,
+      "blind_id": "ef4b6caa93df",
+      "photo_id": 594463114,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Distinct pale-blue petaloid outer floral segments, but smaller inner organs differ; true corolla versus petaloid sepals cannot be confidently assigned from the image. Do not force a blue petal score."
+    },
+    {
+      "slot": 48,
+      "blind_id": "53e253476700",
+      "photo_id": 447791370,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 49,
+      "blind_id": "e74df06cd00b",
+      "photo_id": 271758356,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Many tiny yellow-green flowers intermixed with leaves; cannot reliably distinguish open petals from other floral organs."
+    },
+    {
+      "slot": 50,
+      "blind_id": "fd36189929b2",
+      "photo_id": 419669321,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 51,
+      "blind_id": "df6ef600a720",
+      "photo_id": 180129000,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 52,
+      "blind_id": "0af9fb375f20",
+      "photo_id": 191449462,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Small pale yellow spike-like flower clusters; individual petals indistinguishable from densely packed stamens or other tissues."
+    },
+    {
+      "slot": 53,
+      "blind_id": "b688bc8d4908",
+      "photo_id": 146217178,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 54,
+      "blind_id": "c9c9c4ad14d3",
+      "photo_id": 78669910,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 55,
+      "blind_id": "c8bab434799b",
+      "photo_id": 493889000,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 56,
+      "blind_id": "02fa89dcf7fc",
+      "photo_id": 526598900,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 57,
+      "blind_id": "729ecee5b819",
+      "photo_id": 147775623,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 58,
+      "blind_id": "1e286690d89c",
+      "photo_id": 195619862,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 59,
+      "blind_id": "24bfc79ece1e",
+      "photo_id": 440435733,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 60,
+      "blind_id": "28fe72ad3cfa",
+      "photo_id": 537369765,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 61,
+      "blind_id": "79187c87e0b7",
+      "photo_id": 692676969,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 62,
+      "blind_id": "dc7a437ba919",
+      "photo_id": 660562450,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 63,
+      "blind_id": "0f329dc1b307",
+      "photo_id": 373909131,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 64,
+      "blind_id": "41fc08f7b586",
+      "photo_id": 267853696,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 65,
+      "blind_id": "3fc73c70ae7a",
+      "photo_id": 498566607,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 66,
+      "blind_id": "25655addbf27",
+      "photo_id": 415766393,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 67,
+      "blind_id": "362c9df4a557",
+      "photo_id": 5624791,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 68,
+      "blind_id": "948c3bae4b41",
+      "photo_id": 102590627,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 69,
+      "blind_id": "99eec6d07829",
+      "photo_id": 38210040,
+      "status": "not_reviewed_unavailable",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: image unavailable at intake."
+    },
+    {
+      "slot": 70,
+      "blind_id": "8115ead15fc6",
+      "photo_id": 403080549,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 71,
+      "blind_id": "55e1eea70521",
+      "photo_id": 550780239,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 72,
+      "blind_id": "c2361f9b6bfc",
+      "photo_id": 604420940,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 73,
+      "blind_id": "afc8743f3c19",
+      "photo_id": 532006347,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 74,
+      "blind_id": "06cc1d5a057d",
+      "photo_id": 484875842,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 75,
+      "blind_id": "af243be96133",
+      "photo_id": 403709190,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "yellow_orange",
+      "confidence": "high",
+      "notes": "Clear open five-petalled flower; broad petals uniformly bright yellow."
+    },
+    {
+      "slot": 76,
+      "blind_id": "215ad1650405",
+      "photo_id": 444416469,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 77,
+      "blind_id": "f0d9b5266891",
+      "photo_id": 593879791,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 78,
+      "blind_id": "bfdca4af08a4",
+      "photo_id": 361591355,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 79,
+      "blind_id": "df6347e2fd85",
+      "photo_id": 372554094,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 80,
+      "blind_id": "10989e8365dc",
+      "photo_id": 412471734,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 81,
+      "blind_id": "f5ce4563de29",
+      "photo_id": 80979432,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 82,
+      "blind_id": "e37d61c1f2d3",
+      "photo_id": 449224182,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 83,
+      "blind_id": "8337a349a779",
+      "photo_id": 151540290,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 84,
+      "blind_id": "7ff117c42f48",
+      "photo_id": 305680855,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 85,
+      "blind_id": "5906f7bf595a",
+      "photo_id": 137202413,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 86,
+      "blind_id": "012ade4a9eee",
+      "photo_id": 316951837,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 87,
+      "blind_id": "dcc5c1bf68c4",
+      "photo_id": 143270185,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 88,
+      "blind_id": "1af8b4464a0e",
+      "photo_id": 253408177,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Yellow globose fluffy inflorescences; visible display appears dominated by filament-like structures, and individual petals cannot be isolated."
+    },
+    {
+      "slot": 89,
+      "blind_id": "6ab4bc6b2a3d",
+      "photo_id": 715821783,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 90,
+      "blind_id": "7fcf3be94292",
+      "photo_id": 633264108,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Open pale-blue outer petaloid segments with different pale inner segments; identity of true petals versus petaloid sepals is uncertain, so no homologous-petal colour assigned."
+    },
+    {
+      "slot": 91,
+      "blind_id": "33761019caf1",
+      "photo_id": 651125535,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 92,
+      "blind_id": "4838a75526dc",
+      "photo_id": 633924055,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 93,
+      "blind_id": "3ab876ce6761",
+      "photo_id": 109748905,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 94,
+      "blind_id": "87cef7d3d48c",
+      "photo_id": 425435335,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 95,
+      "blind_id": "9e750132abc8",
+      "photo_id": 24165413,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "red_pink",
+      "confidence": "medium",
+      "notes": "Single open flower with visible broad pink/pink-lilac petaloid perianth segments and a contrasting localized yellow centre. Predominant pink category, not the centre; anatomical petal/sepal homology not verified."
+    },
+    {
+      "slot": 96,
+      "blind_id": "829c7f3d7245",
+      "photo_id": 652905611,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 97,
+      "blind_id": "220d94d73ce6",
+      "photo_id": 417500311,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 98,
+      "blind_id": "d50bd4fb34d8",
+      "photo_id": 436695553,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 99,
+      "blind_id": "175a3394ba12",
+      "photo_id": 244812583,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 100,
+      "blind_id": "bcf708dec2b4",
+      "photo_id": 487952192,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 101,
+      "blind_id": "939ac8936858",
+      "photo_id": 2719404,
+      "status": "readable",
+      "readable": true,
+      "petal_colour": "red_pink",
+      "confidence": "medium",
+      "notes": "Visible papilionaceous corollas in a hanging cluster, dominant deep wine-red/magenta petals. Some buds present; scored open corollas only. Red/purple boundary remains subjective."
+    },
+    {
+      "slot": 102,
+      "blind_id": "7dd9f445f69f",
+      "photo_id": 216798240,
+      "status": "unresolved_organ",
+      "readable": false,
+      "petal_colour": null,
+      "confidence": "low",
+      "notes": "Wide view of ground vegetation with many small whitish inflorescences; individual open corolla/perianth structures cannot be resolved."
+    },
+    {
+      "slot": 103,
+      "blind_id": "79d0ab3a0345",
+      "photo_id": 537470998,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 104,
+      "blind_id": "1f17b8d6efa0",
+      "photo_id": 195631641,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 105,
+      "blind_id": "3dc1e1c0b794",
+      "photo_id": 479388864,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 106,
+      "blind_id": "6d154a09ef49",
+      "photo_id": 401224631,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 107,
+      "blind_id": "8f744d575980",
+      "photo_id": 442900440,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 108,
+      "blind_id": "26531da8ed2c",
+      "photo_id": 21326241,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 109,
+      "blind_id": "c3649619787b",
+      "photo_id": 368605698,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 110,
+      "blind_id": "e88ec42f2058",
+      "photo_id": 648618457,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 111,
+      "blind_id": "09e7265aab80",
+      "photo_id": 592551274,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 112,
+      "blind_id": "54b0dc907cf7",
+      "photo_id": 8362433,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 113,
+      "blind_id": "0c6379f4c3b8",
+      "photo_id": 364222497,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 114,
+      "blind_id": "a9da1b820540",
+      "photo_id": 464336688,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 115,
+      "blind_id": "e3764aabeadc",
+      "photo_id": 654476799,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 116,
+      "blind_id": "e42e1d96fa8c",
+      "photo_id": 92248406,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 117,
+      "blind_id": "8a9eafbc1c74",
+      "photo_id": 257830068,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 118,
+      "blind_id": "64c11428e6eb",
+      "photo_id": 631846912,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 119,
+      "blind_id": "0fb66143a3ff",
+      "photo_id": 169249412,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 120,
+      "blind_id": "b5ea6b3aab95",
+      "photo_id": 72264249,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 121,
+      "blind_id": "7653a52bc3c6",
+      "photo_id": 315802723,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 122,
+      "blind_id": "15b22e7bc5d7",
+      "photo_id": 436727975,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 123,
+      "blind_id": "7c6090363e58",
+      "photo_id": 418181550,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 124,
+      "blind_id": "2bd64c0f27ca",
+      "photo_id": 162035839,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 125,
+      "blind_id": "79da1fd0f4fd",
+      "photo_id": 137447777,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 126,
+      "blind_id": "fc8f8bdea41a",
+      "photo_id": 455425913,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 127,
+      "blind_id": "54c921cf61e1",
+      "photo_id": 504390014,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    },
+    {
+      "slot": 128,
+      "blind_id": "0faf4e7aca01",
+      "photo_id": 78244759,
+      "status": "not_reviewed_license",
+      "readable": null,
+      "petal_colour": null,
+      "confidence": null,
+      "notes": "Not reviewed: current photo license or attribution outside fixed copying gate."
+    }
+  ]
+}
