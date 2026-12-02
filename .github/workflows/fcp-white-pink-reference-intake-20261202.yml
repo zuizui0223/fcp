@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - scripts/analysis/fcp_manual_rgb_failure_diagnostic_20261202.py
+      - scripts/analysis/fcp4475_full_rejection_census_20261202.py
       - scripts/data/fcp_acquire_leptosiphon_reference_20261202.py
       - .github/workflows/fcp-white-pink-reference-intake-20261202.yml
   workflow_dispatch:
@@ -40,10 +41,20 @@ jobs:
         run: |
           D=/tmp/fcp-rgb-diagnostic
           python scripts/analysis/fcp_manual_rgb_failure_diagnostic_20261202.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --prior "$D/prior.zip" --out "$D/out"
+      - name: Inventory rejection flags and retained fields in all original photographs
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-rgb-diagnostic
+          python scripts/analysis/fcp4475_full_rejection_census_20261202.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --out "$D/full-rejection"
       - uses: actions/upload-artifact@v4
         with:
           name: fcp-manual-rgb-failure-diagnostic-20261202
           path: /tmp/fcp-rgb-diagnostic/out/
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp4475-full-rejection-census-20261202
+          path: /tmp/fcp-rgb-diagnostic/full-rejection/
           retention-days: 90
   white-pink-intake:
     runs-on: ubuntu-24.04
