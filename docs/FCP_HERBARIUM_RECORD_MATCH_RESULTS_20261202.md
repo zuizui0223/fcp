@@ -1,0 +1,16 @@
+# Matched independent herbarium comparator — results, 2 December 2026
+
+Run 46821083835 / job 143254697261 succeeded. Numerical receipt: [results/fcp_sullivan_koski_record_match_verified_20261202.json](../results/fcp_sullivan_koski_record_match_verified_20261202.json). All source hashes and the original 12-species, three-class count table were reproduced. Two workbook taxonomic exceptions were resolved using the authors' own sp codes, not colour outcomes (see matching design).
+
+## Results
+- Published-table unmatched comparison: eight species, 1,482 herbarium records and 441 classified photos. Species-equal white-only accession fraction .273801, photographic white-label fraction .768948, difference .495147.
+- Eligible dated, climate-complete records: 400 classified photos and 1,482 herbarium records. No known duplicate photo observations removed.
+- Fixed primary matching (<=100 km, same calendar month, <=10 years, climate RMS <=.5): 26 one-to-one pairs across seven taxa. Photos 20/26 white; herbarium records 6/26 white-only; species-equal difference .529304. Six taxa positive, one tied. Only Linanthus dianthiflorus has at least five pairs (13 pairs, photo white 9/13, herbarium white-only 2/13). This is insufficient for generalizable cross-taxon validation.
+- Historical descriptive matching (same restrictions except date gap): 114 pairs across eight species, all eight with >=5 pairs; species-equal photo white fraction .778475, herbarium white-only fraction .243371, difference .535105. All eight species positive. This is not a contemporaneous contrast; historical differences can remain.
+
+The workbook metadata explicitly defines colour scores at the population/accession-description level: colornum 0 unpigmented, 0.5 mixed, 1 pigmented; ncm=1 combines mixed and pigmented. FCP assigns a photo region to a colour category. A collector description of pigmentation in a population can coexist with a white photographed individual. These are different measurement units, even under matched geography, season, climate and decade. The comparison does not identify the magnitude of classifier error, colour-frequency change, or pigment investment. It raises a substantial external-comparability limitation and must not be presented as independent biological validation.
+
+## Post hoc coding sensitivity
+The next execution keeps the matching algorithm, all thresholds, input hashes, and the original matched summaries unchanged. It requires exact reconstruction of every prior matched summary field and adds the observed counts of unpigmented, mixed and pigmented herbarium records. A permissive white-present indicator counts all mixed records as white-present. This is a record-level coding sensitivity, not a bound on the underlying individual white-morph frequency. The source scoring and original primary comparator are retained. No new p-values or threshold search.
+
+Run 46821373011 launched; sensitivity result not yet verified at document creation. The original numeric receipt remains immutable. Do not infer pigment biology or claim the external comparison validates the photo assay. Manuscript measurement-scope revision should state both the discrepancy and the limitations.
