@@ -6,7 +6,7 @@ Primary matched comparison: same species and calendar month, <=100 km,
 record per side. No post hoc threshold changes. This compares observations
 from different sampling frames, NOT paired specimens or classifier accuracy.
 """
-import argparse, hashlib, json, zipfile
+import argparse, hashlib, json, zipfile, re
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -43,9 +43,22 @@ def load_herbarium(path,table):
     # and the single pre-identified synonym.
     expected={x["published"].split()[-1]:x for x in table["species"]}
     assert len(expected)==12
-    h["epithet"]=h.species.astype(str).str.lower().str.strip().str.split().str[-1]
+    # Diagnose the original taxonomic storage before attempting a join.
+    # Print only distinct taxonomic labels and counts, not specimens or locations.
+    cols=[k for k in ("genus","species","sp","ncm","colornum") if k in h]
+    audit=(h[cols].astype(str).groupby(cols,dropna=False).size()
+           .rename("rows").reset_index().to_dict("records"))
+    print("FCP_HERBARIUM_TAXONOMY_SCHEMA",json.dumps(audit,allow_nan=False),flush=True)
+    # Accept an exact published epithet token in the species or sp column,
+    # including a binomial, abbreviated binomial or trailing authority.
+    # This does not fuzzy-match or infer identities from the colour outcome.
+    def match_epithet(row):
+        values=" ".join(str(row[k]).lower() for k in ("species","sp") if k in row)
+        hits=[e for e in expected if re.search(r"(?<![a-z])"+re.escape(e)+r"(?![a-z])",values)]
+        return hits[0] if len(hits)==1 else None
+    h["epithet"]=h.apply(match_epithet,axis=1)
     h["source_genus"]=h.genus.astype(str).str.lower().str.strip()
-    assert set(h.epithet)==set(expected)
+    assert h.epithet.notna().all() and set(h.epithet)==set(expected), "Unknown or ambiguous original taxonomy; see FCP_HERBARIUM_TAXONOMY_SCHEMA"
     h["ncm"]=pd.to_numeric(h.ncm,errors="raise")
     assert h.ncm.isin([0,1]).all()
     h["white"]=(h.ncm==0).astype(float)  # published scoring: 0 unpigmented
