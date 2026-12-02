@@ -1,0 +1,59 @@
+name: FCP complete fixed singleton AI comparison
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_blind_petal_ai_all128_comparison_20261202.py
+      - results/fcp_blind_petal_AI_remaining96_scores_frozen_20261202.json
+      - .github/workflows/fcp-blind-petal-ai-all128-20261202.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate both frozen image batches and recover original keys
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-ai-all128
+          mkdir -p "$D/out"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15582576614/zip > "$D/first.zip"
+          echo "2a0a0f68968270f60a077371d577255ff19e3a8a83bf12d5bf0748e034e530e3  $D/first.zip" | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15585425606/zip > "$D/remaining.zip"
+          echo "c309fa15806b439b60c8004fef61f674924125478468153140dad1f52a7bec92  $D/remaining.zip" | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/14912142270/zip > "$D/keys.zip"
+          echo "9b12c0873f77113c70b3255e4eb8c8452a1b0d7f74e80d747f90a8577fee6aee  $D/keys.zip" | sha256sum -c -
+          git show eedbbd84993f8ba8ac9db6470b4705992df3122e:results/fcp_blind_petal_AI_scores_frozen_20261202.json > "$D/first.json"
+          git show 3cc3327891ef7d90a701682ff4606954737f4d4d:results/fcp_blind_petal_AI_remaining96_scores_frozen_20261202.json > "$D/remaining.json"
+      - name: Verify original comparison and summarize complete fixed queue
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-ai-all128
+          python scripts/analysis/fcp_blind_petal_ai_all128_comparison_20261202.py --first-intake "$D/first.zip" --first-scores "$D/first.json" --remaining-intake "$D/remaining.zip" --remaining-scores "$D/remaining.json" --keys "$D/keys.zip" --out "$D/out"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          j=json.loads(Path('/tmp/fcp-ai-all128/out/results.json').read_text())
+          assert j['prior_32_reconstructed']
+          assert j['remaining_96']['slots']==96
+          assert j['remaining_96']['images_acquired']==13 and j['remaining_96']['readable']==4
+          a=j['all_128']
+          assert a['slots']==128 and a['images_acquired']==19 and a['readable']==7
+          assert a['image_status_counts']=={'license_not_eligible':108,'image_acquired':19,'image_unavailable':1}
+          print('FCP_ALL128_FROZEN_READ_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-blind-petal-ai-all128-20261202
+          path: /tmp/fcp-ai-all128/out/
+          retention-days: 90

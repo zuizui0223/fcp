@@ -1,0 +1,41 @@
+name: FCP blinded AI petal pilot comparison
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_blind_petal_ai_comparison_20261202.py
+      - results/fcp_blind_petal_AI_scores_frozen_20261202.json
+      - .github/workflows/fcp-blind-petal-ai-comparison-20261202.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover the frozen image intake and original investigator key
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/fcp-blind-petal-compare/out
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15582576614/zip > /tmp/fcp-blind-petal-compare/intake.zip
+          echo '2a0a0f68968270f60a077371d577255ff19e3a8a83bf12d5bf0748e034e530e3  /tmp/fcp-blind-petal-compare/intake.zip' | sha256sum -c -
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/14912142270/zip > /tmp/fcp-blind-petal-compare/keys.zip
+          echo '9b12c0873f77113c70b3255e4eb8c8452a1b0d7f74e80d747f90a8577fee6aee  /tmp/fcp-blind-petal-compare/keys.zip' | sha256sum -c -
+          git show eedbbd84993f8ba8ac9db6470b4705992df3122e:results/fcp_blind_petal_AI_scores_frozen_20261202.json > /tmp/fcp-blind-petal-compare/scores.json
+      - name: Authenticate pixels and compare frozen AI scores with original labels
+        run: |
+          python scripts/analysis/fcp_blind_petal_ai_comparison_20261202.py --intake /tmp/fcp-blind-petal-compare/intake.zip --keys /tmp/fcp-blind-petal-compare/keys.zip --scores /tmp/fcp-blind-petal-compare/scores.json --out /tmp/fcp-blind-petal-compare/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-blinded-petal-ai-comparison-20261202
+          path: /tmp/fcp-blind-petal-compare/out/
+          retention-days: 90
