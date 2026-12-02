@@ -112,9 +112,9 @@ def main():
     same["only_one_fcp_photo"]=same.observation_id.map(sizes).eq(1)
     ids=sorted(map(int,same.observation_id.unique()))
     photos,errors=current_photos(ids)
-    same["current_metadata_available"]=same.observation_id.map(lambda x:int(x) in photos)
-    same["current_primary_photo_match"]=[bool(photos.get(int(o),[])) and photos[int(o)][0]==int(p) for o,p in zip(same.observation_id,same.photo_id)]
-    same["only_current_photo_match"]=[photos.get(int(o),[])==[int(p)] for o,p in zip(same.observation_id,same.photo_id)]
+    same["current_metadata_available"]=same.observation_id.map(lambda x:int(x) in photos).astype(bool)
+    same["current_primary_photo_match"]=pd.Series([bool(photos.get(int(o),[])) and photos[int(o)][0]==int(p) for o,p in zip(same.observation_id,same.photo_id)],index=same.index,dtype=bool)
+    same["only_current_photo_match"]=pd.Series([photos.get(int(o),[])==[int(p)] for o,p in zip(same.observation_id,same.photo_id)],index=same.index,dtype=bool)
     # Use the recorded dates only as a check on the observation join,
     # not as a replacement for missing historical photo identifiers.
     dt=pd.to_datetime(same.observed_on,errors="coerce",utc=True,format="mixed")
