@@ -1,0 +1,465 @@
+{
+  "run_id": 46896497677,
+  "job_id": 143514209194,
+  "head_sha": "c1887042d7024448911b1a51318b302773dbc842",
+  "artifact_id": 15612670804,
+  "artifact_digest": "sha256:61c620f13cac54153feae4e1b66e942f685e98d5a773b7d4ed2eb995304babbf",
+  "receipt_source": "Successful workflow log and verified source inputs where applicable; output ZIP digest from provider metadata. A completed intake job is not evidence that any reference files were downloaded.",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "source_photos": 447500,
+  "source_taxa": 4475,
+  "classified": 227107,
+  "rejected": 220393,
+  "source_rejection_groups": {
+    "accepted": 227107,
+    "other_flags_present": 78903,
+    "flip_both_only": 78579,
+    "flip_colour_only": 40374,
+    "flip_mask_only": 22537
+  },
+  "rejected_exact_failure_strings": {
+    "horizontal_flip_mask_instability;horizontal_flip_colour_instability": 78579,
+    "no_retained_flower_instance;insufficient_flower_pixels;insufficient_background_pixels;horizontal_flip_mask_instability;horizontal_flip_colour_instability": 56601,
+    "horizontal_flip_colour_instability": 40374,
+    "horizontal_flip_mask_instability": 22537,
+    "not_evaluable_ambiguous_palette_composition": 21076,
+    "insufficient_flower_pixels;horizontal_flip_mask_instability;horizontal_flip_colour_instability": 447,
+    "insufficient_flower_pixels": 234,
+    "not_evaluable_no_biological_palette_mass": 222,
+    "insufficient_flower_pixels;insufficient_background_pixels;horizontal_flip_mask_instability;horizontal_flip_colour_instability": 191,
+    "insufficient_flower_pixels;insufficient_background_pixels": 58,
+    "insufficient_flower_pixels;horizontal_flip_mask_instability": 31,
+    "insufficient_flower_pixels;horizontal_flip_colour_instability": 24,
+    "insufficient_flower_pixels;insufficient_background_pixels;horizontal_flip_colour_instability": 10,
+    "insufficient_flower_pixels;insufficient_background_pixels;horizontal_flip_mask_instability": 8,
+    "HTTPError:HTTP Error 404: Not Found": 1
+  },
+  "rejected_flag_counts_nonexclusive": {
+    "horizontal_flip_colour_instability": 176226,
+    "horizontal_flip_mask_instability": 158394,
+    "insufficient_background_pixels": 56868,
+    "insufficient_flower_pixels": 57604,
+    "no_retained_flower_instance": 56601,
+    "not_evaluable_ambiguous_palette_composition": 21076,
+    "not_evaluable_no_biological_palette_mass": 222,
+    "HTTPError:HTTP Error 404: Not Found": 1
+  },
+  "rejected_any_flip_flag": 198802,
+  "rejected_only_flip_flags": 141490,
+  "pure_flip_share_of_all_rejected": 0.6419895368727682,
+  "species_with_rejections": 4475,
+  "species_with_only_flip_rejected_records": 4475,
+  "median_species_pure_flip_share_among_rejected": 0.6842105263157895,
+  "accepted_vs_rejected": {
+    "accepted": {
+      "n": 227107,
+      "positive_complete_raw_palette": 227107,
+      "positive_complete_stored_fraction": 227107,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 227107,
+          "min": 100,
+          "median": 26105,
+          "max": 452669
+        },
+        "background_effective_pixels": {
+          "finite_n": 227107,
+          "min": 108,
+          "median": 52092,
+          "max": 347814
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 227107,
+          "min": 0.5,
+          "median": 0.8980242989952578,
+          "max": 1
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 227107,
+          "min": 0,
+          "median": 0.867370841355132,
+          "max": 4.999954130087424
+        },
+        "mask_pixels": {
+          "finite_n": 227107,
+          "min": 100,
+          "median": 26105,
+          "max": 452669
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 227107,
+          "min": 0,
+          "median": 0.128505309011707,
+          "max": 0.9999844477795318
+        }
+      },
+      "measurement_status": {
+        "classified_four_state_morph": 227107
+      },
+      "roi_status": {
+        "automated_colour_state_admitted": 227107
+      }
+    },
+    "rejected": {
+      "n": 220393,
+      "positive_complete_raw_palette": 21076,
+      "positive_complete_stored_fraction": 21076,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 220393,
+          "min": 0,
+          "median": 10145,
+          "max": 411745
+        },
+        "background_effective_pixels": {
+          "finite_n": 220392,
+          "min": 0,
+          "median": 21376,
+          "max": 347643
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 220392,
+          "min": 0,
+          "median": 0.259567522500903,
+          "max": 1
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 148608,
+          "min": 0,
+          "median": 7.70907899145617,
+          "max": 148.1173971152597
+        },
+        "mask_pixels": {
+          "finite_n": 220392,
+          "min": 0,
+          "median": 10145,
+          "max": 411745
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 21298,
+          "min": 0,
+          "median": 0.19051031751888636,
+          "max": 1
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 199094,
+        "not_evaluable_ambiguous_palette_composition": 21076,
+        "not_evaluable_no_biological_palette_mass": 222,
+        "image_acquisition_failed": 1
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 199094,
+        "automated_colour_state_admitted": 21298,
+        "not_opened_acquisition_failed": 1
+      }
+    },
+    "pure_flip_rejected": {
+      "n": 141490,
+      "positive_complete_raw_palette": 0,
+      "positive_complete_stored_fraction": 0,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 141490,
+          "min": 100,
+          "median": 18805,
+          "max": 291596
+        },
+        "background_effective_pixels": {
+          "finite_n": 141490,
+          "min": 118,
+          "median": 39260,
+          "max": 323371
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 141490,
+          "min": 0,
+          "median": 0.36282216369851406,
+          "max": 0.9494812810103744
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 126601,
+          "min": 0.0634621630041396,
+          "median": 9.237998188080262,
+          "max": 148.1173971152597
+        },
+        "mask_pixels": {
+          "finite_n": 141490,
+          "min": 100,
+          "median": 18805,
+          "max": 291596
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 141490
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 141490
+      }
+    }
+  },
+  "retained_data_by_rejection_group": {
+    "accepted": {
+      "n": 227107,
+      "positive_complete_raw_palette": 227107,
+      "positive_complete_stored_fraction": 227107,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 227107,
+          "min": 100,
+          "median": 26105,
+          "max": 452669
+        },
+        "background_effective_pixels": {
+          "finite_n": 227107,
+          "min": 108,
+          "median": 52092,
+          "max": 347814
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 227107,
+          "min": 0.5,
+          "median": 0.8980242989952578,
+          "max": 1
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 227107,
+          "min": 0,
+          "median": 0.867370841355132,
+          "max": 4.999954130087424
+        },
+        "mask_pixels": {
+          "finite_n": 227107,
+          "min": 100,
+          "median": 26105,
+          "max": 452669
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 227107,
+          "min": 0,
+          "median": 0.128505309011707,
+          "max": 0.9999844477795318
+        }
+      },
+      "measurement_status": {
+        "classified_four_state_morph": 227107
+      },
+      "roi_status": {
+        "automated_colour_state_admitted": 227107
+      }
+    },
+    "flip_both_only": {
+      "n": 78579,
+      "positive_complete_raw_palette": 0,
+      "positive_complete_stored_fraction": 0,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 78579,
+          "min": 100,
+          "median": 14935,
+          "max": 244643
+        },
+        "background_effective_pixels": {
+          "finite_n": 78579,
+          "min": 118,
+          "median": 31545,
+          "max": 300041
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 78579,
+          "min": 0,
+          "median": 0.1786556219799684,
+          "max": 0.4999790698647913
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 63690,
+          "min": 5.000929905883222,
+          "median": 15.72792155596036,
+          "max": 148.1173971152597
+        },
+        "mask_pixels": {
+          "finite_n": 78579,
+          "min": 100,
+          "median": 14935,
+          "max": 244643
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 78579
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 78579
+      }
+    },
+    "flip_colour_only": {
+      "n": 40374,
+      "positive_complete_raw_palette": 0,
+      "positive_complete_stored_fraction": 0,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 40374,
+          "min": 101,
+          "median": 24441,
+          "max": 268978
+        },
+        "background_effective_pixels": {
+          "finite_n": 40374,
+          "min": 145,
+          "median": 49568,
+          "max": 314174
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 40374,
+          "min": 0.5,
+          "median": 0.6588546278655245,
+          "max": 0.9494812810103744
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 40374,
+          "min": 5.000021363692709,
+          "median": 8.10957794644313,
+          "max": 67.5470650263123
+        },
+        "mask_pixels": {
+          "finite_n": 40374,
+          "min": 101,
+          "median": 24441,
+          "max": 268978
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 40374
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 40374
+      }
+    },
+    "flip_mask_only": {
+      "n": 22537,
+      "positive_complete_raw_palette": 0,
+      "positive_complete_stored_fraction": 0,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 22537,
+          "min": 102,
+          "median": 22867,
+          "max": 291596
+        },
+        "background_effective_pixels": {
+          "finite_n": 22537,
+          "min": 157,
+          "median": 47620,
+          "max": 323371
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 22537,
+          "min": 0,
+          "median": 0.3828283323527489,
+          "max": 0.499990793253296
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 22537,
+          "min": 0.0634621630041396,
+          "median": 2.855073694816636,
+          "max": 4.999746885774121
+        },
+        "mask_pixels": {
+          "finite_n": 22537,
+          "min": 102,
+          "median": 22867,
+          "max": 291596
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 22537
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 22537
+      }
+    },
+    "other_flags_present": {
+      "n": 78903,
+      "positive_complete_raw_palette": 21076,
+      "positive_complete_stored_fraction": 21076,
+      "diagnostic_metrics": {
+        "flower_effective_pixels": {
+          "finite_n": 78903,
+          "min": 0,
+          "median": 0,
+          "max": 411745
+        },
+        "background_effective_pixels": {
+          "finite_n": 78902,
+          "min": 0,
+          "median": 0,
+          "max": 347643
+        },
+        "horizontal_flip_mask_iou": {
+          "finite_n": 78902,
+          "min": 0,
+          "median": 0,
+          "max": 1
+        },
+        "horizontal_flip_colour_delta_e": {
+          "finite_n": 22007,
+          "min": 0,
+          "median": 1.1308795039632,
+          "max": 98.39920283148284
+        },
+        "mask_pixels": {
+          "finite_n": 78902,
+          "min": 0,
+          "median": 0,
+          "max": 411745
+        },
+        "nuisance_pixel_fraction": {
+          "finite_n": 21298,
+          "min": 0,
+          "median": 0.19051031751888636,
+          "max": 1
+        }
+      },
+      "measurement_status": {
+        "not_evaluable_roi_or_flip_gate": 57604,
+        "not_evaluable_ambiguous_palette_composition": 21076,
+        "not_evaluable_no_biological_palette_mass": 222,
+        "image_acquisition_failed": 1
+      },
+      "roi_status": {
+        "automated_colour_state_not_evaluable": 57604,
+        "automated_colour_state_admitted": 21298,
+        "not_opened_acquisition_failed": 1
+      }
+    }
+  },
+  "raw_palette_agreement_with_accepted_fraction": {
+    "accepted_both_available_n": 227107,
+    "max_abs_normalized_difference": 6.661338147750939e-16,
+    "all_match_1e_6": true
+  },
+  "scope": "Complete original source census of recorded rejection flags and retained numeric fields. Counts are not an independently measured false rejection rate or true colour-dependent missingness. Multiple flags may occur together; pure flip means no other recorded flags, not proven cause. Positive raw counts on rejected regions, if present, do not validate those regions or imply usable colour fractions. No failed-photo reconstruction, threshold relaxation, climate coefficient correction, observer split or p-values."
+}
