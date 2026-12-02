@@ -1,0 +1,160 @@
+{
+  "run_id": 46659849442,
+  "job_id": 142686113651,
+  "head_sha": "2251022cbadf4df2094f1e8a63adc5baeed7b6f7",
+  "artifact_id": 15493003992,
+  "artifact_digest": "sha256:a6a9691aed585e09566d36ab1e82652f73a660d0d5331aaeaf41affa6b184161",
+  "receipt_source": "Successful workflow log. Zenodo mirror file checksums and local SHA-256 verified; output ZIP digest supplied by GitHub.",
+  "doi": "10.5061/dryad.7wm37pvrq",
+  "expected_files": [
+    "Flower_Anthocyanin_Climate_Change_code_data.xlsx",
+    "Final_Herbarium_Code.R"
+  ],
+  "attempts": [
+    {
+      "route": "dryad",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/465147/download"
+    }
+  ],
+  "scope": "Source intake and schema inventory only. No row-level comparator result.",
+  "source": {
+    "provider": "Zenodo mirror identified by Clemson University",
+    "record_id": 4533328,
+    "record_api": "https://zenodo.org/api/records/4533328",
+    "files": {
+      "Flower_Anthocyanin_Climate_Change_code_data.xlsx": {
+        "bytes": 501680,
+        "sha256": "5c14a22c4e653e559c12c72a2d91e1203d6625b91189e091eaaa9f6069f7374d",
+        "published_checksum": "md5:5b9f5d980f32e72e4ac75aba5618f185",
+        "public_download": "https://zenodo.org/api/records/4533328/files/Flower_Anthocyanin_Climate_Change_code_data.xlsx/content"
+      },
+      "Final_Herbarium_Code.R": {
+        "bytes": 5999,
+        "sha256": "133257f1edcb9c4d129c2e054e447ad115d1a72173995524560a61f7336c93c3",
+        "published_checksum": "md5:8a757e75c6bfb503be8ef87f2ccadfcd",
+        "public_download": "https://zenodo.org/api/records/4533328/files/Final_Herbarium_Code.R/content"
+      }
+    }
+  },
+  "workbook_sheets": [
+    {
+      "sheet": "full dataset",
+      "max_row": 1945,
+      "max_column": 34,
+      "first_row_schema": [
+        "id",
+        "uniqueID",
+        "date",
+        "lat.x",
+        "lon.x",
+        "PPT",
+        "VPDMIN",
+        "VPDMAX",
+        "TMIN",
+        "TMAX",
+        "TDMEAN",
+        "TMEAN",
+        "database",
+        "herbarium",
+        "CatNum",
+        "Collector",
+        "CollectorNum",
+        "genus",
+        "species",
+        "sp",
+        "day",
+        "month",
+        "year",
+        "lat.y",
+        "lon.y",
+        "alt",
+        "atemp",
+        "tempwm",
+        "tempwq",
+        "apre",
+        "prewq",
+        "color",
+        "colornum",
+        "ncm"
+      ]
+    },
+    {
+      "sheet": "metadata_full dataset",
+      "max_row": 35,
+      "max_column": 2,
+      "first_row_schema": [
+        "Column Name",
+        "Description"
+      ]
+    },
+    {
+      "sheet": "loop_firth dataet",
+      "max_row": 13,
+      "max_column": 12,
+      "first_row_schema": [
+        "species",
+        "ncm",
+        "ppt",
+        "tmin",
+        "vpdmax",
+        "weight",
+        "startyear",
+        "endyear",
+        "yearrange",
+        "ncm.0",
+        "ncm.1",
+        "se.ncm"
+      ]
+    },
+    {
+      "sheet": "metadata_loop_firth dataset",
+      "max_row": 13,
+      "max_column": 2,
+      "first_row_schema": [
+        "Column Name",
+        "Description"
+      ]
+    },
+    {
+      "sheet": "R code",
+      "max_row": 144,
+      "max_column": 1,
+      "first_row_schema": [
+        "library(MASS)"
+      ]
+    }
+  ],
+  "code_schema_lines": [
+    "merge <- read_excel(\"./Merged.data.xlsx\", sheet = \"Merged.data\")",
+    "factors<-scale(factors, center=TRUE, scale=TRUE)",
+    "a5 <- glm(ncm ~ sp*lat.x*lon.x + sp*lat.x*logalt + sp*lon.x*logalt + lat.x*lon.x*logalt +sp*year*logalt + sp*year*lat.x +sp*year*lon.x +month + month%in%year, family = 'binomial', data=scaleds)",
+    "factors2<-scale(factors2, center=TRUE, scale=TRUE)",
+    "win <- glm(ncm ~ SP+PPT+TMIN+VPDMAX+sp, family='binomial', data = merge.sc)",
+    "  coef(glm(ncm ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x, family = \"binomial\"))",
+    "  coef(glm(PPT ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "  coef(glm(TMIN ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "  coef(glm(VPDMAX ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "  summary(glm(ncm ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x, family = \"binomial\"))",
+    "  summary(glm(PPT ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "  summary(glm(TMIN ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "  summary(glm(VPDMAX ~ lat.x+lon.x+logalt+month+year+(month %in% year), data = x))[6]",
+    "ac <- read_excel(\"./Merged.data.xlsx\", sheet = \"A.cernuum\")",
+    "facts<-scale(facts, center=TRUE, scale=TRUE)",
+    "ac.model <- logistf(ncm ~ lon.x + lat.x + logalt + month+year + (month %in% year), data = scaled.ac, pl = TRUE, firth = TRUE)",
+    "hesp <- read_excel(\"./Merged.data.xlsx\", sheet = \"H.matronalis\")",
+    "facts2<-scale(facts2, center=TRUE, scale=TRUE)",
+    "hesp.model <- logistf(ncm ~ lon.x + lat.x + logalt + month+year + (month %in% year), data = scaled.hesp, pl = TRUE, firth = TRUE)",
+    "ld <- read_excel(\"./Merged.data.xlsx\", sheet = \"L.dianthiflorus\")",
+    "facts3<-scale(facts3, center=TRUE, scale=TRUE)",
+    "ld.model <- logistf(ncm ~ lon.x + lat.x + logalt + month+year + (month %in% year), data = scaled.ld, pl = TRUE, firth = TRUE)",
+    "yrmn.coefs <- read_excel(\"./Month Nested Year.xlsx\", sheet = \"final\")",
+    "factors<-scale(factors, center=TRUE, scale=TRUE)",
+    "y <- glm(ncm~ppt+tmin+vpdmax,data=scaled2)",
+    "#y2 <-glm(ncm~ppt+tmin+vpdmax, weights = scaled2$weight, data = scaled2) #with weights",
+    "#yb <- glm(ncm ~ ppt*tmin*vpdmax, data = scaled2)",
+    "#yb2 <- glm(ncm ~ ppt*tmin*vpdmax, data = scaled2, weights = scaled2$weight) #with weights",
+    "#resid.novpd <- resid(glm(ncm~tmin+ppt, data = yrmn.coefs))"
+  ],
+  "status": "acquired"
+}

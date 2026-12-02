@@ -1,0 +1,26 @@
+name: FCP independent herbarium source intake
+on:
+  pull_request:
+    paths:
+      - scripts/data/fcp_acquire_sullivan_koski_20261201.py
+      - .github/workflows/fcp-herbarium-source-intake-20261201.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests==2.32.3 openpyxl==3.1.5
+      - name: Acquire author-deposited dataset and inspect the original schema
+        run: python scripts/data/fcp_acquire_sullivan_koski_20261201.py --out /tmp/fcp-herbarium-intake
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-sullivan-koski-source-intake-20261201
+          path: /tmp/fcp-herbarium-intake/
+          retention-days: 90
