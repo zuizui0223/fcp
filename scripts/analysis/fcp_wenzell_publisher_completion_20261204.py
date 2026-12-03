@@ -43,7 +43,7 @@ def main():
     complete=np.isfinite(numeric.to_numpy(float)).all(axis=1)
     extra_audit=[{"key":list(k),"finite_wavelengths":int(np.isfinite(v).sum()),
                   "finite_visible_wavelengths":int(np.isfinite(v[10:]).sum()),
-                  "missing_wavelengths_nm":[300+10*i for i in np.flatnonzero(~np.isfinite(v))]}
+                  "missing_wavelengths_nm":[int(300+10*i) for i in np.flatnonzero(~np.isfinite(v))]}
                  for k,v in zip(extra,numeric.to_numpy(float))]
     print("FCP_WENZELL_PUBLISHER_ONLY_MISSINGNESS",json.dumps(extra_audit),flush=True)
     # Append only complete real spectra, not placeholder rows.
