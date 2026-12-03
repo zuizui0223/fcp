@@ -44,10 +44,13 @@ def inventory(n,b):
         w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
         sheets=[]
         for s in w:
+            # Published workbook does not supply worksheet dimensions.
+            # Limit inspection to actual occupied cells in a fixed leading window.
             first=[]
-            for r in s.iter_rows(min_row=1,max_row=min(s.max_row or 1,4),max_col=min(s.max_column or 1,30),values_only=True):
-                first.append([str(x)[:100] if x is not None else "" for x in r])
-            sheets.append({"sheet":s.title,"max_row":s.max_row,"max_column":s.max_column,"first_rows":first})
+            for row_i,r in enumerate(s.iter_rows(min_row=1,max_row=18,max_col=18,values_only=True),1):
+                values=[[i+1,str(x)[:100]] for i,x in enumerate(r) if x is not None]
+                if values:first.append({"row":row_i,"cells":values})
+            sheets.append({"sheet":s.title,"first_rows":first})
         w.close()
         return {"name":n,"kind":"xlsx","sheets":sheets}
     if ext in (".csv",".tsv",".txt",".md",".asc"):
@@ -76,11 +79,13 @@ def main():
             for f in meta["files"]:
                 n=Path(f["name"]).name
                 assert n==f["name"] and n not in ("","metadata.json")
-                v={"name":n,"size_advertised":f.get("size"),"download_url":f.get("downloadUrl"),"file_id":f.get("id")}
+                u=f.get("downloadUrl") or f.get("download_url")
+                v={"name":n,"size_advertised":f.get("size"),"download_url":u,"file_id":f.get("id"),"metadata_keys":sorted(f)}
                 rec["files"].append(v)
                 try:
                     if f.get("size",0)>CAP:raise ValueError("advertised size above fixed cap")
-                    b=fetch(f["downloadUrl"])
+                    assert u, "no advertised public download URL"
+                    b=fetch(u)
                     if f.get("size") is not None:assert len(b)==f["size"]
                     md5=f.get("computed_md5") or f.get("supplied_md5")
                     if md5:assert hashlib.md5(b).hexdigest()==md5
