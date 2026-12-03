@@ -1,0 +1,41 @@
+name: FCP exact L parviflorus reference projection
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_lparv_original100_projection_20261203.py
+      - .github/workflows/fcp-lparv-original100-projection-20261203.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  project:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 numpy==2.1.3
+      - name: Authenticate original full-photo archive
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-lparv-projection
+          mkdir -p "$D"/{release,measured,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+      - name: Extract exactly the original focal species
+        run: python scripts/analysis/fcp_lparv_original100_projection_20261203.py --photos /tmp/fcp-lparv-projection/measured/fcp_all4730_original_method_measured_photos.csv.gz --out /tmp/fcp-lparv-projection/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-lparv-original100-projection-20261203
+          path: /tmp/fcp-lparv-projection/out/
+          retention-days: 90

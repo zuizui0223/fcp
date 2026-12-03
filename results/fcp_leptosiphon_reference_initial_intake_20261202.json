@@ -1,0 +1,28 @@
+{
+  "run_id": 46893905440,
+  "job_id": 143505042199,
+  "head_sha": "498f858a65447aa3cc4b4eaa71510d7f304347d6",
+  "artifact_id": 15610672314,
+  "artifact_digest": "sha256:2bbf7f3727f775627884561acda50db2d871dc7c02b7154cf601d6974f4e31ac",
+  "receipt_source": "Verified successful workflow log; output ZIP digest from GitHub metadata. Intake status is distinct from workflow success.",
+  "dataset_doi": "10.5061/dryad.3n5tb2rrp",
+  "paper_doi": "10.1002/ajb2.70018",
+  "article_cited_version": 6,
+  "repositories": [],
+  "attempts": [
+    {
+      "route": "dryad",
+      "error_type": "AssertionError",
+      "message": "article-cited version mismatch"
+    },
+    {
+      "route": "zenodo",
+      "error_type": "ValueError",
+      "message": "exact-title/DOI public mirror candidates: 0"
+    }
+  ],
+  "acquired_files": 0,
+  "schemas": [],
+  "status": "blocked_source_download",
+  "scope": "Public repository source intake only; no inferred observation ID or colour encoding, no external biological result. A checksum is recorded where advertised. Do not conflate a successful workflow receipt with a successful dataset download."
+}

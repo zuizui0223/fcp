@@ -1,0 +1,130 @@
+{
+  "run_id": 46896497677,
+  "job_id": 143514210081,
+  "head_sha": "c1887042d7024448911b1a51318b302773dbc842",
+  "artifact_id": 15611034327,
+  "artifact_digest": "sha256:f6d54a667c569fde0e63e754514c34ffc04ac1b904123ddd498f182568365c5e",
+  "receipt_source": "Successful workflow log and verified source inputs where applicable; output ZIP digest from provider metadata. A completed intake job is not evidence that any reference files were downloaded.",
+  "dataset_doi": "10.5061/dryad.3n5tb2rrp",
+  "paper_doi": "10.1002/ajb2.70018",
+  "article_cited_version": 6,
+  "repositories": [
+    {
+      "provider": "Dryad",
+      "dataset_identifier": "doi:10.5061/dryad.3n5tb2rrp",
+      "version": 8,
+      "version_api": "https://datadryad.org/api/v2/versions/340664",
+      "version_selection": "current_public_version_not_article_v6",
+      "latest_version_metadata": {
+        "id": null,
+        "versionNumber": 8,
+        "versionStatus": "submitted",
+        "curationStatus": "Published",
+        "visibility": "public",
+        "publicationDate": "2025-01-21",
+        "lastModificationDate": "2025-01-21"
+      },
+      "visible_version_inventory": [
+        {
+          "id": null,
+          "versionNumber": 8,
+          "versionStatus": "submitted",
+          "curationStatus": "Published",
+          "visibility": "public",
+          "publicationDate": "2025-01-21",
+          "lastModificationDate": "2025-01-21",
+          "_links": {
+            "self": {
+              "href": "/api/v2/versions/340664"
+            },
+            "stash:dataset": {
+              "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.3n5tb2rrp"
+            },
+            "stash:files": {
+              "href": "/api/v2/versions/340664/files"
+            },
+            "stash:download": {
+              "href": "/api/v2/versions/340664/download"
+            },
+            "curies": [
+              {
+                "name": "stash",
+                "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                "templated": "true"
+              }
+            ]
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "Data_Lparv_field_summary.csv",
+          "repository_file_id": null,
+          "advertised_size": 4442,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801179/download"
+        },
+        {
+          "name": "Data_Lparv_field.csv",
+          "repository_file_id": null,
+          "advertised_size": 79870,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801205/download"
+        },
+        {
+          "name": "Data_Lparv_photopoints.csv",
+          "repository_file_id": null,
+          "advertised_size": 216007,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801209/download"
+        },
+        {
+          "name": "README.md",
+          "repository_file_id": null,
+          "advertised_size": 9196,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801188/download"
+        },
+        {
+          "name": "Ultramafic_alluvium_CFP.zip",
+          "repository_file_id": null,
+          "advertised_size": 224065,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801181/download"
+        },
+        {
+          "name": "Ultramafic_landslides_CFP.zip",
+          "repository_file_id": null,
+          "advertised_size": 1008560,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801182/download"
+        },
+        {
+          "name": "Ultramafic_masses_CFP.zip",
+          "repository_file_id": null,
+          "advertised_size": 9300934,
+          "download_status": "blocked",
+          "error_type": "HTTPError",
+          "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3801183/download"
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "route": "zenodo",
+      "error_type": "ValueError",
+      "message": "exact-title/DOI public mirror candidates: 0"
+    }
+  ],
+  "acquired_files": 0,
+  "schemas": [],
+  "status": "blocked_source_download",
+  "scope": "Public repository source intake only; no inferred observation ID or colour encoding, no external biological result. A checksum is recorded where advertised. Do not conflate a successful workflow receipt with a successful dataset download."
+}

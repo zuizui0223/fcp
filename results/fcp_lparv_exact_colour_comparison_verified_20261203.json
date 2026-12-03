@@ -1,0 +1,404 @@
+{
+  "run_id": 47001165123,
+  "job_id": 143893874106,
+  "head_sha": "ee8682b48bb2b16e2e1810086c20e8c9a55edb14",
+  "artifact_id": 15669877717,
+  "artifact_digest": "sha256:eeeae8cd3e5c209f5febfa59437d749e976bc590f000466216cfcf212adffb78",
+  "receipt_source": "Successful comparison workflow log; original focal projection and locally created minimal reference join were authenticated against SHA256. The complete user-supplied CSV and README were read and hashed locally to construct that join; the full original external ZIP was not mounted in GitHub Actions. Output ZIP digest supplied by GitHub.",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "user_zip_sha256": "59986a546c13ea89a48f1d963cbbd188f7fa8b62d42c8dd4cbe98e920f5ef7ea",
+  "reference_csv_sha256": "feaebe6dbd5412230b94fd0322fa3d654335f855d7df2ae89f00846d7a7e2676",
+  "readme_sha256": "1b11d9a476a57b487022ee7c75c857d24030b63fe087f76e32b20093d9c4a657",
+  "fcp_projection_sha256": "5021ee1a0ec7583c1f9e485edbe198b9e00afc1b24fe75faa2a5da22ddc16856",
+  "reference_join_extract_sha256": "cbadf76bde2699dd06573fff120c0e3e937c94c0df8a275d84597a65df9c966a",
+  "full_source_reconstructed_in_this_run": false,
+  "reference_total": 1071,
+  "reference_photo_ids_unique": 1071,
+  "reference_lobe_counts": {
+    "white": 808,
+    "pink": 240,
+    "yellow": 23
+  },
+  "reference_lobe_throat_counts": {
+    "white": {
+      "light": 769,
+      "dark": 19,
+      "unknown": 20
+    },
+    "pink": {
+      "light": 140,
+      "dark": 87,
+      "unknown": 13
+    },
+    "yellow": {
+      "light": 20,
+      "dark": 0,
+      "unknown": 3
+    }
+  },
+  "fcp_original_species_photos": 100,
+  "fcp_original_species_classified": 80,
+  "fcp_original_species_white": 62,
+  "primary_exact_photo": {
+    "n": 24,
+    "classified": 20,
+    "unclassified": 4,
+    "date_agreement_n": 24,
+    "confusion_including_failures": {
+      "white": {
+        "white": 17,
+        "red_pink": 0,
+        "yellow_orange": 1,
+        "blue_purple": 0,
+        "unclassified": 4
+      },
+      "pink": {
+        "white": 1,
+        "red_pink": 1,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      },
+      "yellow": {
+        "white": 0,
+        "red_pink": 0,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      }
+    },
+    "coarse_agreement_among_classified": 18,
+    "white_vs_rest_agreement_among_classified": 18,
+    "reference_white_classified_nonwhite": 1,
+    "reference_nonwhite_classified_white": 1,
+    "reference_throat_counts": {
+      "light": 24
+    },
+    "unclassified_failure_reasons": {
+      "horizontal_flip_colour_instability": 2,
+      "not_evaluable_ambiguous_palette_composition": 1,
+      "horizontal_flip_mask_instability;horizontal_flip_colour_instability": 1
+    },
+    "by_reference_lobe": {
+      "white": {
+        "n": 22,
+        "classified": 18,
+        "coarse_agreement": 17,
+        "palette_white": {
+          "n": 18,
+          "mean": 0.7826849148946518,
+          "median": 0.8305291894861015,
+          "min": 0.10914641903065761,
+          "max": 0.9005736137667307
+        },
+        "palette_yellow_orange": {
+          "n": 18,
+          "mean": 0.21582702965498504,
+          "median": 0.16942478271310674,
+          "min": 0.09623498572634062,
+          "max": 0.8908535809693424
+        },
+        "palette_red_pink": {
+          "n": 18,
+          "mean": 0.0004162231076174714,
+          "median": 0,
+          "min": 0,
+          "max": 0.005529769703968501
+        }
+      },
+      "pink": {
+        "n": 2,
+        "classified": 2,
+        "coarse_agreement": 1,
+        "palette_white": {
+          "n": 2,
+          "mean": 0.3991143525811265,
+          "median": 0.3991143525811265,
+          "min": 0.1360423432636227,
+          "max": 0.6621863618986302
+        },
+        "palette_yellow_orange": {
+          "n": 2,
+          "mean": 0.1207324689413776,
+          "median": 0.1207324689413776,
+          "min": 0.08790047984537035,
+          "max": 0.15356445803738483
+        },
+        "palette_red_pink": {
+          "n": 2,
+          "mean": 0.4800026479566114,
+          "median": 0.4800026479566114,
+          "min": 0.18422905893478733,
+          "max": 0.7757762369784355
+        }
+      },
+      "yellow": {
+        "n": 0,
+        "classified": 0,
+        "coarse_agreement": 0,
+        "palette_white": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_yellow_orange": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_red_pink": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "same_observation_different_photo_descriptive": {
+    "n": 5,
+    "classified": 4,
+    "unclassified": 1,
+    "date_agreement_n": 5,
+    "confusion_including_failures": {
+      "white": {
+        "white": 4,
+        "red_pink": 0,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 1
+      },
+      "pink": {
+        "white": 0,
+        "red_pink": 0,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      },
+      "yellow": {
+        "white": 0,
+        "red_pink": 0,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      }
+    },
+    "coarse_agreement_among_classified": 4,
+    "white_vs_rest_agreement_among_classified": 4,
+    "reference_white_classified_nonwhite": 0,
+    "reference_nonwhite_classified_white": 0,
+    "reference_throat_counts": {
+      "light": 5
+    },
+    "unclassified_failure_reasons": {
+      "horizontal_flip_mask_instability;horizontal_flip_colour_instability": 1
+    },
+    "by_reference_lobe": {
+      "white": {
+        "n": 5,
+        "classified": 4,
+        "coarse_agreement": 4,
+        "palette_white": {
+          "n": 4,
+          "mean": 0.805409706294685,
+          "median": 0.8577939514906083,
+          "min": 0.582348195724348,
+          "max": 0.9237027264731752
+        },
+        "palette_yellow_orange": {
+          "n": 4,
+          "mean": 0.18233607303530106,
+          "median": 0.14188389901831944,
+          "min": 0.07629727352682483,
+          "max": 0.36927922057774054
+        },
+        "palette_red_pink": {
+          "n": 4,
+          "mean": 0.01225034217549046,
+          "median": 0.0003221494910722502,
+          "min": 0,
+          "max": 0.04835706971981734
+        }
+      },
+      "pink": {
+        "n": 0,
+        "classified": 0,
+        "coarse_agreement": 0,
+        "palette_white": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_yellow_orange": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_red_pink": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "yellow": {
+        "n": 0,
+        "classified": 0,
+        "coarse_agreement": 0,
+        "palette_white": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_yellow_orange": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_red_pink": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "all_observation_matches_descriptive": {
+    "n": 29,
+    "classified": 24,
+    "unclassified": 5,
+    "date_agreement_n": 29,
+    "confusion_including_failures": {
+      "white": {
+        "white": 21,
+        "red_pink": 0,
+        "yellow_orange": 1,
+        "blue_purple": 0,
+        "unclassified": 5
+      },
+      "pink": {
+        "white": 1,
+        "red_pink": 1,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      },
+      "yellow": {
+        "white": 0,
+        "red_pink": 0,
+        "yellow_orange": 0,
+        "blue_purple": 0,
+        "unclassified": 0
+      }
+    },
+    "coarse_agreement_among_classified": 22,
+    "white_vs_rest_agreement_among_classified": 22,
+    "reference_white_classified_nonwhite": 1,
+    "reference_nonwhite_classified_white": 1,
+    "reference_throat_counts": {
+      "light": 29
+    },
+    "unclassified_failure_reasons": {
+      "horizontal_flip_colour_instability": 2,
+      "horizontal_flip_mask_instability;horizontal_flip_colour_instability": 2,
+      "not_evaluable_ambiguous_palette_composition": 1
+    },
+    "by_reference_lobe": {
+      "white": {
+        "n": 27,
+        "classified": 22,
+        "coarse_agreement": 21,
+        "palette_white": {
+          "n": 22,
+          "mean": 0.7868166951492033,
+          "median": 0.8305291894861015,
+          "min": 0.10914641903065761,
+          "max": 0.9237027264731752
+        },
+        "palette_yellow_orange": {
+          "n": 22,
+          "mean": 0.20973776481504247,
+          "median": 0.16942478271310674,
+          "min": 0.07629727352682483,
+          "max": 0.8908535809693424
+        },
+        "palette_red_pink": {
+          "n": 22,
+          "mean": 0.0025678811199580146,
+          "median": 0,
+          "min": 0,
+          "max": 0.04835706971981734
+        }
+      },
+      "pink": {
+        "n": 2,
+        "classified": 2,
+        "coarse_agreement": 1,
+        "palette_white": {
+          "n": 2,
+          "mean": 0.3991143525811265,
+          "median": 0.3991143525811265,
+          "min": 0.1360423432636227,
+          "max": 0.6621863618986302
+        },
+        "palette_yellow_orange": {
+          "n": 2,
+          "mean": 0.1207324689413776,
+          "median": 0.1207324689413776,
+          "min": 0.08790047984537035,
+          "max": 0.15356445803738483
+        },
+        "palette_red_pink": {
+          "n": 2,
+          "mean": 0.4800026479566114,
+          "median": 0.4800026479566114,
+          "min": 0.18422905893478733,
+          "max": 0.7757762369784355
+        }
+      },
+      "yellow": {
+        "n": 0,
+        "classified": 0,
+        "coarse_agreement": 0,
+        "palette_white": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_yellow_orange": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "palette_red_pink": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "scope": "Single species and exact published photo IDs, with human-scored lobe colour. Reference labels are not calibrated spectra. All exact matched throats are light, only two pink reference records, no yellow. Current or original archived pixels not remeasured; identical photo ID not proof of byte-identical historical versions. Include original rejected records and report class compatibility separately from white/nonwhite. No global accuracy or causal correction, no dark-throat effect estimate, no significance claim or observer split. Optional original ZIP can reconstruct the exact minimal join; this run authenticates the local join extract and original projection."
+}
