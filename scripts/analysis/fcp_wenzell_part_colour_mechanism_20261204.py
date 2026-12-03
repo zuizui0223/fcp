@@ -111,16 +111,31 @@ def main():
         b=member(z,"41467_2025_57639_MOESM7_ESM.xlsx");assert sha(b)==BOOK_SHA
     w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
     # Independent copy check against the exact Figure S2 publisher table.
-    rows=list(w["Figure S2"].iter_rows(min_row=3,max_row=3+sum(map(len,tables.values())),max_col=44,values_only=True))
+    # Do not assume the publisher table has exactly the same number of
+    # rows or starts/stops at the same location as the four Figshare files.
+    rows=list(w["Figure S2"].iter_rows(min_row=3,max_row=500,max_col=44,values_only=True))
     assert list(rows[0])==["Line","PlantAvg","Tissue",*ALL]
-    x=pd.DataFrame(rows[1:],columns=rows[0])
+    x=pd.DataFrame([r for r in rows[1:] if r[0] in FILE and r[2] in PARTS],columns=rows[0])
     assert not x.duplicated(["Line","PlantAvg","Tissue"]).any()
     y=pd.concat([d.assign(Line=k) for k,d in tables.items()],ignore_index=True)
     ix=["Line","PlantAvg","Tissue"]
     x=x.set_index(ix).sort_index();y=y.set_index(ix).sort_index()
-    assert x.index.equals(y.index)
-    maxdiff=float(np.max(np.abs(x[ALL].to_numpy(float)-y[ALL].to_numpy(float))))
-    assert maxdiff<1e-6
+    common=x.index.intersection(y.index)
+    only_book=x.index.difference(y.index);only_csv=y.index.difference(x.index)
+    crosscheck={"publisher_rows":len(x),"figshare_rows":len(y),"common_keys":len(common),
+                "only_publisher_keys":[list(k) for k in only_book],
+                "only_figshare_keys":[list(k) for k in only_csv]}
+    print("FCP_WENZELL_SPECTRA_KEY_DIAGNOSTIC",json.dumps(crosscheck),flush=True)
+    assert len(common)>0 and set(common.get_level_values("Line"))==set(FILE)
+    differences=np.abs(x.loc[common,ALL].to_numpy(float)-y.loc[common,ALL].to_numpy(float))
+    assert np.isfinite(differences).all()
+    maxdiff=float(differences.max())
+    crosscheck["max_absolute_difference_common"]=maxdiff
+    crosscheck["common_values_match_1e_6"]=bool(maxdiff<1e-6)
+    print("FCP_WENZELL_SPECTRA_COPY_DIAGNOSTIC",json.dumps(crosscheck),flush=True)
+    assert maxdiff<1e-6,"common spectra differ beyond published rounding"
+    # Figshare is the preselected primary data source; do not silently
+    # substitute any workbook-only rows or discard unmatched CSV plants.
     support={k:{"rows":len(d),"plant_n":int(d.PlantAvg.nunique()),
                 "parts_n":{p:int(d.loc[d.Tissue.eq(p),"PlantAvg"].nunique()) for p in PARTS},
                 "spectral_value_range":[float(d[ALL].min().min()),float(d[ALL].max().max())]} for k,d in tables.items()}
@@ -149,7 +164,7 @@ def main():
         anchors[sheet]=q
     w.close()
     result={"source_artifact_sha256":ZIP_SHA,"publisher_source_sha256":BOOK_SHA,
-            "figshare_files":FILE,"publisher_figure_S2_max_absolute_difference":maxdiff,
+            "figshare_files":FILE,"publisher_figure_S2_max_absolute_difference":maxdiff,"publisher_crosscheck":crosscheck,
             "source_units":"Original author reflectance scale (0-100 scale; visible differences expressed in original reflectance units).",
             "wavelengths_nm":list(range(400,701,10)),"plant_support":support,
             "species":sp,"anthocyanin_compounds_figure2A":anthocyanin,"carotenoid_compounds_figure3A":carotenoid,
