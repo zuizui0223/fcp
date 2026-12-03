@@ -1,0 +1,30 @@
+# Within-corolla colour organization in Leptosiphon parviflorus (3 December 2026)
+
+## Source and scope
+Post hoc reanalysis of the user's uploaded public Grossenbacher et al. dataset (Dryad DOI 10.5061/dryad.3n5tb2rrp, public v8 file inventory, ZIP SHA256 59986a546c13ea89a48f1d963cbbd188f7fa8b62d42c8dd4cbe98e920f5ef7ea). The README, individual field table, field summary and photo table were read directly. See [numerical receipt](../results/fcp_lparv_organ_organization_verified_20261203.json) for input member hashes, exact local execution and numerical output. This is a one-species reanalysis of existing published data, not a new independent multi-species FCP result or a calibration of the photographic assay.
+
+Paired lobe and throat scores: 521 of 526 field individuals, 21 Patch_Name transects and six broader Site regions; 1035 of 1071 photo observations (36 unknown throats). As in the source, pink lobes include light and dark pink; nonpink includes white and yellow. Field throat categories are yellow/dark; photo throat categories are light/dark. They are operationally aligned as non-dark/dark, not calibrated tissue reflectance. No new image measurements.
+
+## Results: different spatial organization within one flower
+Among 21 field transects, 12 contain both pink and nonpink lobes; five contain both throat states. Nine have variable lobes but uniform throats, two have variable throats but uniform lobes. Only three have variation in both binary traits. Field counts (lobe, non-dark throat, dark throat): white 201,20; light pink 45,101; dark pink 114,38; yellow 2,0. Dark throat is therefore not a monotonic function of the three scored lobe pigmentation classes in the pooled sample. This is not proof of independent pigment pathways: the large pooled difference in pink intensity classes may reflect geographic composition. Conditional coupling exists (descriptive Mantel–Haenszel OR 5.5 over field transects); variation in the two traits is not statistically or genetically independent.
+
+Compare the same paired records for both traits. Primary descriptive partition = 1 - equal-group mean probability of mismatch between distinct records within a group / probability of mismatch between independent draws from an equal-group mixture. Retain groups with >=2 records. An initially inspected ratio mixed group-equal within-group weighting with record-equal pooled weighting. That ratio reverses the photo contrast; its unequal-weight baseline is unsuitable for the equal-group interpretation. The correction to a common equal-group reference is explicitly post hoc; the initial values are retained in the receipt. Pair-weighted local/range-wide mismatch is a second descriptive estimand. Neither is causal explained variance.
+
+| Sample | Lobe pink/nonpink partition | Throat dark/non-dark partition | Paired difference (throat - lobe) |
+|---|---:|---:|---:|
+| Field (521 individuals, 21 transects) | .579599 | .845555 | .265957 |
+| Photo (1030 records, 35 half-degree cells, >=2/cell) | .260376 | .377949 | .117573 |
+
+Field equal-group contrast remains positive when omitting any of six broader regions (range .093264 to .360791). Field sample is spatially clustered and sites were selected by the original study; this is a leave-region-out sensitivity, not a confidence interval or independent replicate. Photo cell bootstrap (4999 draws) 95% interval of the equal-group difference [-.047704,.267759]. Thus the photo contrast is directionally consistent but unresolved. Pair-weighted contrasts are .262440 in field and .231507 in photo, descriptive. Do not directly compare their absolute magnitude across the different geographic grains and sampling frames.
+
+## Environmental associations
+Common 1035 photo records, 40 half-degree cells (35 with repeated records), with cell fixed effects, standardized mean annual temperature and climatic water deficit, adjustment for log precipitation, UV-B, substrate, calendar month sine/cosine and linear observation year. Use a paired-outcome linear probability model, 4999 whole-cell bootstrap refits with approximate six-comparison family intervals. Unit = one SD from common photo sample (temperature 1.232676 C, CWD 16.257936 in source units). Estimates (probability change):
+- Temperature: lobe .010995 [-.075636,.126408]; throat -.015595 [-.087491,.054399]; paired difference -.026589 [-.126303,.055191].
+- CWD: lobe -.082372 [-.263552,.218490]; throat .018549 [-.126771,.212264]; paired difference .100920 [-.211541,.307173].
+
+All intervals include zero. This within-cell conditional estimand does not replicate the original paper's broader environmental models and does not negate them. Field equal-transect means regressed within six broader regions on tmean, CWD, and substrate have wide leave-region-out ranges; no formal field CI or climate-response difference claim. No evidence identifying the environmental cause of the organ-specific spatial pattern.
+
+## Interpretation and next decision
+The independent botanical scores reveal that floral colour is not necessarily a single phenotype with identical spatial structure across organs. This supports considering the lobe and throat separately in future multi-species colour research. The present reference cannot establish universal modular evolution, genetic independence, differential selection, or a cross-taxon white-axis mechanism. Do not infer dark-throat measurement bias from the prior FCP exact-photo comparison, because all 24 exact matches have light throats. Keep the new one-species result as a supporting biological example rather than promote it into the principal FCP macroecological result. No change to previous main manuscript claims. The next comparative test needs additional species with genuine paired organ scores or an independently validated organ-specific image assay, not repeated cutoff searches in this one species.
+
+The locally executed script and full numerical output are provided with the conversation; the numerical receipt preserves their SHA256 and source hashes. No claim that the user-uploaded ZIP was mounted or executed by GitHub Actions.
