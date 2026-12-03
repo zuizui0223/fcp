@@ -1,0 +1,57 @@
+name: FCP exact-photo independent lobe-colour comparison
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_lparv_exact_colour_comparison_20261203.py
+      - data/frozen/fcp_lparv_reference_join_20261203.csv
+      - .github/workflows/fcp-lparv-exact-colour-comparison-20261203.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 numpy==2.1.3
+      - name: Authenticate original focal projection and local reference join
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-lparv-compare
+          mkdir -p "$D/out"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15669911917/zip > "$D/projection.zip"
+          echo "61d3043c9085a125bfdce14e420825254f46d7c710474af4f389b6e298f34bc8  $D/projection.zip" | sha256sum -c -
+          unzip -q "$D/projection.zip" -d "$D/input"
+          echo "5021ee1a0ec7583c1f9e485edbe198b9e00afc1b24fe75faa2a5da22ddc16856  $D/input/fcp_lparv_original100.csv" | sha256sum -c -
+          echo "cbadf76bde2699dd06573fff120c0e3e937c94c0df8a275d84597a65df9c966a  data/frozen/fcp_lparv_reference_join_20261203.csv" | sha256sum -c -
+      - name: Compare independent human labels and original classifier outcomes
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-lparv-compare
+          python scripts/analysis/fcp_lparv_exact_colour_comparison_20261203.py --projection "$D/input/fcp_lparv_original100.csv" --join data/frozen/fcp_lparv_reference_join_20261203.csv --out "$D/out"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          j=json.loads(Path('/tmp/fcp-lparv-compare/out/results.json').read_text())
+          assert j['primary_exact_photo']['n']==24
+          assert j['same_observation_different_photo_descriptive']['n']==5
+          assert j['all_observation_matches_descriptive']['n']==29
+          assert j['primary_exact_photo']['reference_throat_counts']=={'light':24}
+          for k in ('primary_exact_photo','same_observation_different_photo_descriptive','all_observation_matches_descriptive'):
+              a=j[k]
+              assert a['classified']+a['unclassified']==a['n']
+              assert sum(sum(x.values()) for x in a['confusion_including_failures'].values())==a['n']
+          print('FCP_LPARV_EXACT_COMPARISON_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-lparv-exact-colour-comparison-20261203
+          path: /tmp/fcp-lparv-compare/out/
+          retention-days: 90
