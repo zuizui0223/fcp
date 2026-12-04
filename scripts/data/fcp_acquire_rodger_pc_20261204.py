@@ -21,7 +21,7 @@ def main():
     md5=f.get("computed_md5") or f.get("supplied_md5")
     if md5:assert hashlib.md5(b).hexdigest()==md5
     (a.out/FILE).write_bytes(b)
-    d=pd.read_csv(io.BytesIO(b),low_memory=False)
+    d=pd.read_csv(io.BytesIO(b),encoding="latin-1",low_memory=False)
     assert len(d)==1528
     cols=[]
     for k in d:
@@ -30,7 +30,7 @@ def main():
         if q.nunique()<=25:z["counts"]={str(v):int(n) for v,n in q.value_counts().items()}
         elif pd.api.types.is_numeric_dtype(q):z["range"]=[float(q.min()),float(q.max())]
         cols.append(z)
-    j={"paper_doi":"10.1126/sciadv.abd3524","data_doi":DOI,"file":FILE,"file_id":f["id"],"sha256":SHA,"md5":md5,"bytes":len(b),"download_url":url,"license":m.get("license"),"title":m.get("title"),"description":m.get("description"),"rows":len(d),"columns":cols,"other_files":[{"name":x["name"],"id":x["id"],"size":x["size"]} for x in m["files"]],"scope":"Source intake and schema only; no inferred units or numerical association."}
+    j={"paper_doi":"10.1126/sciadv.abd3524","data_doi":DOI,"file":FILE,"file_id":f["id"],"sha256":SHA,"md5":md5,"bytes":len(b),"download_url":url,"license":m.get("license"),"title":m.get("title"),"description":m.get("description"),"rows":len(d),"columns":cols,"other_files":[{"name":x["name"],"id":x["id"],"size":x["size"]} for x in m["files"]],"encoding":"latin-1","scope":"Source intake and schema only; no inferred units or numerical association."}
     (a.out/"intake.json").write_text(json.dumps(j,indent=2,allow_nan=False)+"\n")
     print("FCP_PC_INTAKE_COMPLETE",json.dumps(j,allow_nan=False),flush=True)
 if __name__=="__main__":main()
