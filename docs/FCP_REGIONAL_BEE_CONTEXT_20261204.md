@@ -10,4 +10,12 @@ Use pure between-cell centroid differences for two outcomes: half the squared Eu
 
 Interpretation is exploratory and conditional on sparse and uneven documentation. Spatial macroclimate and geographic distance adjustment are not causal identification; local bee distributions, native status, dates, and uncertainty are not harmonized. No inference about inherited morphs, local selection, phenology, fitness or actual pollinator availability. No new observer split and no automatic manuscript upgrade or merge. The new outcome and exposure change the estimand; this is not replication of PR #290.
 
-Execution and results require successful source-authenticated workflow; not yet claimed here.
+Execution and results are documented below.
+
+## Verified execution and decision
+
+[Run 47308927519](https://github.com/zuizui0223/fcp/actions/runs/47308927519), job 144958969918, head 56f032dd7cbcb9dfe5856f368add2adaf7101d94, passed. All input identities and coverage QA passed. [Numerical receipt](../results/fcp_regional_bee_context_verified_20261204.json); artifact 15827826209, zip SHA256 2f761a8d81a8df90209172ef316c458b1496dcbd4051fe7ca0bb6e0ba1f75008.
+
+The exact all-host floral filter retains 217,322 records; 113,095 explicitly mention iNaturalist and are excluded. The remaining 104,227 records reduce to 40,402 host-specific fine-cell incidences in 300 regional cells. Of 14,452 photo cells with at least three classified photos, 1,069 focal-species cells (587 taxa) meet the regional support thresholds. Only 16 taxa have six or more matched cells. Two taxa in two genera meet the final rank and residual-support gates (15 cells, 49 dependent pairs). The categorical centroid mean slope is -0.0263746 (one positive, one negative); continuous centroid mean +0.1731205 (two positive). No multiplicity-adjusted interval is estimable under the fixed >=20 taxa / >=10 genera gate. Do not interpret these two selected taxa as a general direction or infer equivalence.
+
+**Decision:** insufficient multitaxon support. Stop re-parameterizing this interaction source to obtain a geographic association. No change to cell widths, incidence requirements, source exclusion, or frozen primary manuscript. If pursuing a distinct regional species-pool hypothesis, first audit the support of an independently archived bee-occurrence source (not restricted to documented floral interactions). Occurrence composition measures documented geographic context, not visits, pollination, abundance, or fitness. Freeze the new eligibility criteria and report coverage before estimating any colour associations. No claim of independence from all shared collection biases.
