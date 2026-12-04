@@ -1,0 +1,130 @@
+{
+  "stage": "Outcome-independent geographic transfer of documented bee-partner genus composition",
+  "bee_source_sha256": "328a5116a6337d360af7f43cd482dca57220d83a0afdf6c8cc4609391d608b0b",
+  "genus_ledger_sha256": "6d3c514b4080f60ae01c8c1282652814a28a2618c6d3e5a9cf857383be69ea74",
+  "interaction_source": {
+    "record": 18303036,
+    "doi": "10.5281/zenodo.18303036",
+    "filename": "GloBI_Curated.csv",
+    "bytes": 611932610,
+    "md5": "a8e280aad62f2f6d99ff00f84ef30cd1",
+    "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+    "url": "https://zenodo.org/api/records/18303036/files/GloBI_Curated.csv/content"
+  },
+  "interaction_coverage": {
+    "source_rows": 981982,
+    "valid_geo_records": 781108,
+    "exact_host_valid_geo_bee_species_records": 352505,
+    "explicit_flower_or_pollination_records": 173449,
+    "interaction_types": {
+      "hashost": 19350,
+      "interactswith": 453388,
+      "adjacentto": 4479,
+      "visitsflowersof": 230806,
+      "pollinates": 194082,
+      "mutualistof": 2810,
+      "visits": 29537,
+      "eats": 47417,
+      "parasiteof": 4,
+      "preyson": 10,
+      "symbiontof": 3,
+      "cooccurswith": 12,
+      "providesnutrientsfor": 74,
+      "commensalistof": 10
+    },
+    "plant_level_counts": {
+      "species_level": 649663,
+      "genus_level": 332319
+    },
+    "source_columns": [
+      "id",
+      "bee_species",
+      "bee_genus",
+      "bee_tribe",
+      "bee_family",
+      "interactionTypeName",
+      "plant_species",
+      "plant_genus",
+      "plant_family",
+      "x",
+      "y",
+      "coordinated",
+      "plant_level",
+      "database",
+      "sourceCitation",
+      "referenceCitation",
+      "referenceDoi",
+      "referenceUrl",
+      "sourceArchiveURI",
+      "sourceDOI",
+      "sourceCatalogNumber",
+      "sourceInstitutionCode",
+      "sourceCollectionCode",
+      "taxonomy_status",
+      "bee_endemic",
+      "plant_endemic"
+    ],
+    "source_encoding": "latin-1 (byte-preserving decode of mixed/legacy text; ASCII name/type matching only)",
+    "explicit_inaturalist_records": 94632
+  },
+  "support": {
+    "inat_partner_incidence_units": 54935,
+    "matched_inat_partner_incidence_units": 51581,
+    "eligible_host_cells": 2392,
+    "eligible_host_taxa": 511,
+    "evaluated_taxa": 144,
+    "evaluated_genera": 107,
+    "evaluated_host_cells": 1712,
+    "heldout_blocks": 46,
+    "folds_ge5_taxa": 5
+  },
+  "status": "transport_support_pass",
+  "species_equal_baseline_logloss": 1.9521440556660299,
+  "species_equal_augmented_logloss": 2.0948601732234056,
+  "gain_nats": -0.14271611755737568,
+  "relative_logloss_reduction": -0.07310736989063236,
+  "outside_vocab_fraction": 0,
+  "folds_positive": 0,
+  "folds": [
+    {
+      "fold": 0,
+      "test_taxa": 103,
+      "test_cells": 272,
+      "gain_nats": -0.24314780595143945
+    },
+    {
+      "fold": 1,
+      "test_taxa": 111,
+      "test_cells": 506,
+      "gain_nats": -0.07965422689208104
+    },
+    {
+      "fold": 2,
+      "test_taxa": 116,
+      "test_cells": 401,
+      "gain_nats": -0.02618353973005073
+    },
+    {
+      "fold": 3,
+      "test_taxa": 20,
+      "test_cells": 53,
+      "gain_nats": -0.48957505039635646
+    },
+    {
+      "fold": 4,
+      "test_taxa": 118,
+      "test_cells": 480,
+      "gain_nats": -0.19378499652976658
+    }
+  ],
+  "scope": "No FCP colour data. Fixed 100 km cells; specimen BeeBDC genus incidence pool; explicitly iNaturalist-mention GloBI floral partner records thinned by host, bee species and 10 km cell. Unknown genus bucket, >=5 partner units per cell, >=3 training cells per host. Five frozen 500 km block folds. Baseline mean host training-cell frequency +5% uniform smoothing; augmented by ratio of test region composition (+10% uniform smoothing) to mean same-host training-region composition, normalized. Held-out logloss averaged by cell then species. No inferential p value; >=20 taxa, >=10 genera, >=10 blocks, >=4 folds with >=5 taxa. Shared sources, historical and reporting bias remain; recorded visits are not effective pollination or fitness. Proxy validation does not change the frozen colour null.",
+  "execution": {
+    "run_id": 47323650332,
+    "job_id": 145009159128,
+    "head_sha": "e9cd2f45aadf1b2a0689907870788d3484f4992f",
+    "artifact_id": 15835111966,
+    "artifact_zip_sha256": "6246b5ce58520adc1d84f62d394818a4bcfa878f6dd1eec81c42a33332597d70",
+    "qa": "FCP_BEEBDC_PARTNER_PROXY_QA_PASS",
+    "source": "verified Actions job log"
+  }
+}
