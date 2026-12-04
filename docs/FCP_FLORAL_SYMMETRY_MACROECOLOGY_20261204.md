@@ -17,3 +17,24 @@ Primary contrast bilateral minus radial, only within mixed source families. Fami
 ## Execution
 
 Draft PR #287, head initiating run 9ae5bfa0f353f1f010ffb0be1c0c0aeed123c965. Run 47276686420 started with pinned cross-repository sources and original FCP artifact. Numeric results require successful execution and inspection. Prior FCP manuscript and original estimates unchanged.
+
+## Completed results and decision
+
+Run 47276686420, job 144852031895, succeeded. All pinned input hashes, source-state correspondence, full taxon ledger and matched-model-support checks passed. [Numerical receipt](../results/fcp4475_floral_symmetry_macroecology_verified_20261204.json). Of 4,475 FCP names, 3,095 have unique noncontroversial source states (1,209 bilateral, 1,886 radial), 753 are from excluded families, 623 do not match, and four overlap known audit conflicts. The existing island checkpoint overlaps 1,194 names; excluding those four conflicts gives 1,190 strict matches (534 bilateral, 656 radial; 430 genera, 34 families).
+
+On common eligible outcome support the strict panel retains 1,148 taxa for diversity and 315 for geography. Restricting to mixed families leaves 655 taxa in 226 genera/nine families for diversity, and 162 in 77 genera/six families for geography. The broader secondary panel retains 2,011 taxa in 671 genera/47 mixed families for diversity and 459 taxa in 210 genera/26 mixed families for geography. These are model sample sizes, not total matched coverage. In the strict geography panel no genus contains both states; the contrast is between genera within families, not within genera.
+
+Strict primary estimates (bilateral minus radial, approximate family-of-12 intervals), excluding the classified-colour count from the adjustment set:
+
+| Outcome | Coefficient | Adjusted interval |
+|---|---:|---:|
+| Categorical photo diversity | -.009738 | [-.090664,.070854] |
+| Continuous Hellinger diversity | .010924 | [-.024594,.045036] |
+| Categorical spatial partition, 250 km | -.014825 | [-.045247,.016423] |
+| Continuous spatial partition, 250 km | -.007321 | [-.025654,.010844] |
+| Symmetry × thermal partition, categorical | -.012713 | [-.040256,.013213] |
+| Symmetry × thermal partition, continuous | .002725 | [-.016030,.021282] |
+
+Including classified-colour count on identical support gives -.033082, .000049, -.014643, -.006856, -.012570, .003260, respectively. All 12 strict intervals and all 12 broad secondary intervals contain zero. The broad count-adjusted categorical diversity coefficient has nominal interval excluding zero (-.028059; nominal [-.051176,-.004900]), but family-adjusted interval [-.061553,.005445] and count-omitted coefficient -.002435 preclude a robust biological interpretation. No inference from differing significance or a pooled raw mean. The broad sample is not an independent replication of the strict sample.
+
+The data do not support a general floral-symmetry association with the magnitude, geography or thermal-landscape relationship of photo-colour diversity under these models. This does not establish equivalence or prove that pollinators or flower architecture are unimportant; symmetry is a coarse species-level trait, does not measure access or specialization, and the primary mixed-family sample has limited independent evolutionary replication. Conditional genus-cluster uncertainty is not phylogenetic control. Do not tune the comparison to extract a positive result. Keep the main FCP geographic and environmental claims unchanged. A subsequent structural-complexity investigation should target genuinely measured corolla accessibility/shape or pollinator guild information rather than equating them with symmetry; any new hypothesis needs an explicit source and separate testing family.
