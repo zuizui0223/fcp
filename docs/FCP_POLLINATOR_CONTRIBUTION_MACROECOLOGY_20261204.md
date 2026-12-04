@@ -17,3 +17,19 @@ Experiment locations are not aligned with FCP photo populations; between-species
 ## Execution
 
 Draft PR #288. Source intake verified. Macroecology run 47303496186 on commit 575430667a66b3c6e0923dbe05fd1993d2ce866f initiated; actual effects require successful output. Main manuscript unchanged.
+
+## Verified results
+
+Run 47303496186, job 144940608321, passed. [Numerical receipt](../results/fcp4475_pollinator_contribution_macroecology_verified_20261204.json). The author metadata defines pc.comb.r as the PC used in the original analyses, taxon.population.code as the population identifier, flower.specialised as morphological specialization (g/s), and number.poll.groups.8.cats as the number of pollinator functional groups known for the taxon. The selected fecundity-specific PC, clamped to [0,1], reproduces the published combined value in all 1,528 rows. Restricting to 1,459 native-population records yields 1,120 exact binomial species with no source family conflicts. Of these, 165 match the FCP landscape (59 families, 128 genera); mean species PC .691889, 9 species at zero and 46 at one, 33 with multiple sampled populations. Morphological specialization is recorded for all 165 (91 generalized, 74 specialized), consistent recorded guild count for 110. These latter variables are coverage only in this run.
+
+155 matched species meet the original diversity support. 123 species in 91 genera/24 families retain within-family PC variation and complete common diversity outcomes. Results per unit PC (from 0 to 1), approximate family-of-14 intervals:
+
+| Outcome | Omit classifiable count | Include classifiable count |
+|---|---:|---:|
+| Four-category D | +.116032 [-.051985,.276473] | +.100801 [-.043845,.249047] |
+| Continuous Hellinger D | +.062028 [-.022881,.143357] | +.053763 [-.021710,.129137] |
+| White fraction | -.042136 [-.270411,.173979] | -.044943 [-.270247,.168514] |
+
+The positive diversity directions persist in both measurements and both count-adjustment regimes. Nominal marginal intervals exclude zero in three of the four diversity coefficients, but every family-adjusted interval includes zero. Do not declare a confirmed relationship; outcome representations and adjustment regimes share the same species and are not independent replications. White fraction remains unresolved. Only 42 species satisfy the original matched spatial support before family restriction; 26 species in 22 genera/eight families remain after requiring within-family PC variation. All spatial main and interaction effects are unestimable under the fixed n>=50 rule; this is not evidence of no geographic or temperature association. Six of 14 planned coefficients were estimable, none excludes zero after family adjustment. No cutoff relaxation or new observer split.
+
+The cross-species comparison cannot identify colour-specific pollinator selection; experiment sites and photo sites are not aligned. PC is a realized reproductive contribution in original experimental populations, not an intrinsic genetic dependence or measure of present-day pollinator availability. Further work should separate morphological specialization and functional guild breadth from PC using their actual recorded values, while preserving missingness and accounting for the limited sample. Do not upgrade the main FCP manuscript or treat this direction as a confirmed explanation.
