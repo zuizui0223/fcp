@@ -26,12 +26,14 @@ def main():
     raw["genus"]=raw.Genus.astype(str).str.strip()
     raw["source_epithet"]=raw.Species.astype(str).str.strip()
     raw["source_group"]=raw.genus+" "+raw.source_epithet
-    raw["continent"]=raw.Hemisphere.astype(str).str.strip()
+    raw["continent"]=raw.Hemisphere.astype(str).str.strip().str.upper()
     for k in ("UVP","Latitude","Longitude","Year","MonthQuant"):raw[k]=pd.to_numeric(raw[k],errors="coerce")
     name=raw.Genus.notna()&raw.Species.notna()&raw.genus.ne("")&raw.source_epithet.ne("")
     numeric=(raw.UVP.between(0,1)&raw.Latitude.between(-90,90)&raw.Longitude.between(-180,180)&raw.Year.between(1941,2017)&raw.MonthQuant.between(1,12)&raw.Year.mod(1).eq(0)&raw.MonthQuant.mod(1).eq(0)&raw.PROJECT_ID.notna())
     duplicate=raw.PROJECT_ID.notna()&raw.PROJECT_ID.duplicated(keep=False)
-    eligible=name&numeric&~duplicate&raw.continent.isin(["EA","AU","Nam"])
+    eligible=name&numeric&~duplicate&raw.continent.isin(["EA","AU","NAM"])
+    assert set(raw.continent)=={"EA","AU","NAM"}
+    assert raw.continent.value_counts().to_dict()=={"EA":643,"NAM":312,"AU":283}
     strict=name&raw.genus.str.fullmatch(r"[A-Z][a-zA-Z-]+")&raw.source_epithet.str.fullmatch(r"[a-z][a-z-]+")
     prior=raw.loc[strict&numeric&~duplicate]
     assert len(prior)==1172 and prior.source_group.nunique()==43
