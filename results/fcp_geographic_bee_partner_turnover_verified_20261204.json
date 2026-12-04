@@ -1,0 +1,119 @@
+{
+  "stage": "Exploratory regional recorded bee-partner turnover and within-species photo-colour difference",
+  "source": {
+    "record": 18303036,
+    "doi": "10.5281/zenodo.18303036",
+    "filename": "GloBI_Curated.csv",
+    "bytes": 611932610,
+    "md5": "a8e280aad62f2f6d99ff00f84ef30cd1",
+    "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+    "url": "https://zenodo.org/api/records/18303036/files/GloBI_Curated.csv/content"
+  },
+  "source_article_doi": "10.1038/s41597-026-06970-5",
+  "photo_source_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "photo_coverage": {
+    "source_photos": 447500,
+    "classified_photos": 227107,
+    "coordinate_climate_eligible_photos": 227078,
+    "photo_species_cells": 141973
+  },
+  "interaction_coverage": {
+    "source_rows": 981982,
+    "valid_geo_records": 781108,
+    "exact_host_valid_geo_bee_species_records": 352505,
+    "explicit_flower_or_pollination_records": 173449,
+    "interaction_types": {
+      "hashost": 19350,
+      "interactswith": 453388,
+      "adjacentto": 4479,
+      "visitsflowersof": 230806,
+      "pollinates": 194082,
+      "mutualistof": 2810,
+      "visits": 29537,
+      "eats": 47417,
+      "parasiteof": 4,
+      "preyson": 10,
+      "symbiontof": 3,
+      "cooccurswith": 12,
+      "providesnutrientsfor": 74,
+      "commensalistof": 10
+    },
+    "plant_level_counts": {
+      "species_level": 649663,
+      "genus_level": 332319
+    },
+    "source_columns": [
+      "id",
+      "bee_species",
+      "bee_genus",
+      "bee_tribe",
+      "bee_family",
+      "interactionTypeName",
+      "plant_species",
+      "plant_genus",
+      "plant_family",
+      "x",
+      "y",
+      "coordinated",
+      "plant_level",
+      "database",
+      "sourceCitation",
+      "referenceCitation",
+      "referenceDoi",
+      "referenceUrl",
+      "sourceArchiveURI",
+      "sourceDOI",
+      "sourceCatalogNumber",
+      "sourceInstitutionCode",
+      "sourceCollectionCode",
+      "taxonomy_status",
+      "bee_endemic",
+      "plant_endemic"
+    ],
+    "source_encoding": "latin-1 (byte-preserving decode of mixed/legacy text; ASCII name/type matching only)",
+    "explicit_inaturalist_records": 94632
+  },
+  "joined_coverage": {
+    "source_exact_host_species": 2478,
+    "incidence_units": 85161,
+    "bee_species": 1848,
+    "documented_host_cells": 24959,
+    "overlap_host_cells": 6991,
+    "overlap_taxa": 1889,
+    "eligible_host_cells": 341,
+    "eligible_taxa": 218,
+    "taxa_ge6_eligible_cells": 3
+  },
+  "primary": {
+    "taxa": 3,
+    "genera": 3,
+    "eligible_cells": 18,
+    "pairs_descriptive": 45,
+    "effects": {
+      "categorical": {
+        "mean": 0.16847597186011246,
+        "positive": 3,
+        "negative": 0,
+        "family2_interval": null
+      },
+      "continuous": {
+        "mean": 0.15549980778831632,
+        "positive": 2,
+        "negative": 1,
+        "family2_interval": null
+      }
+    },
+    "status": "insufficient_multitaxon_support"
+  },
+  "scope": "100 km EPSG6933 equal-area cells, exact host binomial match, classified photo coordinates accuracy <=5 km and complete frozen WorldClim normals. Georeferenced explicitly flower-related GloBI interactions only; collapse bee species × 10 km cell × host, rarefy to five incidence units per eligible cell for 32 draws and compute mean genus Hellinger squared. At least three classified photos per cell, five bee incidence units, six eligible cells per species. Pair expected four-category mismatch and continuous squared Hellinger vs bee composition, controlling geographic distance, species-standardized thermal and moisture distances and log effort covariates. Taxon point coefficients equally weighted; genus bootstrap family-of-two interval only if >=20 species and >=10 genera, no pair-independent inference. Shared iNaturalist provenance potentially present; explicit source mentions counted but no independent-photo claim. Records not time matched, native status and interaction coordinate accuracy not harmonized. Source biased geographically and taxonomically, recorded associations not effective pollination or exhaustive availability. Unknown/no records not treated as no bees. No causal selection, no biological morph claim, no new observer split. Source and outcome support gate; do not relax cutoffs if sparse.",
+  "execution": {
+    "run_id": 47307823674,
+    "job_id": 144955241682,
+    "head_sha": "0b9003279fe7161b9f3345377ac90885e8f250a3",
+    "artifact_id": 15827771251,
+    "artifact_zip_sha256": "9a6c0018fa44742e67b1543b48cde8f397cd135ad4f59a8c4da99b1efc777835",
+    "qa": "FCP_BEE_PARTNER_GEOGRAPHY_QA_PASS",
+    "source": "verified Actions job log"
+  }
+}
