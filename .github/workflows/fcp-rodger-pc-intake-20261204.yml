@@ -1,0 +1,25 @@
+name: FCP direct pollinator contribution source intake
+on:
+  pull_request:
+    paths:
+      - scripts/data/fcp_acquire_rodger_pc_20261204.py
+      - .github/workflows/fcp-rodger-pc-intake-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas==2.2.3 requests==2.32.3
+      - run: python scripts/data/fcp_acquire_rodger_pc_20261204.py --out /tmp/fcp-rodger-pc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-rodger-pc-source-20261204
+          path: /tmp/fcp-rodger-pc/
+          retention-days: 90
