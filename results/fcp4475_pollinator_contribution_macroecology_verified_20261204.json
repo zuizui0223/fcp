@@ -1,0 +1,303 @@
+{
+  "run_id": 47303496186,
+  "job_id": 144940608321,
+  "head_sha": "575430667a66b3c6e0923dbe05fd1993d2ce866f",
+  "artifact_id": 15825885448,
+  "artifact_digest": "sha256:96dc0cf5fb36e567ff43238efdda12b675b6132448555888e7e5dfc0ec8b32ed",
+  "receipt_source": "Successful authenticated source workflow log, original published combined PC matches selected clamped components for all 1528 rows; frozen landscape and complete 4475-taxon ledger verified. Artifact digest from GitHub metadata.",
+  "stage": "Exploratory direct pollinator contribution vs frozen FCP photo-colour geography",
+  "source_article_doi": "10.1126/sciadv.abd3524",
+  "source_data_doi": "10.6084/m9.figshare.14607882.v1",
+  "source_sha256": "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a",
+  "source_intake_zip_sha256": "7483695acee69375a5f7461b5370afee878bbbea40b5a2abd486b041ce0ef1e7",
+  "source_metadata": {
+    "S1_README.md": {
+      "sha256": "c83c140f0fe9e33ec90abf58599d299777ddadcf18fd2530db8a5addefe9a001",
+      "md5": "3b9dd8f154edd795f075242a19ea478e",
+      "bytes": 7599
+    },
+    "S4_pc_metadata.csv": {
+      "sha256": "ecd043f8f5b6def23ff3c6ec568446604a016a9e6ac9cdf25823cb0ac45d9194",
+      "md5": "27ec5c586241c122fe42ab3d058b8c63",
+      "bytes": 4568,
+      "relevant_lines": [
+        "taxon.population.code,A unique number for each population in the dataset",
+        "genus.species,\"The genus and specific epithet from \"\"taxon\"\",omitting infraspecific classification\"",
+        "flower.specialised,\"Morphological specialisation of the taxon's flowers: g = generalised, s = specialised\"",
+        "number.poll.groups.8.cats,Number of pollinator functional groups known to pollinate the taxon (see  methods)",
+        "pc.comb.r,PC value used in analyses (see pc.comb.fec.var)"
+      ]
+    }
+  },
+  "primary_family": 14,
+  "coverage": {
+    "source_records": 1528,
+    "source_species": 1174,
+    "native_records": 1459,
+    "native_binomial_records": 1459,
+    "native_species_before_family_check": 1120,
+    "native_species": 1120,
+    "rejected_family_conflicts": [],
+    "exact_fcp_matches": 165,
+    "fcp_matched_families": 59,
+    "fcp_matched_genera": 128,
+    "fcp_matched_pc_mean": 0.6918885720959939,
+    "fcp_matched_pc_zero": 9,
+    "fcp_matched_pc_one": 46,
+    "fcp_matched_multiple_populations": 33,
+    "fcp_matched_morphology_counts": {
+      "g": 91,
+      "s": 74
+    },
+    "fcp_matched_guild_n_nonmissing": 110,
+    "source_combined_pc_component_audit": {
+      "selected_component_finite": 1528,
+      "selected_clamped_matches_combined": 1528,
+      "selected_clamped_disagrees_combined": 0,
+      "component_missing": 0
+    }
+  },
+  "full_eligible_diversity": 4333,
+  "full_eligible_spatial": 1258,
+  "matched_diversity_before_family_restriction": {
+    "species": 155,
+    "genera": 122,
+    "families": 55,
+    "pc_sd": 0.3560384743112695,
+    "pc_zero": 8,
+    "pc_one": 42
+  },
+  "matched_spatial_before_family_restriction": {
+    "species": 42,
+    "genera": 38,
+    "families": 24,
+    "pc_sd": 0.3553546178690066,
+    "pc_zero": 2,
+    "pc_one": 16
+  },
+  "tests": {
+    "colour_D": {
+      "without_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 41,
+        "residual_df": 81,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": 0.1160317747370868,
+            "marginal95": [
+              0.0024393308849582165,
+              0.23148001854052971
+            ],
+            "bonferroni14_approx95": [
+              -0.0519854201557847,
+              0.27647259834390037
+            ]
+          }
+        }
+      },
+      "with_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 42,
+        "residual_df": 80,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": 0.10080121033238412,
+            "marginal95": [
+              -0.00613467902821896,
+              0.20862442626328265
+            ],
+            "bonferroni14_approx95": [
+              -0.04384511785678062,
+              0.2490473930784274
+            ]
+          }
+        }
+      }
+    },
+    "hellinger_D": {
+      "without_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 41,
+        "residual_df": 81,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": 0.062027978611591865,
+            "marginal95": [
+              0.005156572880866019,
+              0.11929555201026687
+            ],
+            "bonferroni14_approx95": [
+              -0.022880672117966443,
+              0.14335706469156764
+            ]
+          }
+        }
+      },
+      "with_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 42,
+        "residual_df": 80,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": 0.05376276376096118,
+            "marginal95": [
+              0.00029880907370825275,
+              0.10697251762670366
+            ],
+            "bonferroni14_approx95": [
+              -0.021710134873552632,
+              0.12913688992578617
+            ]
+          }
+        }
+      }
+    },
+    "white_fraction": {
+      "without_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 41,
+        "residual_df": 81,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": -0.042135766697646314,
+            "marginal95": [
+              -0.1956680312940704,
+              0.11108599051400699
+            ],
+            "bonferroni14_approx95": [
+              -0.2704107658242004,
+              0.17397859530129228
+            ]
+          }
+        }
+      },
+      "with_classifiable_count": {
+        "status": "estimable",
+        "support": {
+          "species": 123,
+          "genera": 91,
+          "families": 24,
+          "pc_sd": 0.36273425173494717,
+          "pc_zero": 6,
+          "pc_one": 35
+        },
+        "nuisance_rank": 42,
+        "residual_df": 80,
+        "pc_mean": 0.6873167353014801,
+        "bootstrap": 9999,
+        "effects": {
+          "pc_difference_per_unit": {
+            "coefficient": -0.044942709564659136,
+            "marginal95": [
+              -0.19783257906539004,
+              0.10860617090310803
+            ],
+            "bonferroni14_approx95": [
+              -0.2702467034951647,
+              0.1685135707075491
+            ]
+          }
+        }
+      }
+    },
+    "colour_partition_250": {
+      "without_classifiable_count": {
+        "status": "insufficient_support",
+        "support": {
+          "species": 26,
+          "genera": 22,
+          "families": 8,
+          "pc_sd": 0.33011269364282636,
+          "pc_zero": 0,
+          "pc_one": 12
+        }
+      },
+      "with_classifiable_count": {
+        "status": "insufficient_support",
+        "support": {
+          "species": 26,
+          "genera": 22,
+          "families": 8,
+          "pc_sd": 0.33011269364282636,
+          "pc_zero": 0,
+          "pc_one": 12
+        }
+      }
+    },
+    "hellinger_partition_250": {
+      "without_classifiable_count": {
+        "status": "insufficient_support",
+        "support": {
+          "species": 26,
+          "genera": 22,
+          "families": 8,
+          "pc_sd": 0.33011269364282636,
+          "pc_zero": 0,
+          "pc_one": 12
+        }
+      },
+      "with_classifiable_count": {
+        "status": "insufficient_support",
+        "support": {
+          "species": 26,
+          "genera": 22,
+          "families": 8,
+          "pc_sd": 0.33011269364282636,
+          "pc_zero": 0,
+          "pc_one": 12
+        }
+      }
+    }
+  },
+  "scope": "Native source populations only; equal source-population PC (published combined bounded ratio) within exact species name. No morph-specific exclusion effect, no causal claim about colour or pollinator availability. Source species traits cannot identify within-species population dependence differences; experiment sites not necessarily FCP photo sites. Family intercept and family-specific thermal slopes; conditional genus wild-score intervals, not phylogenetic control. Source growth form/life history nuisance labels; retain unknown/variable. Fixed common support, with/without classified-photo count; both retain original >=20 colour gate. Family-of-14 approximate intervals for all planned tests, including insufficient-support cases. Morphological specialization and guild count only coverage, not yet fitted. No observer split or new photo measurements."
+}
