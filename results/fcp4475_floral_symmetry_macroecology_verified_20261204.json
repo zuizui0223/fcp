@@ -1,0 +1,971 @@
+{
+  "run_id": 47276686420,
+  "job_id": 144852031895,
+  "head_sha": "9ae5bfa0f353f1f010ffb0be1c0c0aeed123c965",
+  "artifact_id": 15813177692,
+  "artifact_digest": "sha256:5aca5d47f52d244dafe710937f4fb6c6ff50076c1433a0bf5c488d6f2d15a7f8",
+  "receipt_source": "Successful workflow, pinned island source file hashes and original FCP landscape archive verified, full 4475-taxon join and exact-support model checks passed. Artifact ZIP digest from provider metadata.",
+  "stage": "Exploratory cross-project floral symmetry macroecology",
+  "island_source_commit": "6f895c783ee0986aefcfe4535445fbd5a4c4ef4c",
+  "wang_source_doi": "10.1126/sciadv.adg2555",
+  "source_hashes": {
+    "snapshot": "3bd64313a940a436ff100cb4d721e5efae8b1838cb718f50fbb99a863aa0ca00",
+    "family_gate": "9b009b8235a1bf59a258079c0a68b1b072ab23246e1b28168bf31db1195266d1",
+    "checkpoint": "9834596fc2bd95d6075faa17a81d64fb3680fb148d02e2c71f58ea45cbb6336d",
+    "independent_audit": "ca5cb8c47878db3fa5b6764cae77ddc2879dbd108751c10ad304715dd9abe14a"
+  },
+  "primary_family": 12,
+  "bootstrap_draws": 9999,
+  "coverage": {
+    "source_rows": 279877,
+    "approved_families": 38,
+    "checkpoint_rows": 28083,
+    "audit_rows": 1636,
+    "audit_agreements": 1601,
+    "known_conflicts_excluded_from_source": 35,
+    "fcp_status_counts": {
+      "unique_noncontroversial": 3095,
+      "controversial_family": 753,
+      "unmatched": 623,
+      "known_audit_conflict": 4
+    },
+    "fcp_checkpoint_candidate": 1194,
+    "fcp_strict": {
+      "species": 1190,
+      "genera": 430,
+      "source_families": 34,
+      "counts": {
+        "zygomorphic": 534,
+        "actinomorphic": 656
+      },
+      "mixed_families": 9,
+      "mixed_genera": 1
+    },
+    "fcp_broad": {
+      "species": 3095,
+      "genera": 1090,
+      "source_families": 179,
+      "counts": {
+        "zygomorphic": 1209,
+        "actinomorphic": 1886
+      },
+      "mixed_families": 48,
+      "mixed_genera": 16
+    }
+  },
+  "landscape_diversity_total": 4333,
+  "landscape_geography_total": 1258,
+  "panels": {
+    "strict": {
+      "common_diversity_support": {
+        "species": 1148,
+        "genera": 414,
+        "source_families": 34,
+        "counts": {
+          "zygomorphic": 506,
+          "actinomorphic": 642
+        },
+        "mixed_families": 9,
+        "mixed_genera": 1
+      },
+      "common_geography_support": {
+        "species": 315,
+        "genera": 168,
+        "source_families": 30,
+        "counts": {
+          "zygomorphic": 145,
+          "actinomorphic": 170
+        },
+        "mixed_families": 6,
+        "mixed_genera": 0
+      },
+      "tests": {
+        "colour_D": {
+          "without_classifiable_count": {
+            "n": 655,
+            "genera": 226,
+            "counts": {
+              "zygomorphic": 314,
+              "actinomorphic": 341
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 23,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.29162442086315987,
+              "actinomorphic": 0.2666937250671505
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.009738222962365244,
+                "marginal95": [
+                  -0.06734267150397982,
+                  0.04821187628238836
+                ],
+                "bonferroni12_approx95": [
+                  -0.09066353374425383,
+                  0.07085382932528271
+                ]
+              }
+            },
+            "support": {
+              "species": 655,
+              "genera": 226,
+              "source_families": 9,
+              "counts": {
+                "zygomorphic": 314,
+                "actinomorphic": 341
+              },
+              "mixed_families": 9,
+              "mixed_genera": 1
+            },
+            "raw_equal_mixed_family_difference": 0.037538115657883266
+          },
+          "with_classifiable_count": {
+            "n": 655,
+            "genera": 226,
+            "counts": {
+              "zygomorphic": 314,
+              "actinomorphic": 341
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 24,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.29162442086315987,
+              "actinomorphic": 0.2666937250671505
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.03308223570406489,
+                "marginal95": [
+                  -0.08416572267263282,
+                  0.01702924080637425
+                ],
+                "bonferroni12_approx95": [
+                  -0.10596389163872715,
+                  0.03739476253470322
+                ]
+              }
+            },
+            "support": {
+              "species": 655,
+              "genera": 226,
+              "source_families": 9,
+              "counts": {
+                "zygomorphic": 314,
+                "actinomorphic": 341
+              },
+              "mixed_families": 9,
+              "mixed_genera": 1
+            },
+            "raw_equal_mixed_family_difference": 0.037538115657883266
+          }
+        },
+        "hellinger_D": {
+          "without_classifiable_count": {
+            "n": 655,
+            "genera": 226,
+            "counts": {
+              "zygomorphic": 314,
+              "actinomorphic": 341
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 23,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.19586783850399775,
+              "actinomorphic": 0.17313865950202612
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.010923863372175583,
+                "marginal95": [
+                  -0.013784624968393628,
+                  0.036227751348245345
+                ],
+                "bonferroni12_approx95": [
+                  -0.02459362589236678,
+                  0.045035588882312655
+                ]
+              }
+            },
+            "support": {
+              "species": 655,
+              "genera": 226,
+              "source_families": 9,
+              "counts": {
+                "zygomorphic": 314,
+                "actinomorphic": 341
+              },
+              "mixed_families": 9,
+              "mixed_genera": 1
+            },
+            "raw_equal_mixed_family_difference": 0.03635657496991232
+          },
+          "with_classifiable_count": {
+            "n": 655,
+            "genera": 226,
+            "counts": {
+              "zygomorphic": 314,
+              "actinomorphic": 341
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 24,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.19586783850399775,
+              "actinomorphic": 0.17313865950202612
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.00004892159668171698,
+                "marginal95": [
+                  -0.02359117229021163,
+                  0.023796619349478153
+                ],
+                "bonferroni12_approx95": [
+                  -0.031967764891382915,
+                  0.031166133827836777
+                ]
+              }
+            },
+            "support": {
+              "species": 655,
+              "genera": 226,
+              "source_families": 9,
+              "counts": {
+                "zygomorphic": 314,
+                "actinomorphic": 341
+              },
+              "mixed_families": 9,
+              "mixed_genera": 1
+            },
+            "raw_equal_mixed_family_difference": 0.03635657496991232
+          }
+        },
+        "colour_partition_250": {
+          "without_classifiable_count": {
+            "n": 162,
+            "genera": 77,
+            "counts": {
+              "zygomorphic": 91,
+              "actinomorphic": 71
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.29461241595852133,
+            "status": "estimable",
+            "nuisance_rank": 30,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.027151350592098344,
+              "actinomorphic": 0.027933009609185912
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.014825482638402885,
+                "marginal95": [
+                  -0.0376554657677323,
+                  0.007573124962365551
+                ],
+                "bonferroni12_approx95": [
+                  -0.04524735289881767,
+                  0.01642306185477603
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.012712976565747998,
+                "marginal95": [
+                  -0.03184538619324502,
+                  0.006388257334851928
+                ],
+                "bonferroni12_approx95": [
+                  -0.04025624028978754,
+                  0.013212551975700915
+                ]
+              }
+            },
+            "support": {
+              "species": 162,
+              "genera": 77,
+              "source_families": 6,
+              "counts": {
+                "zygomorphic": 91,
+                "actinomorphic": 71
+              },
+              "mixed_families": 6,
+              "mixed_genera": 0
+            },
+            "raw_equal_mixed_family_difference": 0.0027802375690537603
+          },
+          "with_classifiable_count": {
+            "n": 162,
+            "genera": 77,
+            "counts": {
+              "zygomorphic": 91,
+              "actinomorphic": 71
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.29461241595852133,
+            "status": "estimable",
+            "nuisance_rank": 31,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.027151350592098344,
+              "actinomorphic": 0.027933009609185912
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.014642675598622066,
+                "marginal95": [
+                  -0.038172986367987854,
+                  0.009484105156328795
+                ],
+                "bonferroni12_approx95": [
+                  -0.04775731115703334,
+                  0.018630560630188312
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.012569933665638891,
+                "marginal95": [
+                  -0.032787987636956485,
+                  0.0073129894924328235
+                ],
+                "bonferroni12_approx95": [
+                  -0.04019082239357466,
+                  0.015441482708519905
+                ]
+              }
+            },
+            "support": {
+              "species": 162,
+              "genera": 77,
+              "source_families": 6,
+              "counts": {
+                "zygomorphic": 91,
+                "actinomorphic": 71
+              },
+              "mixed_families": 6,
+              "mixed_genera": 0
+            },
+            "raw_equal_mixed_family_difference": 0.0027802375690537603
+          }
+        },
+        "hellinger_partition_250": {
+          "without_classifiable_count": {
+            "n": 162,
+            "genera": 77,
+            "counts": {
+              "zygomorphic": 91,
+              "actinomorphic": 71
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.29461241595852133,
+            "status": "estimable",
+            "nuisance_rank": 30,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.016378220947688402,
+              "actinomorphic": 0.01598065749812981
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.00732070603200723,
+                "marginal95": [
+                  -0.020937246571452822,
+                  0.006363021029398325
+                ],
+                "bonferroni12_approx95": [
+                  -0.025653513276561308,
+                  0.010843796230297013
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": 0.002724910434674145,
+                "marginal95": [
+                  -0.011973410176285936,
+                  0.01718801913346721
+                ],
+                "bonferroni12_approx95": [
+                  -0.016030296623877914,
+                  0.02128204534936203
+                ]
+              }
+            },
+            "support": {
+              "species": 162,
+              "genera": 77,
+              "source_families": 6,
+              "counts": {
+                "zygomorphic": 91,
+                "actinomorphic": 71
+              },
+              "mixed_families": 6,
+              "mixed_genera": 0
+            },
+            "raw_equal_mixed_family_difference": 0.006025026831513382
+          },
+          "with_classifiable_count": {
+            "n": 162,
+            "genera": 77,
+            "counts": {
+              "zygomorphic": 91,
+              "actinomorphic": 71
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.29461241595852133,
+            "status": "estimable",
+            "nuisance_rank": 31,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.016378220947688402,
+              "actinomorphic": 0.01598065749812981
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.006856052096018855,
+                "marginal95": [
+                  -0.02120052093061911,
+                  0.007375412362623675
+                ],
+                "bonferroni12_approx95": [
+                  -0.026787431366215513,
+                  0.012331168570607802
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": 0.0032599114579646695,
+                "marginal95": [
+                  -0.012696675468480806,
+                  0.01926218656037848
+                ],
+                "bonferroni12_approx95": [
+                  -0.017066630937527725,
+                  0.023364123554303375
+                ]
+              }
+            },
+            "support": {
+              "species": 162,
+              "genera": 77,
+              "source_families": 6,
+              "counts": {
+                "zygomorphic": 91,
+                "actinomorphic": 71
+              },
+              "mixed_families": 6,
+              "mixed_genera": 0
+            },
+            "raw_equal_mixed_family_difference": 0.006025026831513382
+          }
+        }
+      }
+    },
+    "broad": {
+      "common_diversity_support": {
+        "species": 2990,
+        "genera": 1052,
+        "source_families": 175,
+        "counts": {
+          "zygomorphic": 1159,
+          "actinomorphic": 1831
+        },
+        "mixed_families": 47,
+        "mixed_genera": 16
+      },
+      "common_geography_support": {
+        "species": 918,
+        "genera": 455,
+        "source_families": 114,
+        "counts": {
+          "zygomorphic": 359,
+          "actinomorphic": 559
+        },
+        "mixed_families": 26,
+        "mixed_genera": 2
+      },
+      "tests": {
+        "colour_D": {
+          "without_classifiable_count": {
+            "n": 2011,
+            "genera": 671,
+            "counts": {
+              "zygomorphic": 836,
+              "actinomorphic": 1175
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 61,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.30462956596986474,
+              "actinomorphic": 0.3018765225589471
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.002434871040897373,
+                "marginal95": [
+                  -0.03020787586575327,
+                  0.026084539358407526
+                ],
+                "bonferroni12_approx95": [
+                  -0.0434566432916891,
+                  0.03763701628955873
+                ]
+              }
+            },
+            "support": {
+              "species": 2011,
+              "genera": 671,
+              "source_families": 47,
+              "counts": {
+                "zygomorphic": 836,
+                "actinomorphic": 1175
+              },
+              "mixed_families": 47,
+              "mixed_genera": 16
+            },
+            "raw_equal_mixed_family_difference": -0.03625296194804977
+          },
+          "with_classifiable_count": {
+            "n": 2011,
+            "genera": 671,
+            "counts": {
+              "zygomorphic": 836,
+              "actinomorphic": 1175
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 62,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.30462956596986474,
+              "actinomorphic": 0.3018765225589471
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.02805898714085199,
+                "marginal95": [
+                  -0.05117578682746822,
+                  -0.004899764570667122
+                ],
+                "bonferroni12_approx95": [
+                  -0.06155264292056851,
+                  0.005444902579970391
+                ]
+              }
+            },
+            "support": {
+              "species": 2011,
+              "genera": 671,
+              "source_families": 47,
+              "counts": {
+                "zygomorphic": 836,
+                "actinomorphic": 1175
+              },
+              "mixed_families": 47,
+              "mixed_genera": 16
+            },
+            "raw_equal_mixed_family_difference": -0.03625296194804977
+          }
+        },
+        "hellinger_D": {
+          "without_classifiable_count": {
+            "n": 2011,
+            "genera": 671,
+            "counts": {
+              "zygomorphic": 836,
+              "actinomorphic": 1175
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 61,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.1978308000968542,
+              "actinomorphic": 0.19857168165715344
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.004833220481415863,
+                "marginal95": [
+                  -0.009918417032228427,
+                  0.019595278689923834
+                ],
+                "bonferroni12_approx95": [
+                  -0.0160546657893873,
+                  0.02613123148399213
+                ]
+              }
+            },
+            "support": {
+              "species": 2011,
+              "genera": 671,
+              "source_families": 47,
+              "counts": {
+                "zygomorphic": 836,
+                "actinomorphic": 1175
+              },
+              "mixed_families": 47,
+              "mixed_genera": 16
+            },
+            "raw_equal_mixed_family_difference": -0.001514447714001627
+          },
+          "with_classifiable_count": {
+            "n": 2011,
+            "genera": 671,
+            "counts": {
+              "zygomorphic": 836,
+              "actinomorphic": 1175
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "status": "estimable",
+            "nuisance_rank": 62,
+            "target_rank": 1,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.1978308000968542,
+              "actinomorphic": 0.19857168165715344
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.007591508478637236,
+                "marginal95": [
+                  -0.021011244431576804,
+                  0.005678238140604898
+                ],
+                "bonferroni12_approx95": [
+                  -0.026417071642983084,
+                  0.011501896707285927
+                ]
+              }
+            },
+            "support": {
+              "species": 2011,
+              "genera": 671,
+              "source_families": 47,
+              "counts": {
+                "zygomorphic": 836,
+                "actinomorphic": 1175
+              },
+              "mixed_families": 47,
+              "mixed_genera": 16
+            },
+            "raw_equal_mixed_family_difference": -0.001514447714001627
+          }
+        },
+        "colour_partition_250": {
+          "without_classifiable_count": {
+            "n": 459,
+            "genera": 210,
+            "counts": {
+              "zygomorphic": 204,
+              "actinomorphic": 255
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.28485475807094557,
+            "status": "estimable",
+            "nuisance_rank": 70,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.022359722961610932,
+              "actinomorphic": 0.02271374378530655
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.00005845863680211642,
+                "marginal95": [
+                  -0.013543364625433735,
+                  0.013487449338150359
+                ],
+                "bonferroni12_approx95": [
+                  -0.018955311302559164,
+                  0.018621466670693282
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.008946606754736916,
+                "marginal95": [
+                  -0.0227293997998193,
+                  0.004864696845973562
+                ],
+                "bonferroni12_approx95": [
+                  -0.028036725612809746,
+                  0.009478785335049431
+                ]
+              }
+            },
+            "support": {
+              "species": 459,
+              "genera": 210,
+              "source_families": 26,
+              "counts": {
+                "zygomorphic": 204,
+                "actinomorphic": 255
+              },
+              "mixed_families": 26,
+              "mixed_genera": 2
+            },
+            "raw_equal_mixed_family_difference": -0.0027562425116125495
+          },
+          "with_classifiable_count": {
+            "n": 459,
+            "genera": 210,
+            "counts": {
+              "zygomorphic": 204,
+              "actinomorphic": 255
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.28485475807094557,
+            "status": "estimable",
+            "nuisance_rank": 71,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.022359722961610932,
+              "actinomorphic": 0.02271374378530655
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": 0.0013702268735102398,
+                "marginal95": [
+                  -0.0127203734002884,
+                  0.015772021909012335
+                ],
+                "bonferroni12_approx95": [
+                  -0.01808968698430179,
+                  0.021160667312127762
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": -0.008656241441035894,
+                "marginal95": [
+                  -0.022811510050368106,
+                  0.005510159101676705
+                ],
+                "bonferroni12_approx95": [
+                  -0.027704813576008236,
+                  0.011403354402885221
+                ]
+              }
+            },
+            "support": {
+              "species": 459,
+              "genera": 210,
+              "source_families": 26,
+              "counts": {
+                "zygomorphic": 204,
+                "actinomorphic": 255
+              },
+              "mixed_families": 26,
+              "mixed_genera": 2
+            },
+            "raw_equal_mixed_family_difference": -0.0027562425116125495
+          }
+        },
+        "hellinger_partition_250": {
+          "without_classifiable_count": {
+            "n": 459,
+            "genera": 210,
+            "counts": {
+              "zygomorphic": 204,
+              "actinomorphic": 255
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.28485475807094557,
+            "status": "estimable",
+            "nuisance_rank": 70,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.012253786605017431,
+              "actinomorphic": 0.013647513448377922
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.0021038327347698174,
+                "marginal95": [
+                  -0.008428862387357069,
+                  0.004129932352528239
+                ],
+                "bonferroni12_approx95": [
+                  -0.011061309718375127,
+                  0.006700438662191262
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": 0.00048288472655100306,
+                "marginal95": [
+                  -0.005801739869477716,
+                  0.006659826834953719
+                ],
+                "bonferroni12_approx95": [
+                  -0.008619666683608487,
+                  0.009624270663419258
+                ]
+              }
+            },
+            "support": {
+              "species": 459,
+              "genera": 210,
+              "source_families": 26,
+              "counts": {
+                "zygomorphic": 204,
+                "actinomorphic": 255
+              },
+              "mixed_families": 26,
+              "mixed_genera": 2
+            },
+            "raw_equal_mixed_family_difference": -0.003001575652553044
+          },
+          "with_classifiable_count": {
+            "n": 459,
+            "genera": 210,
+            "counts": {
+              "zygomorphic": 204,
+              "actinomorphic": 255
+            },
+            "levels": [
+              "zygomorphic",
+              "actinomorphic"
+            ],
+            "within_genus": false,
+            "thermal_partition_sd": 0.28485475807094557,
+            "status": "estimable",
+            "nuisance_rank": 71,
+            "target_rank": 2,
+            "bootstrap": 9999,
+            "mean_by_level": {
+              "zygomorphic": 0.012253786605017431,
+              "actinomorphic": 0.013647513448377922
+            },
+            "effects": {
+              "strategy_difference": {
+                "coefficient": -0.0008397924386550272,
+                "marginal95": [
+                  -0.007300085035239425,
+                  0.005370970069291028
+                ],
+                "bonferroni12_approx95": [
+                  -0.009944337985471056,
+                  0.008249955144032161
+                ]
+              },
+              "strategy_x_thermal": {
+                "coefficient": 0.0009188440418914416,
+                "marginal95": [
+                  -0.005721547283576741,
+                  0.007333450452080661
+                ],
+                "bonferroni12_approx95": [
+                  -0.008356954283192022,
+                  0.009976207060097695
+                ]
+              }
+            },
+            "support": {
+              "species": 459,
+              "genera": 210,
+              "source_families": 26,
+              "counts": {
+                "zygomorphic": 204,
+                "actinomorphic": 255
+              },
+              "mixed_families": 26,
+              "mixed_genera": 2
+            },
+            "raw_equal_mixed_family_difference": -0.003001575652553044
+          }
+        }
+      }
+    }
+  },
+  "scope": "Strict primary: pre-existing island medium-quality checkpoint with exact species and island-family match, approved families and removal of independently documented conflicts; FCP joins exact name only (no separate FCP taxonomy verification). Broader secondary: unique explicit source species rows excluding controversial families and known conflicts, not equivalently validated. Source taxonomy used for family fixed effects. 4475 original FCP taxa and 447500 source photos unchanged. Compare bilateral minus radial within mixed families, with family-specific thermal slopes for spatial interaction, environmental/coverage/cohort adjustments, total variation control for spatial estimands. With/without classifiable-count sensitivity on identical support, both retain original quality gate. 12 approximate family-corrected fixed-design genus wild-score intervals per panel, not full phylogenetic adjustment or causal pollination/selection inference; fewer than 5 mixed families or helper support failure gives unestimable. No observer split, threshold tuning, or direct corolla shape, pollination or biological morph interpretation.",
+  "family_interval_summary": {
+    "strict": {
+      "n": 12,
+      "significant": 0
+    },
+    "broad": {
+      "n": 12,
+      "significant": 0
+    }
+  }
+}
