@@ -1,0 +1,25 @@
+name: FCP independent UV-pattern geography source intake
+on:
+  pull_request:
+    paths:
+      - scripts/data/fcp_acquire_koski_uv_pattern_20261204.py
+      - .github/workflows/fcp-koski-uv-pattern-intake-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests==2.32.3 openpyxl==3.1.5
+      - run: python scripts/data/fcp_acquire_koski_uv_pattern_20261204.py --out /tmp/fcp-uv-pattern
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-koski-uv-pattern-source-20261204
+          path: /tmp/fcp-uv-pattern/
+          retention-days: 90
