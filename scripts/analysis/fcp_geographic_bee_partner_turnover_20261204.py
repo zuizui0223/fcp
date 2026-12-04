@@ -57,7 +57,7 @@ def xy(lat,lon):
     return np.asarray(a),np.asarray(b)
 
 def read_bees(path,names):
-    head=list(pd.read_csv(path,nrows=0,encoding="utf-8-sig").columns)
+    head=list(pd.read_csv(path,nrows=0,encoding="latin-1").columns)
     print("FCP_BEE_SOURCE_COLUMNS",json.dumps(head),flush=True)
     # Exact fields in the public release and its linked author R scripts.
     # Stop if a field cannot be identified unambiguously.
@@ -68,7 +68,7 @@ def read_bees(path,names):
     type_counts=collections.Counter();rank_counts=collections.Counter()
     total=0;georef=0;hits=0;strict=0
     blocks=[]
-    for d in pd.read_csv(path,usecols=cols,chunksize=75000,low_memory=False,encoding="utf-8-sig"):
+    for d in pd.read_csv(path,usecols=cols,chunksize=75000,low_memory=False,encoding="latin-1"):
         total+=len(d)
         ty=d.interactionTypeName.fillna("").astype(str)
         type_counts.update(ty)
@@ -104,7 +104,7 @@ def read_bees(path,names):
     assert len(d)==strict
     return d,{"source_rows":total,"valid_geo_records":georef,"exact_host_valid_geo_bee_species_records":hits,
               "explicit_flower_or_pollination_records":strict,"interaction_types":dict(type_counts),"plant_level_counts":dict(rank_counts),
-              "source_columns":head,"explicit_inaturalist_records":int(d.explicit_inaturalist.sum())}
+              "source_columns":head,"source_encoding":"latin-1 (byte-preserving decode of mixed/legacy text; ASCII name/type matching only)","explicit_inaturalist_records":int(d.explicit_inaturalist.sum())}
 
 def photos(path,climate):
     raw,d=load_original(path)
