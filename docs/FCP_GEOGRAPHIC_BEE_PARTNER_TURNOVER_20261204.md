@@ -29,3 +29,20 @@ Draft PR #290. Initial code/workflow head 855e705f3be148ead3bd570e8d5500e515aedc
 ## Source authentication and schema correction
 
 Initial run 47307197041 authenticated the complete original FCP archive, the measured-photo CSV and WorldClim normals. It also retrieved all 611,932,610 bytes of the published GloBI v3.1 file and matched its advertised MD5. Observed SHA256 d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0. The actual 26-column release uses bee_species rather than scientificName (the latter occurs in the older linked author R script). The exact-header assertion correctly halted the first run before computing any overlap. See [source verification receipt](../results/fcp_geographic_bee_source_verified_20261204.json). Commit 9fc87f7798139d9f830e9a7b5c9c4d03af3dd5a7 maps the actual bee_species column, pins both source MD5 and SHA256, and logs plant-level counts and explicit database provenance. Re-run 47307473294 is the source-backed analysis to verify; no changes to sampling gates or outcomes. The photographic pair outcomes are between-cell expected differences and may include within-cell heterogeneity; they are not pure between-cell centroid turnover.
+
+## Verified execution and decision
+
+Run 47307823674, job 144955241682, head 0b9003279fe7161b9f3345377ac90885e8f250a3, passed including source identity, coverage QA and artifact upload. The prior source schema and legacy-text decoding errors were corrected without changing the fixed gates. Artifact 15827771251 (zip SHA256 9a6c0018fa44742e67b1543b48cde8f397cd135ad4f59a8c4da99b1efc777835).
+
+| Stage | Count |
+|---|---:|
+| Original photos / classifiable | 447,500 / 227,107 |
+| Photos with eligible coordinates and climate | 227,078 |
+| Published interaction rows | 981,982 |
+| Explicit floral records matching an exact FCP host and valid bee species/coordinates | 173,449 |
+| Exact host species | 2,478 |
+| Host-by-100km-cell overlap | 6,991 cells across 1,889 taxa |
+| Matched cells with >=3 photos and >=5 bee incidence units | 341 cells across 218 taxa |
+| Hosts with >=6 eligible cells and estimable slopes | 3 hosts / 3 genera |
+
+All three categorical slopes are positive (equal-host mean +0.168476); two of three continuous slopes are positive (mean +0.155500). Only 18 eligible cells and 45 dependent pairs contribute to these three coefficients. The fixed >=20 taxa / >=10 genera inference gate fails; no interval or generalization is reported. 94,632 of the 173,449 interaction records explicitly mention iNaturalist in provenance. This source is not independent image validation. The result is **insufficient multitaxon support**, not evidence for or against a general geographic bee-partner effect. Do not relax host/cell or record gates, nor promote the manuscript. A separate target could be regional documented bee composition on OTHER plant hosts, removing focal-host links and explicitly iNaturalist-provenance records; this would measure documented regional context, not focal pollination or abundance. Treat that as an exploratory distinct estimand and apply its own frozen support gates.
