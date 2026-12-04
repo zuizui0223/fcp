@@ -1,0 +1,119 @@
+{
+  "stage": "Other-host regional documented bee context and pure photo-colour centroid turnover",
+  "source": {
+    "record": 18303036,
+    "doi": "10.5281/zenodo.18303036",
+    "filename": "GloBI_Curated.csv",
+    "bytes": 611932610,
+    "md5": "a8e280aad62f2f6d99ff00f84ef30cd1",
+    "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+    "url": "https://zenodo.org/api/records/18303036/files/GloBI_Curated.csv/content"
+  },
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "photo_coverage": {
+    "source_photos": 447500,
+    "classified_photos": 227107,
+    "coordinate_climate_eligible_photos": 227078,
+    "photo_species_cells": 141973
+  },
+  "interaction_coverage": {
+    "source_rows": 981982,
+    "valid_geo_records": 781108,
+    "exact_host_valid_geo_bee_species_records": 476260,
+    "explicit_flower_or_pollination_records": 217322,
+    "interaction_types": {
+      "hashost": 19350,
+      "interactswith": 453388,
+      "adjacentto": 4479,
+      "visitsflowersof": 230806,
+      "pollinates": 194082,
+      "mutualistof": 2810,
+      "visits": 29537,
+      "eats": 47417,
+      "parasiteof": 4,
+      "preyson": 10,
+      "symbiontof": 3,
+      "cooccurswith": 12,
+      "providesnutrientsfor": 74,
+      "commensalistof": 10
+    },
+    "plant_level_counts": {
+      "species_level": 649663,
+      "genus_level": 332319
+    },
+    "source_columns": [
+      "id",
+      "bee_species",
+      "bee_genus",
+      "bee_tribe",
+      "bee_family",
+      "interactionTypeName",
+      "plant_species",
+      "plant_genus",
+      "plant_family",
+      "x",
+      "y",
+      "coordinated",
+      "plant_level",
+      "database",
+      "sourceCitation",
+      "referenceCitation",
+      "referenceDoi",
+      "referenceUrl",
+      "sourceArchiveURI",
+      "sourceDOI",
+      "sourceCatalogNumber",
+      "sourceInstitutionCode",
+      "sourceCollectionCode",
+      "taxonomy_status",
+      "bee_endemic",
+      "plant_endemic"
+    ],
+    "source_encoding": "latin-1 (byte-preserving decode of mixed/legacy text; ASCII name/type matching only)",
+    "explicit_inaturalist_records": 113095
+  },
+  "regional_coverage": {
+    "non_inat_explicit_floral_records": 104227,
+    "non_inat_host_finecell_incidence_units": 40402,
+    "regional_cells": 300,
+    "bee_genera": 147,
+    "photo_cells_ge3": 14452
+  },
+  "matched_support": {
+    "eligible_cells": 1069,
+    "eligible_taxa": 587,
+    "taxa_ge6_eligible_cells": 16
+  },
+  "primary": {
+    "status": "insufficient_multitaxon_support",
+    "taxa": 2,
+    "genera": 2,
+    "cells": 15,
+    "pairs_descriptive": 49,
+    "effects": {
+      "categorical_centroid": {
+        "mean": -0.026374621299121954,
+        "positive": 1,
+        "negative": 1,
+        "family2_interval": null
+      },
+      "continuous_centroid": {
+        "mean": 0.17312047144395945,
+        "positive": 2,
+        "negative": 0,
+        "family2_interval": null
+      }
+    }
+  },
+  "scope": "100 km equal-area cells. All exact species-level documented hosts. Exclude focal host and explicit iNaturalist provenance; unmarked shared provenance remains possible. At least 3 classified photos, 3 other plant host species, 20 deduplicated bee-species by 10 km incidence units. 32 draws of 20 incidences, bee-genus Hellinger squared. Pure photo-colour centroid contrasts, not random cross-cell expected mismatch. Adjust distance, thermal/moisture distance, bee effort mean/difference, photo effort and other-host richness. Fixed >=6 cells per plant, rank/residual support; >=20 taxa and >=10 genera for species-equal genus bootstrap family-of-two intervals. No focal host pollination, availability, abundance, fitness, causal selection, temporal alignment or independent image validation claim.",
+  "execution": {
+    "run_id": 47308927519,
+    "job_id": 144958969918,
+    "head_sha": "56f032dd7cbcb9dfe5856f368add2adaf7101d94",
+    "artifact_id": 15827826209,
+    "artifact_zip_sha256": "2f761a8d81a8df90209172ef316c458b1496dcbd4051fe7ca0bb6e0ba1f75008",
+    "qa": "FCP_REGIONAL_BEE_CONTEXT_QA_PASS",
+    "source": "verified Actions job log"
+  }
+}
