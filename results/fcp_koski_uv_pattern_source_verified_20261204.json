@@ -1,0 +1,305 @@
+{
+  "run_id": 47264105352,
+  "job_id": 144810420279,
+  "head_sha": "89b34473d3af43b8c8bbfd96dd9450a3c1943282",
+  "artifact_id": 15808121088,
+  "artifact_digest": "sha256:cee93e880ce3dcb9a9617efdad9f617e849e462fe14310133effda2eebb18760",
+  "receipt_source": "Workflow log, institutional Zenodo mirror and published file checksums verified, output ZIP digest from provider.",
+  "doi": "10.5061/dryad.ttdz08kw1",
+  "mirror_record": 4002484,
+  "paper_doi": "10.1016/j.cub.2020.08.077",
+  "erratum_doi": "10.1016/j.cub.2021.05.022",
+  "scope": "Public source acquisition and workbook schema only. The published ozone attribution is contested and not reused as established. No spatial or climate result.",
+  "files": {
+    "Koski_et_al._Current_Biology_Data.xlsx": {
+      "sha256": "cfcbf56ab0a9753b20cfa31d94c89aff58691b8f38036306d453a8678ee4d71e",
+      "bytes": 204378,
+      "published_checksum": "md5:b1f049acd13cdfe101a7348863c81cc8",
+      "url": "https://zenodo.org/api/records/4002484/files/Koski_et_al._Current_Biology_Data.xlsx/content"
+    },
+    "Koski_et_al._Current_Biology_Dryad.R": {
+      "sha256": "aaa6d943f5992014013dc07cf30481285d4f30e7033d609c01e2cd148ccfd80c",
+      "bytes": 2317,
+      "published_checksum": "md5:85d117861627bfb61605ba4768136f71",
+      "url": "https://zenodo.org/api/records/4002484/files/Koski_et_al._Current_Biology_Dryad.R/content"
+    },
+    "bushytree.nex": {
+      "sha256": "5925ab027013775d5596ee5c6a534aae9576559c2918949bea75a8a644cea852",
+      "bytes": 2601,
+      "published_checksum": "md5:548fb1fd2e86437ff3709950b8a088c1",
+      "url": "https://zenodo.org/api/records/4002484/files/bushytree.nex/content"
+    }
+  },
+  "workbook_sheets": [
+    {
+      "sheet": "Header Descriptions",
+      "max_row": 21,
+      "max_column": 2,
+      "header_text": [
+        {
+          "row": 1,
+          "text": [
+            [
+              1,
+              "Header "
+            ],
+            [
+              2,
+              "Description"
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "text": [
+            [
+              1,
+              "HERBARIUM"
+            ],
+            [
+              2,
+              "M=Munich; V=Victoria (Melbourne); P=Paris; N=New York"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Spatiotemp and Clim Mod Data",
+      "max_row": 1598,
+      "max_column": 20,
+      "header_text": [
+        {
+          "row": 1,
+          "text": [
+            [
+              1,
+              "HERBARIUM"
+            ],
+            [
+              2,
+              "PROJECT_ID"
+            ],
+            [
+              3,
+              "Latitude"
+            ],
+            [
+              4,
+              "Longitude"
+            ],
+            [
+              5,
+              "Hemisphere"
+            ],
+            [
+              6,
+              "Symmetry"
+            ],
+            [
+              7,
+              "Habitat"
+            ],
+            [
+              8,
+              "Genus"
+            ],
+            [
+              9,
+              "Species"
+            ],
+            [
+              10,
+              "Family"
+            ],
+            [
+              11,
+              "Year"
+            ],
+            [
+              12,
+              "Month"
+            ],
+            [
+              13,
+              "MonthQuant"
+            ],
+            [
+              14,
+              "Day"
+            ],
+            [
+              15,
+              "UVP"
+            ],
+            [
+              16,
+              "avg_ozone"
+            ],
+            [
+              17,
+              "avg_temp"
+            ],
+            [
+              18,
+              "Altitude"
+            ],
+            [
+              19,
+              "Herbarium barcode or ID"
+            ],
+            [
+              20,
+              "COLLECTOR"
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "text": [
+            [
+              1,
+              "M"
+            ],
+            [
+              2,
+              "M1"
+            ],
+            [
+              5,
+              "EA"
+            ],
+            [
+              6,
+              "A"
+            ],
+            [
+              7,
+              "Open"
+            ],
+            [
+              8,
+              "Brassica"
+            ],
+            [
+              9,
+              "nigra"
+            ],
+            [
+              10,
+              "Brass"
+            ],
+            [
+              12,
+              "July"
+            ],
+            [
+              20,
+              "R. K. Brummitt 60.599"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Header Descriptions 2",
+      "max_row": 8,
+      "max_column": 2,
+      "header_text": [
+        {
+          "row": 1,
+          "text": [
+            [
+              1,
+              "tipname"
+            ],
+            [
+              2,
+              "species tip name associated with tree"
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "text": [
+            [
+              1,
+              "uvp"
+            ],
+            [
+              2,
+              "The standardized effect of year of specimen collection on UV proportion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Climate Change Mod Data",
+      "max_row": 50,
+      "max_column": 8,
+      "header_text": [
+        {
+          "row": 1,
+          "text": [
+            [
+              1,
+              "tipname"
+            ],
+            [
+              2,
+              "uvp"
+            ],
+            [
+              3,
+              "ozone"
+            ],
+            [
+              4,
+              "temp"
+            ],
+            [
+              5,
+              "symm"
+            ],
+            [
+              6,
+              "habitat"
+            ],
+            [
+              7,
+              "lifehist"
+            ],
+            [
+              8,
+              "samples"
+            ]
+          ]
+        },
+        {
+          "row": 2,
+          "text": [
+            [
+              1,
+              "potentilla_biennis"
+            ],
+            [
+              5,
+              "a"
+            ],
+            [
+              6,
+              "o"
+            ],
+            [
+              7,
+              "s"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "r_code": "##Below is the code used to generate statistical results in Koski et al. 2020, Current Biology\n##Predictions 1 and 2 from the manuscript are addressed by two separate models in the 'SAS CODE' section. \n##Prediction 3 from the manuscript was addressed by models in the 'R CODE' section. \n\n\n##SAS CODE\n## input data is \"Koski et al. Current Biology Data.xlsx\" 'Spatiotemp and Clim Mod Data' tab\n##  spatiotemporal model of variation in UVP\n\nproc mixed data=all plots=all;\nclass Symmetry Species Hemisphere;\nmodel asinuvp= symmetry|abslat hemisphere|symmetry|altitude symmetry|Year Year|symmetry(species)/solution;\nrandom hemisphere;\nrun;\n\n##climatic model of variation in UVP\n\nproc glm data=all plots=all;\nclass Symmetry Species Hemisphere;\nmodel asinuvp= symmetry(species) symmetry|avg_ozone avg_temp  /solution;\nrandom hemisphere;\nrun;\n\n\n## R CODE\n\n\nrequire(car)\nrequire(ape)\nrequire(geiger)\nrequire(phytools)\nrequire(nlme)\n\n\n## temporal change model\n\n\n## Get standardized effects of year on UVP, ozone, and temperature for each species\n\n#split dataset by species\nspl <- with(alldata, split(alldata, list(Species=Species)))\n\n#extract year effect on UVP\ncoefLM.uvp <- function(x) {\n   coef(lm(scale(UVP)~scale(Latitude)+scale(Longitude)+scale(altitude)+scale(Year_), data = x))[5]\n }\n\ncoefs.uvp <- sapply(spl, coefLM.uvp)\n\n#extract year effect on ozone\ncoefLM.ozone <- function(x) {\n   coef(lm(scale(avg_ozone)~scale(Latitude)+scale(Longitude)+scale(altitude)+scale(Year_), data = x))[5]\n }\n \ncoefs.ozone <- sapply(spl, coefLM.ozone)\n\n#extract year effect on temperature\ncoefLM.temp <- function(x) {\n   coef(lm(scale(avg_temp)~scale(Latitude)+scale(Longitude)+scale(altitude)+scale(Year_), data = x))[5]\n }\n\ncoefs.temp <- sapply(spl, coefLM.temp)\n\n## model change in UVP as a function of symmetry, habitat type, life history, change in temperature and change in ozone. \n\n## input data is \"Koski et al. Current Biology Data.xlsx\" 'Climate Change Mod Data' tab\n\n\nmod.change <- glm(uvp~symm*temp+symm*ozone+lifehist+habitat, weight=samples)\n\nAnova(mod.change, type=3)\n\n\n# Run phylogenetically-controlled model\n\ntree<-read.nexus('bushytree.nex')\n\npglsModel <- gls(uvp~symm*temp+symm*ozone+lifehist+habitat, correlation = corBrownian(phy = tree),\n     data = df, weights=~samples, method = \"ML\")\n\nAnova(pglsModel, type=3)\n\n",
+  "status": "acquired"
+}
