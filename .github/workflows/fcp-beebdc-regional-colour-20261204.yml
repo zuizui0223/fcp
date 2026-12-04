@@ -1,0 +1,76 @@
+name: FCP BeeBDC regional colour
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_beebdc_regional_colour_20261204.py
+      - scripts/analysis/fcp_geographic_bee_partner_turnover_20261204.py
+      - .github/workflows/fcp-beebdc-regional-colour-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0 scipy==1.14.1
+      - name: Authenticate original FCP source and climate normals
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-beebdc-colour
+          mkdir -p "$D"/{release,measured,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          gh release download fcp-worldclim-2.1-10m-20260925 --repo "$GITHUB_REPOSITORY" --pattern wc2.1_10m_bio.zip --dir "$D/release"
+          echo "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf  $D/release/wc2.1_10m_bio.zip" | sha256sum -c -
+      - name: Authenticate coverage artifact and execute frozen geographic analysis
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-beebdc-colour
+          mkdir -p "$D/coverage"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15833645026/zip" -o "$D/coverage.zip"
+          echo "64016c2a4f4e370113e377c95911fe09219d55e035c78986ff91f4e764303edc  $D/coverage.zip" | sha256sum -c -
+          unzip -q "$D/coverage.zip" -d "$D/coverage"
+          python -m py_compile scripts/analysis/fcp_beebdc_regional_colour_20261204.py
+          python scripts/analysis/fcp_beebdc_regional_colour_20261204.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --climate "$D/release/wc2.1_10m_bio.zip" --coverage "$D/coverage" --out "$D/out"
+          python - <<'PY'
+          import json
+          import pandas as pd
+          from pathlib import Path
+          p=Path('/tmp/fcp-beebdc-colour/out')
+          j=json.loads((p/'results.json').read_text())
+          r=pd.read_csv(p/'species_contrasts.csv')
+          cv=pd.read_csv(p/'heldout_species_fold_scores.csv')
+          d=pd.read_csv(p/'species_coverage_4475.csv')
+          c=pd.read_csv(p/'matched_candidate_cells_and_folds.csv')
+          assert len(d)==4475 and d.inat_taxon_id.is_unique
+          assert j['input_coverage']['candidate_species']==840
+          assert c.species.nunique()==840 and c.groupby('species').size().ge(6).all()
+          assert c.groupby(['ix','iy']).fold.nunique().max()==1
+          assert c.groupby(['block_x','block_y']).fold.nunique().max()==1
+          assert len(r)==j['full_sample']['taxa']==int(d.full_fit.sum())
+          assert cv.species.nunique()==j['spatial_transport']['taxa']==int(d.heldout_evaluation.sum())
+          assert c.photo_n.ge(3).all() and c.bee_units.ge(20).all()
+          assert all(j['full_sample']['effects'][k]['family2_interval'] is None for k in ['categorical_raw','continuous_raw'])
+          print('FCP_BEEBDC_REGIONAL_COLOUR_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-beebdc-regional-colour-20261204
+          path: /tmp/fcp-beebdc-colour/out/
+          retention-days: 90

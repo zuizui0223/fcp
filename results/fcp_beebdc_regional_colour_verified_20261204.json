@@ -1,0 +1,151 @@
+{
+  "stage": "Exploratory regional specimen bee composition and corrected photo-colour centroid turnover",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "bee_source_sha256": "328a5116a6337d360af7f43cd482dca57220d83a0afdf6c8cc4609391d608b0b",
+  "input_coverage": {
+    "coverage_receipt_sha256": "1b7fa66f67acd6322034fb1972812d2a9b2398907bae8d61f2a447983e997fa5",
+    "genus_ledger_sha256": "6d3c514b4080f60ae01c8c1282652814a28a2618c6d3e5a9cf857383be69ea74",
+    "matched_ledger_sha256": "81c2a844220dc57acb8ca2d1705dc217f9a0ed3253131e9a28a71c56a4d2433b",
+    "coverage_matched_support": {
+      "eligible_bee_cells": 2050,
+      "matched_plant_cells": 12627,
+      "matched_plant_taxa": 3037,
+      "matched_distinct_geographic_cells": 979,
+      "taxa_ge6_matched_cells": 840,
+      "genera_ge6_matched_cells": 487
+    },
+    "candidate_cells": 6255,
+    "candidate_distinct_regions": 767,
+    "candidate_blocks": 139,
+    "candidate_species": 840
+  },
+  "full_sample": {
+    "status": "estimable_exploratory",
+    "taxa": 532,
+    "genera": 354,
+    "cells": 4115,
+    "pairs_descriptive": 14584,
+    "effects": {
+      "categorical_corrected": {
+        "mean": 0.0016814574800763577,
+        "positive": 177,
+        "negative": 187,
+        "family2_interval": [
+          -0.06917270541522698,
+          0.0693730722247436
+        ]
+      },
+      "continuous_corrected": {
+        "mean": -0.0064338029776102364,
+        "positive": 260,
+        "negative": 272,
+        "family2_interval": [
+          -0.04152175098726567,
+          0.027663172152627
+        ]
+      },
+      "categorical_raw": {
+        "mean": -0.011514620307626828,
+        "positive": 195,
+        "negative": 208,
+        "family2_interval": null
+      },
+      "continuous_raw": {
+        "mean": -0.008893849901513762,
+        "positive": 248,
+        "negative": 284,
+        "family2_interval": null
+      }
+    }
+  },
+  "spatial_transport": {
+    "status": "transport_support_pass",
+    "taxa": 125,
+    "genera": 102,
+    "heldout_blocks": 61,
+    "folds_ge5_taxa": 5,
+    "pairs_descriptive": 420,
+    "folds": [
+      {
+        "fold": 0,
+        "train_taxa": 240,
+        "test_taxa": 42,
+        "common_slope": [
+          0.024724950422683616,
+          0.004044437114071571
+        ],
+        "categorical_mse_gain": -0.0008087162332556111,
+        "continuous_mse_gain": -0.000008453563151349136
+      },
+      {
+        "fold": 1,
+        "train_taxa": 341,
+        "test_taxa": 25,
+        "common_slope": [
+          -0.048333060595035046,
+          -0.012775495659394946
+        ],
+        "categorical_mse_gain": 0.00010595021754099279,
+        "continuous_mse_gain": -0.00001639354798945697
+      },
+      {
+        "fold": 2,
+        "train_taxa": 417,
+        "test_taxa": 25,
+        "common_slope": [
+          -0.02066330764745115,
+          -0.011082817362064325
+        ],
+        "categorical_mse_gain": 0.00036199640470012894,
+        "continuous_mse_gain": 0.000041889275980952296
+      },
+      {
+        "fold": 3,
+        "train_taxa": 309,
+        "test_taxa": 31,
+        "common_slope": [
+          0.005650479558115721,
+          -0.012107849578663551
+        ],
+        "categorical_mse_gain": -0.0000298768577575497,
+        "continuous_mse_gain": 0.00014378461931794718
+      },
+      {
+        "fold": 4,
+        "train_taxa": 303,
+        "test_taxa": 49,
+        "common_slope": [
+          -0.003219193455073026,
+          -0.022536653792181678
+        ],
+        "categorical_mse_gain": -0.000033851748327566016,
+        "continuous_mse_gain": -0.00003782893019057563
+      }
+    ],
+    "effects": {
+      "categorical": {
+        "species_equal_baseline_mse": 0.04161145226050107,
+        "species_equal_augmented_mse": 0.0417360176507225,
+        "mse_gain": -0.0001245653902214247,
+        "folds_positive": 2
+      },
+      "continuous": {
+        "species_equal_baseline_mse": 0.007268004799924432,
+        "species_equal_augmented_mse": 0.007225106770984134,
+        "mse_gain": 0.00004289802894029762,
+        "folds_positive": 2
+      }
+    }
+  },
+  "scope": "Exact coverage artifact; rarefied expected sqrt genus frequencies from hypergeometric distribution (20 units), finite-photo centroid correction; 100 km cells, fixed species-level residual fit and genus bootstrap for two corrected endpoints only. Deterministic global 500 km blocks, five folds, no shared train/test cells in each fold, train-only nuisance and common bee slope. Pair dependence and shared geographic coverage prevent causal interpretation or independent replication. Heldout performance is descriptive. No visits, contemporary availability, genetic morphs, pigment or fitness inference. Raw centroid slopes are descriptive sensitivities.",
+  "execution": {
+    "run_id": 47320195215,
+    "job_id": 144997419427,
+    "head_sha": "bf8736ad7be6b7b67b2e561affa01ad195bf53de",
+    "artifact_id": 15832602318,
+    "artifact_zip_sha256": "d76d193602466f6df796d1e2bb292405b5266451108cc93078f58163d49a9ff5",
+    "qa": "FCP_BEEBDC_REGIONAL_COLOUR_QA_PASS",
+    "source": "verified Actions job log"
+  }
+}
