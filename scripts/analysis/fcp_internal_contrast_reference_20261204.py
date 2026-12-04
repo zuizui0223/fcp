@@ -5,7 +5,7 @@ Use authors' original internal contrast assessment as a species-level
 reference. A source 'no' is not proven monochromatic anatomy. Join exact
 species names to frozen FCP ledger; no inferred names or observer splits.
 """
-import argparse,hashlib,io,json,re
+import argparse,hashlib,io,json,re,csv
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -79,9 +79,23 @@ def main():
     (a.out/FILE).write_bytes(b)
     # The published legend documents these exact field names. Header
     # normalization only removes whitespace and UTF-8 BOM.
-    raw=pd.read_csv(io.BytesIO(b),low_memory=False,encoding="utf-8-sig")
-    raw.columns=raw.columns.str.strip()
     needed={"filename","species","Internal_contrast_estimated","Internal_contrast_detail"}
+    expected={x.lower():x for x in needed}
+    reader=csv.reader(io.StringIO(b.decode("utf-8-sig")))
+    candidates=[];preview=[]
+    for i in range(80):
+        start=reader.line_num
+        try: row=next(reader)
+        except StopIteration: break
+        norm=[x.strip().lower() for x in row]
+        if set(expected)<=set(norm):
+            candidates.append(start)
+            break
+        preview.append({"physical_row":start+1,"first_fields":[x[:100] for x in row[:8]]})
+    print("FCP_INTERNAL_CONTRAST_HEADER_DIAGNOSTIC",json.dumps({"header_candidates":candidates,"prefix":preview[:20]},allow_nan=False),flush=True)
+    assert len(candidates)==1,"Exact documented column names not found in CSV prefix"
+    raw=pd.read_csv(io.BytesIO(b),skiprows=candidates[0],low_memory=False,encoding="utf-8-sig")
+    raw.columns=[expected.get(x.strip().lower(),x.strip()) for x in raw.columns]
     assert needed<=set(raw),list(raw.columns[:25])
     lab=raw.Internal_contrast_estimated.fillna("<missing>").astype(str).str.strip()
     print("FCP_INTERNAL_CONTRAST_SOURCE_SCHEMA",json.dumps({
