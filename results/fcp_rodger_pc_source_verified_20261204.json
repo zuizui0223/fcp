@@ -1,0 +1,635 @@
+{
+  "run_id": 47303045134,
+  "job_id": 144939088426,
+  "head_sha": "7f9d00df5aa4006d92c0f1bd66370235740bf892",
+  "artifact_id": 15825660748,
+  "artifact_digest": "sha256:7483695acee69375a5f7461b5370afee878bbbea40b5a2abd486b041ce0ef1e7",
+  "receipt_source": "Verified original Figshare file ID, version, published MD5, existing island SHA256 and decoded source schema. The initial run failed at UTF-8 decoding after byte authentication; corrected Latin-1 read succeeded.",
+  "paper_doi": "10.1126/sciadv.abd3524",
+  "data_doi": "10.6084/m9.figshare.14607882.v1",
+  "file": "S3_pc_publish.csv",
+  "file_id": 28041726,
+  "sha256": "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a",
+  "md5": "2e16349bb80d7337fed63096424d6392",
+  "bytes": 688699,
+  "download_url": "https://ndownloader.figshare.com/files/28041726",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "title": "Global Pollinator Contribution Dataset and Associated Metadata and Analyses",
+  "description": "This is the dataset and associated metadata and analysis for Rodger et al. \"Widespread vulnerability of plant seed production to pollinator declines.\"<br>",
+  "rows": 1528,
+  "columns": [
+    {
+      "name": "Unnamed: 0",
+      "nonmissing": 1528,
+      "unique": 1528,
+      "dtype": "int64",
+      "range": [
+        1,
+        1528
+      ]
+    },
+    {
+      "name": "pc.unique.number",
+      "nonmissing": 1528,
+      "unique": 1528,
+      "dtype": "int64",
+      "range": [
+        1,
+        1528
+      ]
+    },
+    {
+      "name": "source.dataset",
+      "nonmissing": 1528,
+      "unique": 3,
+      "dtype": "object",
+      "counts": {
+        "glopl": 737,
+        "konstanz": 589,
+        "stellenbosch": 202
+      }
+    },
+    {
+      "name": "study",
+      "nonmissing": 1528,
+      "unique": 614,
+      "dtype": "object"
+    },
+    {
+      "name": "year.publication",
+      "nonmissing": 1453,
+      "unique": 34,
+      "dtype": "float64",
+      "range": [
+        1975,
+        2015
+      ]
+    },
+    {
+      "name": "year.study.estimate",
+      "nonmissing": 1528,
+      "unique": 41,
+      "dtype": "int64",
+      "range": [
+        1970,
+        2015
+      ]
+    },
+    {
+      "name": "taxon",
+      "nonmissing": 1528,
+      "unique": 1176,
+      "dtype": "object"
+    },
+    {
+      "name": "taxon.population.code",
+      "nonmissing": 1528,
+      "unique": 1392,
+      "dtype": "int64",
+      "range": [
+        1,
+        3017
+      ]
+    },
+    {
+      "name": "taxon.unique",
+      "nonmissing": 1528,
+      "unique": 1528,
+      "dtype": "object"
+    },
+    {
+      "name": "genus.species",
+      "nonmissing": 1528,
+      "unique": 1174,
+      "dtype": "object"
+    },
+    {
+      "name": "TPL.family",
+      "nonmissing": 1528,
+      "unique": 143,
+      "dtype": "object"
+    },
+    {
+      "name": "APG4.order",
+      "nonmissing": 1528,
+      "unique": 38,
+      "dtype": "object"
+    },
+    {
+      "name": "APG4.group",
+      "nonmissing": 1528,
+      "unique": 3,
+      "dtype": "object",
+      "counts": {
+        "Dicots": 1186,
+        "Monocots": 316,
+        "Magnoliids": 26
+      }
+    },
+    {
+      "name": "sex.distn",
+      "nonmissing": 1526,
+      "unique": 8,
+      "dtype": "object",
+      "counts": {
+        "h": 1431,
+        "gd": 28,
+        "m": 21,
+        "am": 20,
+        "d": 12,
+        "gm": 6,
+        "sd": 4,
+        "ad": 4
+      }
+    },
+    {
+      "name": "gf",
+      "nonmissing": 1528,
+      "unique": 3,
+      "dtype": "object",
+      "counts": {
+        "herb": 786,
+        "shrub": 552,
+        "tree": 190
+      }
+    },
+    {
+      "name": "lh",
+      "nonmissing": 1528,
+      "unique": 2,
+      "dtype": "object",
+      "counts": {
+        "poly": 1401,
+        "mono": 127
+      }
+    },
+    {
+      "name": "gflh",
+      "nonmissing": 1528,
+      "unique": 5,
+      "dtype": "object",
+      "counts": {
+        "herb_poly": 660,
+        "shrub_poly": 551,
+        "tree_poly": 190,
+        "herb_mono": 126,
+        "shrub_mono": 1
+      }
+    },
+    {
+      "name": "flower.specialised",
+      "nonmissing": 1526,
+      "unique": 2,
+      "dtype": "object",
+      "counts": {
+        "s": 818,
+        "g": 708
+      }
+    },
+    {
+      "name": "number.poll.groups.8.cats",
+      "nonmissing": 1085,
+      "unique": 8,
+      "dtype": "float64",
+      "counts": {
+        "1.0": 512,
+        "2.0": 282,
+        "3.0": 157,
+        "4.0": 67,
+        "5.0": 26,
+        "6.0": 19,
+        "0.0": 16,
+        "7.0": 6
+      }
+    },
+    {
+      "name": "alien",
+      "nonmissing": 1528,
+      "unique": 2,
+      "dtype": "object",
+      "counts": {
+        "native": 1459,
+        "alien": 69
+      }
+    },
+    {
+      "name": "latitude",
+      "nonmissing": 1528,
+      "unique": 831,
+      "dtype": "float64",
+      "range": [
+        -44.23333333,
+        69.255974
+      ]
+    },
+    {
+      "name": "longitude",
+      "nonmissing": 1528,
+      "unique": 823,
+      "dtype": "float64",
+      "range": [
+        -159.668285,
+        176.212366
+      ]
+    },
+    {
+      "name": "temp",
+      "nonmissing": 1527,
+      "unique": 244,
+      "dtype": "float64",
+      "range": [
+        -7.8,
+        28.4
+      ]
+    },
+    {
+      "name": "prec",
+      "nonmissing": 1527,
+      "unique": 613,
+      "dtype": "float64",
+      "range": [
+        1.7,
+        335.1
+      ]
+    },
+    {
+      "name": "auto.fs.x",
+      "nonmissing": 1309,
+      "unique": 492,
+      "dtype": "float64",
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "auto.spfr.x",
+      "nonmissing": 392,
+      "unique": 217,
+      "dtype": "float64",
+      "range": [
+        0,
+        2843
+      ]
+    },
+    {
+      "name": "auto.spofl.x",
+      "nonmissing": 79,
+      "unique": 69,
+      "dtype": "float64",
+      "range": [
+        0,
+        0.858
+      ]
+    },
+    {
+      "name": "auto.spofr.x",
+      "nonmissing": 50,
+      "unique": 36,
+      "dtype": "float64",
+      "range": [
+        0,
+        0.958
+      ]
+    },
+    {
+      "name": "auto.spfl.x",
+      "nonmissing": 361,
+      "unique": 183,
+      "dtype": "float64",
+      "range": [
+        0,
+        1640.76
+      ]
+    },
+    {
+      "name": "auto.spp.x",
+      "nonmissing": 32,
+      "unique": 29,
+      "dtype": "float64",
+      "range": [
+        0,
+        382.0804555
+      ]
+    },
+    {
+      "name": "open.fs.x",
+      "nonmissing": 1312,
+      "unique": 779,
+      "dtype": "float64",
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "open.spfr.x",
+      "nonmissing": 405,
+      "unique": 347,
+      "dtype": "float64",
+      "range": [
+        0,
+        16011.91
+      ]
+    },
+    {
+      "name": "open.spofl.x",
+      "nonmissing": 86,
+      "unique": 82,
+      "dtype": "float64",
+      "range": [
+        0.001,
+        1
+      ]
+    },
+    {
+      "name": "open.spofr.x",
+      "nonmissing": 58,
+      "unique": 57,
+      "dtype": "float64",
+      "range": [
+        0,
+        0.9617
+      ]
+    },
+    {
+      "name": "open.spfl.x",
+      "nonmissing": 339,
+      "unique": 297,
+      "dtype": "float64",
+      "range": [
+        0,
+        2497.86
+      ]
+    },
+    {
+      "name": "open.spp.x",
+      "nonmissing": 33,
+      "unique": 33,
+      "dtype": "float64",
+      "range": [
+        0.23,
+        468.5124323
+      ]
+    },
+    {
+      "name": "pc.fs.r",
+      "nonmissing": 1309,
+      "unique": 680,
+      "dtype": "float64",
+      "range": [
+        -15.5868263473054,
+        1
+      ]
+    },
+    {
+      "name": "pc.spofl.r",
+      "nonmissing": 79,
+      "unique": 74,
+      "dtype": "float64",
+      "range": [
+        -0.219317501496707,
+        1
+      ]
+    },
+    {
+      "name": "pc.spofr.r",
+      "nonmissing": 49,
+      "unique": 36,
+      "dtype": "float64",
+      "range": [
+        -0.892307692307692,
+        1
+      ]
+    },
+    {
+      "name": "pc.spfl.r",
+      "nonmissing": 306,
+      "unique": 223,
+      "dtype": "float64",
+      "range": [
+        -2.65217391304348,
+        1
+      ]
+    },
+    {
+      "name": "pc.spfr.r",
+      "nonmissing": 335,
+      "unique": 238,
+      "dtype": "float64",
+      "range": [
+        -2.03533834586466,
+        1
+      ]
+    },
+    {
+      "name": "pc.spp.r",
+      "nonmissing": 32,
+      "unique": 30,
+      "dtype": "float64",
+      "range": [
+        0.0527704485488127,
+        1
+      ]
+    },
+    {
+      "name": "pc.comb.r",
+      "nonmissing": 1528,
+      "unique": 730,
+      "dtype": "float64",
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "pc.fs.lr",
+      "nonmissing": 1309,
+      "unique": 682,
+      "dtype": "float64",
+      "range": [
+        -2.80860878676463,
+        6.58410054607154
+      ]
+    },
+    {
+      "name": "pc.spofl.lr",
+      "nonmissing": 79,
+      "unique": 74,
+      "dtype": "float64",
+      "range": [
+        -0.198291277205916,
+        4.67622154339899
+      ]
+    },
+    {
+      "name": "pc.spofr.lr",
+      "nonmissing": 49,
+      "unique": 36,
+      "dtype": "float64",
+      "range": [
+        -0.63779708547678,
+        5.57253418804625
+      ]
+    },
+    {
+      "name": "pc.spfl.lr",
+      "nonmissing": 306,
+      "unique": 223,
+      "dtype": "float64",
+      "range": [
+        -1.29532258291416,
+        7.32843735289516
+      ]
+    },
+    {
+      "name": "pc.spfr.lr",
+      "nonmissing": 335,
+      "unique": 238,
+      "dtype": "float64",
+      "range": [
+        -1.11032289963714,
+        5.14596914156305
+      ]
+    },
+    {
+      "name": "pc.spp.lr",
+      "nonmissing": 32,
+      "unique": 30,
+      "dtype": "float64",
+      "range": [
+        0.0542138165941475,
+        4.60517
+      ]
+    },
+    {
+      "name": "pc.comb.lr",
+      "nonmissing": 1528,
+      "unique": 730,
+      "dtype": "float64",
+      "range": [
+        0,
+        7.32843735289516
+      ]
+    },
+    {
+      "name": "pc.comb.fec.var",
+      "nonmissing": 1528,
+      "unique": 6,
+      "dtype": "object",
+      "counts": {
+        "fs": 1048,
+        "spfl": 302,
+        "spofl": 79,
+        "spfr": 53,
+        "spp": 32,
+        "spofr": 14
+      }
+    },
+    {
+      "name": "pc.comb.fec.var.2.levels",
+      "nonmissing": 1528,
+      "unique": 2,
+      "dtype": "object",
+      "counts": {
+        "fruitset": 1048,
+        "seedset": 480
+      }
+    },
+    {
+      "name": "pc.tips",
+      "nonmissing": 1528,
+      "unique": 1175,
+      "dtype": "object"
+    },
+    {
+      "name": "pc.tips.unique",
+      "nonmissing": 1528,
+      "unique": 1392,
+      "dtype": "object"
+    }
+  ],
+  "other_files": [
+    {
+      "name": "S1_README.md",
+      "id": 28041720,
+      "size": 7599
+    },
+    {
+      "name": "S2_pc_publish.Rds",
+      "id": 28041723,
+      "size": 858311
+    },
+    {
+      "name": "S3_pc_publish.csv",
+      "id": 28041726,
+      "size": 688699
+    },
+    {
+      "name": "S4_pc_metadata.csv",
+      "id": 28041729,
+      "size": 4568
+    },
+    {
+      "name": "S5_pc_popn",
+      "id": 28041732,
+      "size": 55073
+    },
+    {
+      "name": "S6_pc_taxa",
+      "id": 28041735,
+      "size": 47176
+    },
+    {
+      "name": "S7_NaturalEarth.RData",
+      "id": 28041738,
+      "size": 216939
+    },
+    {
+      "name": "S8_families_frequencies_annotated.csv",
+      "id": 28041741,
+      "size": 42756
+    },
+    {
+      "name": "S9_families_frequencies_annotated_metadata.csv",
+      "id": 28041744,
+      "size": 738
+    },
+    {
+      "name": "S10_get_averages_pc.Rmd",
+      "id": 28041747,
+      "size": 11933
+    },
+    {
+      "name": "S11_pc_pgls.Rmd",
+      "id": 28041750,
+      "size": 13522
+    },
+    {
+      "name": "S12_presence_AF_pglm.Rmd",
+      "id": 28041753,
+      "size": 10138
+    },
+    {
+      "name": "S13_pc_boxplot.Rmd",
+      "id": 28041756,
+      "size": 16088
+    },
+    {
+      "name": "S14_pc_heatmaps_and_frequencies.Rmd",
+      "id": 28041759,
+      "size": 16127
+    },
+    {
+      "name": "S15_pc_worldmap.Rmd",
+      "id": 28041762,
+      "size": 10617
+    }
+  ],
+  "encoding": "latin-1",
+  "scope": "Source intake and schema only; no inferred units or numerical association."
+}
