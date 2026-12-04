@@ -1,0 +1,56 @@
+name: FCP direct pollinator contribution macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_pollinator_contribution_macroecology_20261204.py
+      - .github/workflows/fcp-pollinator-contribution-macroecology-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 requests==2.32.3
+      - name: Authenticate archived PC source and original 4475-taxon landscape
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-pc-macro
+          mkdir -p "$D/out"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15825660748/zip > "$D/intake.zip"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15189521587/zip > "$D/landscape.zip"
+          echo "7483695acee69375a5f7461b5370afee878bbbea40b5a2abd486b041ce0ef1e7  $D/intake.zip" | sha256sum -c -
+          echo "19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239  $D/landscape.zip" | sha256sum -c -
+      - name: Compare direct pollinator contribution and original photo-colour outcomes
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-pc-macro
+          python scripts/analysis/fcp4475_pollinator_contribution_macroecology_20261204.py --intake "$D/intake.zip" --landscape "$D/landscape.zip" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd
+          from pathlib import Path
+          p=Path('/tmp/fcp-pc-macro/out')
+          j=json.loads((p/'results.json').read_text())
+          x=pd.read_csv(p/'pc_join_4475.csv')
+          assert len(x)==4475 and x.inat_taxon_id.is_unique
+          assert x.pc.notna().sum()==j['coverage']['exact_fcp_matches']
+          assert x.pc.dropna().between(0,1).all()
+          assert j['primary_family']==14
+          assert j['full_eligible_diversity']==4333 and j['full_eligible_spatial']==1258
+          print('FCP_PC_MACRO_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp4475-pollinator-contribution-macroecology-20261204
+          path: /tmp/fcp-pc-macro/out/
+          retention-days: 90
