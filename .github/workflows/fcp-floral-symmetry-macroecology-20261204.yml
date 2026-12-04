@@ -1,0 +1,73 @@
+name: FCP cross-project floral symmetry macroecology
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp4475_floral_symmetry_macroecology_20261204.py
+      - .github/workflows/fcp-floral-symmetry-macroecology-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      ISLAND_REF: 6f895c783ee0986aefcfe4535445fbd5a4c4ef4c
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3
+      - name: Recover pinned FCP landscape and public island trait checkpoints
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-symmetry
+          mkdir -p "$D/out"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15189521587/zip > "$D/landscape.zip"
+          echo "19e4daf3c7c1a73bf1ae5f5a98e0eb0c689408ff0cb4a737fc37329a2aa34239  $D/landscape.zip" | sha256sum -c -
+          U="https://raw.githubusercontent.com/zuizui0223/island/$ISLAND_REF"
+          P="data/v2/staging/traits/open_web_pilot/wang_2023_symmetry_checkpoint_20260811"
+          curl -fL --retry 2 --max-time 120 "$U/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" -o "$D/snapshot.csv.gz"
+          curl -fL --retry 2 --max-time 120 "$U/$P/wang_2023_symmetry_family_gate_20260811.csv" -o "$D/gate.csv"
+          curl -fL --retry 2 --max-time 120 "$U/$P/wang_2023_symmetry_evidence_20260811.csv.gz" -o "$D/checkpoint.csv.gz"
+          curl -fL --retry 2 --max-time 120 "$U/$P/wang_2023_symmetry_independent_audit_20260811.csv.gz" -o "$D/audit.csv.gz"
+          echo "3bd64313a940a436ff100cb4d721e5efae8b1838cb718f50fbb99a863aa0ca00  $D/snapshot.csv.gz" | sha256sum -c -
+          echo "9b009b8235a1bf59a258079c0a68b1b072ab23246e1b28168bf31db1195266d1  $D/gate.csv" | sha256sum -c -
+          echo "9834596fc2bd95d6075faa17a81d64fb3680fb148d02e2c71f58ea45cbb6336d  $D/checkpoint.csv.gz" | sha256sum -c -
+          echo "ca5cb8c47878db3fa5b6764cae77ddc2879dbd108751c10ad304715dd9abe14a  $D/audit.csv.gz" | sha256sum -c -
+      - name: Compare floral symmetry on fixed landscape outcomes and source supports
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-symmetry
+          python scripts/analysis/fcp4475_floral_symmetry_macroecology_20261204.py --landscape "$D/landscape.zip" --snapshot "$D/snapshot.csv.gz" --gate "$D/gate.csv" --checkpoint "$D/checkpoint.csv.gz" --audit "$D/audit.csv.gz" --out "$D/out"
+          python - <<'PY'
+          import json
+          import pandas as pd
+          from pathlib import Path
+          d=Path('/tmp/fcp-symmetry/out')
+          x=pd.read_csv(d/'symmetry_join_4475.csv')
+          j=json.loads((d/'results.json').read_text())
+          assert len(x)==4475 and x.inat_taxon_id.is_unique
+          assert x.loc[x.strict,'broad'].all()
+          assert x.loc[x.strict,'checkpoint_candidate'].all()
+          assert x.loc[x.strict,'approved_family'].all()
+          assert len(x[x.strict])==j['coverage']['fcp_strict']['species']
+          assert len(x[x.broad])==j['coverage']['fcp_broad']['species']
+          assert j['primary_family']==12 and j['landscape_geography_total']==1258
+          for p in j['panels'].values():
+              for result in p['tests'].values():
+                  a=result['without_classifiable_count']
+                  b=result['with_classifiable_count']
+                  assert a['support']==b['support']
+          print('FCP_SYMMETRY_MACROECOLOGY_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp4475-floral-symmetry-macroecology-20261204
+          path: /tmp/fcp-symmetry/out/
+          retention-days: 90
