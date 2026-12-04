@@ -1,0 +1,1413 @@
+{
+  "run_id": 47207201361,
+  "job_id": 144614553490,
+  "head_sha": "dc88fe16da25885ac24b7a6633825c4e4dec0151",
+  "artifact_id": 15776012444,
+  "artifact_digest": "sha256:900336e40e63ed7b76d661ca0d94645684315e0290e1af7bed4161cbe46ff18a",
+  "receipt_source": "Successful analysis workflow, exact source bytes authenticated, output ZIP digest from GitHub metadata.",
+  "source_artifact_sha256": "7f96f5421f3cc5a0b2b516a8cd2a15096ed7cbc65b98f886ec6f389eb851a609",
+  "publisher_source_sha256": "038d014ffc5c51365a5ff56240aad4948b135d1e2bdab7dd76d2a26f9a98a7bd",
+  "figshare_files": {
+    "McY": [
+      "13770-refspec-averages.csv",
+      "25aebd75948d3378f440d8cb75789db78f1b749140a5a94b5c0d6b743639d9b2"
+    ],
+    "McR": [
+      "CE10-refspec-averages.csv",
+      "f8218c3d8045a44b7a25da9f2faff7de6d501a4ea10bec24e3fc6c476f74cd2b"
+    ],
+    "MvR": [
+      "MVBL-refspec-averages.csv",
+      "c0afb89989fe426ef1241f388c02ca51599a908915a85467cc6be374b77bb8b8"
+    ],
+    "MvY": [
+      "MVYL-refspec-averages.csv",
+      "d7e9d822bbcd17c98290ee027b9aecc61aa198dde0c99864a9b3e506d0ecf2d1"
+    ]
+  },
+  "publisher_figure_S2_max_absolute_difference": 4.444459023034142e-9,
+  "publisher_crosscheck": {
+    "publisher_rows": 80,
+    "figshare_rows": 75,
+    "common_keys": 75,
+    "only_publisher_keys": [
+      [
+        "McR",
+        "A",
+        "throat"
+      ],
+      [
+        "McR",
+        "B",
+        "throat"
+      ],
+      [
+        "McR",
+        "C",
+        "throat"
+      ],
+      [
+        "McR",
+        "D",
+        "throat"
+      ],
+      [
+        "McR",
+        "E",
+        "throat"
+      ]
+    ],
+    "only_figshare_keys": [],
+    "max_absolute_difference_common": 4.444459023034142e-9,
+    "common_values_match_1e_6": true
+  },
+  "source_units": "Original author reflectance scale (0-100 scale; visible differences expressed in original reflectance units).",
+  "wavelengths_nm": [
+    400,
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500,
+    510,
+    520,
+    530,
+    540,
+    550,
+    560,
+    570,
+    580,
+    590,
+    600,
+    610,
+    620,
+    630,
+    640,
+    650,
+    660,
+    670,
+    680,
+    690,
+    700
+  ],
+  "plant_support": {
+    "McY": {
+      "rows": 20,
+      "plant_n": 5,
+      "parts_n": {
+        "centre_petal_lobe": 5,
+        "lower_side_petal_lobe": 5,
+        "upper_side_petal_lobe": 5,
+        "throat": 5
+      },
+      "spectral_value_range": [
+        1.36,
+        56.43444444
+      ]
+    },
+    "McR": {
+      "rows": 15,
+      "plant_n": 5,
+      "parts_n": {
+        "centre_petal_lobe": 5,
+        "lower_side_petal_lobe": 5,
+        "upper_side_petal_lobe": 5,
+        "throat": 0
+      },
+      "spectral_value_range": [
+        0.378333333,
+        48.772
+      ]
+    },
+    "MvR": {
+      "rows": 20,
+      "plant_n": 5,
+      "parts_n": {
+        "centre_petal_lobe": 5,
+        "lower_side_petal_lobe": 5,
+        "upper_side_petal_lobe": 5,
+        "throat": 5
+      },
+      "spectral_value_range": [
+        0.54,
+        58.37555556
+      ]
+    },
+    "MvY": {
+      "rows": 20,
+      "plant_n": 5,
+      "parts_n": {
+        "centre_petal_lobe": 5,
+        "lower_side_petal_lobe": 5,
+        "upper_side_petal_lobe": 5,
+        "throat": 5
+      },
+      "spectral_value_range": [
+        0.563333333,
+        57.944
+      ]
+    }
+  },
+  "species": {
+    "Mimulus cardinalis": {
+      "all_four_positions_primary": {
+        "parts": [
+          "centre_petal_lobe",
+          "lower_side_petal_lobe",
+          "upper_side_petal_lobe",
+          "throat"
+        ],
+        "red_complete_plants": 0,
+        "yellow_complete_plants": 5,
+        "status": "insufficient_common_part_plant_support"
+      },
+      "three_lobes_common_plant_panel": {
+        "parts": [
+          "centre_petal_lobe",
+          "lower_side_petal_lobe",
+          "upper_side_petal_lobe"
+        ],
+        "red_complete_plants": 5,
+        "yellow_complete_plants": 5,
+        "status": "estimated",
+        "estimates": {
+          "centre_petal_lobe": 20.262161270137828,
+          "lower_side_petal_lobe": 20.101667887865393,
+          "upper_side_petal_lobe": 20.10437073754255,
+          "mean_three_lobe_RMS": 20.15606663184859
+        },
+        "signed_mean_difference_by_part": {
+          "centre_petal_lobe": [
+            1.5879111112,
+            1.2112888889999998,
+            0.9671555560000002,
+            1.0300666666,
+            1.0032666666,
+            1.0348222221999996,
+            1.1309555556,
+            1.6422444445999997,
+            1.6142888889999996,
+            1.8591999998,
+            5.0634666668,
+            13.830666668199997,
+            25.447155555200005,
+            35.92388888960001,
+            38.6924222238,
+            40.3129333352,
+            40.72880000000001,
+            39.7328222224,
+            36.32133333360001,
+            31.031577774,
+            25.009399998,
+            19.500133334,
+            15.164177778000003,
+            11.794688890000003,
+            10.037711116000004,
+            9.179533334000006,
+            8.473577778,
+            8.494266666000001,
+            8.982466663999993,
+            8.142555557999998,
+            7.834644440000005
+          ],
+          "lower_side_petal_lobe": [
+            1.5645999998,
+            1.2919555554000002,
+            1.0527777776000002,
+            1.1600888890000003,
+            1.1840000001999997,
+            1.2171333334,
+            1.3486666667999996,
+            1.8937111111999998,
+            1.8325111113999997,
+            2.0547555556,
+            5.257222221800001,
+            13.816755557,
+            25.625311111000002,
+            36.311133330800004,
+            39.2116888884,
+            40.827022222800004,
+            41.1483111134,
+            39.7879333348,
+            36.0077777794,
+            30.272066669999997,
+            24.016977775999997,
+            18.46566666799999,
+            14.163044444,
+            10.932222223999993,
+            9.211822222000002,
+            8.179866668000003,
+            7.152844443999989,
+            6.8607333340000025,
+            6.975600002,
+            6.556911114000016,
+            6.0889333339999965
+          ],
+          "upper_side_petal_lobe": [
+            1.7804999997999997,
+            1.4919444443999998,
+            1.2653333334,
+            1.4400000000000002,
+            1.4637222220000001,
+            1.5351666666,
+            1.7281111114000005,
+            2.3403888890000006,
+            2.2593888890000002,
+            2.6122222222,
+            6.1503888886,
+            14.4992222226,
+            25.5308333356,
+            35.679111112600005,
+            38.4131111126,
+            39.999000000600006,
+            40.3806666676,
+            39.3372777788,
+            36.149222223600006,
+            30.973500001999998,
+            25.129111110000004,
+            19.618499997999997,
+            15.250277778000005,
+            11.696833335999997,
+            9.788666669999998,
+            8.684999995999995,
+            7.566666667999996,
+            7.141111110000011,
+            7.39916667,
+            6.754611110000006,
+            6.137833332
+          ]
+        },
+        "plant_bootstrap_percentile95_descriptive": {
+          "centre_petal_lobe": [
+            19.41510351300054,
+            21.15580193820573
+          ],
+          "lower_side_petal_lobe": [
+            18.7656566690428,
+            21.07565157280906
+          ],
+          "upper_side_petal_lobe": [
+            19.821536801470856,
+            20.37937507711907
+          ],
+          "mean_three_lobe_RMS": [
+            19.470536882467197,
+            20.812854484134842
+          ]
+        },
+        "bootstrap_draws": 4999,
+        "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+      },
+      "individual_position_descriptive": {
+        "centre_petal_lobe": {
+          "parts": [
+            "centre_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "centre_petal_lobe": 20.262161270137828
+          },
+          "signed_mean_difference_by_part": {
+            "centre_petal_lobe": [
+              1.5879111112,
+              1.2112888889999998,
+              0.9671555560000002,
+              1.0300666666,
+              1.0032666666,
+              1.0348222221999996,
+              1.1309555556,
+              1.6422444445999997,
+              1.6142888889999996,
+              1.8591999998,
+              5.0634666668,
+              13.830666668199997,
+              25.447155555200005,
+              35.92388888960001,
+              38.6924222238,
+              40.3129333352,
+              40.72880000000001,
+              39.7328222224,
+              36.32133333360001,
+              31.031577774,
+              25.009399998,
+              19.500133334,
+              15.164177778000003,
+              11.794688890000003,
+              10.037711116000004,
+              9.179533334000006,
+              8.473577778,
+              8.494266666000001,
+              8.982466663999993,
+              8.142555557999998,
+              7.834644440000005
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "centre_petal_lobe": [
+              19.433406231565662,
+              21.126743404637427
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "lower_side_petal_lobe": {
+          "parts": [
+            "lower_side_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "lower_side_petal_lobe": 20.101667887865393
+          },
+          "signed_mean_difference_by_part": {
+            "lower_side_petal_lobe": [
+              1.5645999998,
+              1.2919555554000002,
+              1.0527777776000002,
+              1.1600888890000003,
+              1.1840000001999997,
+              1.2171333334,
+              1.3486666667999996,
+              1.8937111111999998,
+              1.8325111113999997,
+              2.0547555556,
+              5.257222221800001,
+              13.816755557,
+              25.625311111000002,
+              36.311133330800004,
+              39.2116888884,
+              40.827022222800004,
+              41.1483111134,
+              39.7879333348,
+              36.0077777794,
+              30.272066669999997,
+              24.016977775999997,
+              18.46566666799999,
+              14.163044444,
+              10.932222223999993,
+              9.211822222000002,
+              8.179866668000003,
+              7.152844443999989,
+              6.8607333340000025,
+              6.975600002,
+              6.556911114000016,
+              6.0889333339999965
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "lower_side_petal_lobe": [
+              18.760983395704095,
+              21.068322855237266
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "upper_side_petal_lobe": {
+          "parts": [
+            "upper_side_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "upper_side_petal_lobe": 20.10437073754255
+          },
+          "signed_mean_difference_by_part": {
+            "upper_side_petal_lobe": [
+              1.7804999997999997,
+              1.4919444443999998,
+              1.2653333334,
+              1.4400000000000002,
+              1.4637222220000001,
+              1.5351666666,
+              1.7281111114000005,
+              2.3403888890000006,
+              2.2593888890000002,
+              2.6122222222,
+              6.1503888886,
+              14.4992222226,
+              25.5308333356,
+              35.679111112600005,
+              38.4131111126,
+              39.999000000600006,
+              40.3806666676,
+              39.3372777788,
+              36.149222223600006,
+              30.973500001999998,
+              25.129111110000004,
+              19.618499997999997,
+              15.250277778000005,
+              11.696833335999997,
+              9.788666669999998,
+              8.684999995999995,
+              7.566666667999996,
+              7.141111110000011,
+              7.39916667,
+              6.754611110000006,
+              6.137833332
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "upper_side_petal_lobe": [
+              19.824768666176794,
+              20.378508324621745
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "throat": {
+          "parts": [
+            "throat"
+          ],
+          "red_complete_plants": 0,
+          "yellow_complete_plants": 5,
+          "status": "insufficient_common_part_plant_support"
+        }
+      }
+    },
+    "Mimulus verbenaceus": {
+      "all_four_positions_primary": {
+        "parts": [
+          "centre_petal_lobe",
+          "lower_side_petal_lobe",
+          "upper_side_petal_lobe",
+          "throat"
+        ],
+        "red_complete_plants": 5,
+        "yellow_complete_plants": 5,
+        "status": "estimated",
+        "estimates": {
+          "centre_petal_lobe": 17.966627725659517,
+          "lower_side_petal_lobe": 18.138920993171247,
+          "upper_side_petal_lobe": 17.521504278887903,
+          "throat": 14.466711342938604,
+          "mean_three_lobe_RMS": 17.875684332572888,
+          "throat_minus_mean_lobe_RMS": -3.408972989634284
+        },
+        "signed_mean_difference_by_part": {
+          "centre_petal_lobe": [
+            3.1450555556000004,
+            3.689388889000001,
+            3.7721666666,
+            4.092944444599999,
+            4.1652777778,
+            4.1336666664,
+            4.4928333336,
+            5.3135000001999995,
+            4.8591111114,
+            5.4496111109999985,
+            9.4872777772,
+            17.102,
+            25.218888887199995,
+            31.572055554600006,
+            32.6094444444,
+            34.13772222259999,
+            35.635333332600005,
+            36.509055556599996,
+            34.95477777720001,
+            30.025944444,
+            22.833499997999997,
+            14.779833331999988,
+            8.222999997999999,
+            3.8778333339999946,
+            0.9983333340000087,
+            -0.3086111100000082,
+            -1.0090000000000074,
+            -1.3841666659999916,
+            -2.4673333339999957,
+            -2.58238888999999,
+            -2.5838333339999977
+          ],
+          "lower_side_petal_lobe": [
+            2.7574222221999998,
+            3.2094777778,
+            3.3195111112,
+            3.592788889000001,
+            3.6659222226,
+            3.6330999999999998,
+            4.0550222222,
+            4.800599999999999,
+            4.390411111200001,
+            4.985255555400001,
+            9.0416777792,
+            16.861333335399998,
+            25.3111555558,
+            31.8842333332,
+            33.0010333326,
+            34.5102888888,
+            36.09947777719999,
+            36.9224999992,
+            35.27111111319999,
+            30.244444446000006,
+            23.105277782000005,
+            15.489588888,
+            9.397555556000007,
+            5.822755553999997,
+            3.3712000000000018,
+            2.2103777780000016,
+            1.8017888879999973,
+            1.4132666660000055,
+            0.6000222220000069,
+            0.5925444419999906,
+            0.881333331999997
+          ],
+          "upper_side_petal_lobe": [
+            2.9521333334,
+            3.6886999999999994,
+            3.9467888888000004,
+            4.311655555600001,
+            4.430822222399999,
+            4.4882,
+            4.8101999998,
+            5.575488888800001,
+            5.195433333199999,
+            5.834588888999999,
+            9.556844444200003,
+            16.6440888894,
+            24.5336333332,
+            30.757044443999998,
+            31.764200000200006,
+            33.25082222219999,
+            34.6753111106,
+            35.4718555532,
+            33.6921666674,
+            28.809877776000008,
+            22.006222221999995,
+            14.782588888,
+            9.219811112000002,
+            5.799344446000006,
+            3.507544445999997,
+            2.3396222200000025,
+            2.068177778000006,
+            1.8168333359999949,
+            1.031800000000004,
+            0.7991999999999919,
+            0.6644222199999774
+          ],
+          "throat": [
+            1.2588333331999997,
+            1.224722222,
+            1.2092222221999993,
+            1.3197222224000003,
+            1.318,
+            1.3208333331999995,
+            1.4869444444000006,
+            1.7700000004000005,
+            1.5246666664000004,
+            1.8793888887999999,
+            4.6255555556,
+            11.1770000002,
+            19.159166666199997,
+            25.6452777774,
+            27.357444445800002,
+            28.671055557400003,
+            29.650000000199995,
+            29.744555557399995,
+            28.061111110000006,
+            24.270055554000002,
+            18.588111111999996,
+            12.395888885999994,
+            7.213777778000008,
+            3.978999998000006,
+            1.6354444460000082,
+            0.057444445999998095,
+            -0.7186111119999978,
+            -1.6691666700000027,
+            -2.7896666660000022,
+            -1.7359444460000049,
+            -1.0986111120000004
+          ]
+        },
+        "plant_bootstrap_percentile95_descriptive": {
+          "centre_petal_lobe": [
+            15.982393277461954,
+            19.808258256703066
+          ],
+          "lower_side_petal_lobe": [
+            16.00951600946256,
+            19.67614342890209
+          ],
+          "upper_side_petal_lobe": [
+            15.588644218810138,
+            19.16864084453277
+          ],
+          "throat": [
+            13.646380536115142,
+            15.37208308549848
+          ],
+          "mean_three_lobe_RMS": [
+            15.889881448872549,
+            19.468562454961
+          ],
+          "throat_minus_mean_lobe_RMS": [
+            -4.729496370812618,
+            -1.9620208664110983
+          ]
+        },
+        "bootstrap_draws": 4999,
+        "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+      },
+      "three_lobes_common_plant_panel": {
+        "parts": [
+          "centre_petal_lobe",
+          "lower_side_petal_lobe",
+          "upper_side_petal_lobe"
+        ],
+        "red_complete_plants": 5,
+        "yellow_complete_plants": 5,
+        "status": "estimated",
+        "estimates": {
+          "centre_petal_lobe": 17.966627725659517,
+          "lower_side_petal_lobe": 18.138920993171247,
+          "upper_side_petal_lobe": 17.521504278887903,
+          "mean_three_lobe_RMS": 17.875684332572888
+        },
+        "signed_mean_difference_by_part": {
+          "centre_petal_lobe": [
+            3.1450555556000004,
+            3.689388889000001,
+            3.7721666666,
+            4.092944444599999,
+            4.1652777778,
+            4.1336666664,
+            4.4928333336,
+            5.3135000001999995,
+            4.8591111114,
+            5.4496111109999985,
+            9.4872777772,
+            17.102,
+            25.218888887199995,
+            31.572055554600006,
+            32.6094444444,
+            34.13772222259999,
+            35.635333332600005,
+            36.509055556599996,
+            34.95477777720001,
+            30.025944444,
+            22.833499997999997,
+            14.779833331999988,
+            8.222999997999999,
+            3.8778333339999946,
+            0.9983333340000087,
+            -0.3086111100000082,
+            -1.0090000000000074,
+            -1.3841666659999916,
+            -2.4673333339999957,
+            -2.58238888999999,
+            -2.5838333339999977
+          ],
+          "lower_side_petal_lobe": [
+            2.7574222221999998,
+            3.2094777778,
+            3.3195111112,
+            3.592788889000001,
+            3.6659222226,
+            3.6330999999999998,
+            4.0550222222,
+            4.800599999999999,
+            4.390411111200001,
+            4.985255555400001,
+            9.0416777792,
+            16.861333335399998,
+            25.3111555558,
+            31.8842333332,
+            33.0010333326,
+            34.5102888888,
+            36.09947777719999,
+            36.9224999992,
+            35.27111111319999,
+            30.244444446000006,
+            23.105277782000005,
+            15.489588888,
+            9.397555556000007,
+            5.822755553999997,
+            3.3712000000000018,
+            2.2103777780000016,
+            1.8017888879999973,
+            1.4132666660000055,
+            0.6000222220000069,
+            0.5925444419999906,
+            0.881333331999997
+          ],
+          "upper_side_petal_lobe": [
+            2.9521333334,
+            3.6886999999999994,
+            3.9467888888000004,
+            4.311655555600001,
+            4.430822222399999,
+            4.4882,
+            4.8101999998,
+            5.575488888800001,
+            5.195433333199999,
+            5.834588888999999,
+            9.556844444200003,
+            16.6440888894,
+            24.5336333332,
+            30.757044443999998,
+            31.764200000200006,
+            33.25082222219999,
+            34.6753111106,
+            35.4718555532,
+            33.6921666674,
+            28.809877776000008,
+            22.006222221999995,
+            14.782588888,
+            9.219811112000002,
+            5.799344446000006,
+            3.507544445999997,
+            2.3396222200000025,
+            2.068177778000006,
+            1.8168333359999949,
+            1.031800000000004,
+            0.7991999999999919,
+            0.6644222199999774
+          ]
+        },
+        "plant_bootstrap_percentile95_descriptive": {
+          "centre_petal_lobe": [
+            15.886603019862825,
+            19.80205279242832
+          ],
+          "lower_side_petal_lobe": [
+            15.920652468592106,
+            19.670562187361515
+          ],
+          "upper_side_petal_lobe": [
+            15.50546813289767,
+            19.053171500756214
+          ],
+          "mean_three_lobe_RMS": [
+            15.775610927511844,
+            19.451405180559703
+          ]
+        },
+        "bootstrap_draws": 4999,
+        "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+      },
+      "individual_position_descriptive": {
+        "centre_petal_lobe": {
+          "parts": [
+            "centre_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "centre_petal_lobe": 17.966627725659517
+          },
+          "signed_mean_difference_by_part": {
+            "centre_petal_lobe": [
+              3.1450555556000004,
+              3.689388889000001,
+              3.7721666666,
+              4.092944444599999,
+              4.1652777778,
+              4.1336666664,
+              4.4928333336,
+              5.3135000001999995,
+              4.8591111114,
+              5.4496111109999985,
+              9.4872777772,
+              17.102,
+              25.218888887199995,
+              31.572055554600006,
+              32.6094444444,
+              34.13772222259999,
+              35.635333332600005,
+              36.509055556599996,
+              34.95477777720001,
+              30.025944444,
+              22.833499997999997,
+              14.779833331999988,
+              8.222999997999999,
+              3.8778333339999946,
+              0.9983333340000087,
+              -0.3086111100000082,
+              -1.0090000000000074,
+              -1.3841666659999916,
+              -2.4673333339999957,
+              -2.58238888999999,
+              -2.5838333339999977
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "centre_petal_lobe": [
+              15.96236683746058,
+              19.73504715257228
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "lower_side_petal_lobe": {
+          "parts": [
+            "lower_side_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "lower_side_petal_lobe": 18.13892099317125
+          },
+          "signed_mean_difference_by_part": {
+            "lower_side_petal_lobe": [
+              2.7574222221999998,
+              3.2094777778,
+              3.3195111112,
+              3.592788889000001,
+              3.6659222226,
+              3.6330999999999998,
+              4.0550222222,
+              4.800599999999999,
+              4.390411111200001,
+              4.985255555400001,
+              9.0416777792,
+              16.861333335399998,
+              25.3111555558,
+              31.8842333332,
+              33.0010333326,
+              34.5102888888,
+              36.09947777719999,
+              36.9224999992,
+              35.27111111319999,
+              30.244444446000006,
+              23.105277782000005,
+              15.489588888,
+              9.397555556000007,
+              5.822755553999997,
+              3.3712000000000018,
+              2.2103777780000016,
+              1.8017888879999973,
+              1.4132666660000055,
+              0.6000222220000069,
+              0.5925444419999906,
+              0.881333331999997
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "lower_side_petal_lobe": [
+              15.943058767005198,
+              19.68677024864441
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "upper_side_petal_lobe": {
+          "parts": [
+            "upper_side_petal_lobe"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "upper_side_petal_lobe": 17.5215042788879
+          },
+          "signed_mean_difference_by_part": {
+            "upper_side_petal_lobe": [
+              2.9521333334,
+              3.6886999999999994,
+              3.9467888888000004,
+              4.311655555600001,
+              4.430822222399999,
+              4.4882,
+              4.8101999998,
+              5.575488888800001,
+              5.195433333199999,
+              5.834588888999999,
+              9.556844444200003,
+              16.6440888894,
+              24.5336333332,
+              30.757044443999998,
+              31.764200000200006,
+              33.25082222219999,
+              34.6753111106,
+              35.4718555532,
+              33.6921666674,
+              28.809877776000008,
+              22.006222221999995,
+              14.782588888,
+              9.219811112000002,
+              5.799344446000006,
+              3.507544445999997,
+              2.3396222200000025,
+              2.068177778000006,
+              1.8168333359999949,
+              1.031800000000004,
+              0.7991999999999919,
+              0.6644222199999774
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "upper_side_petal_lobe": [
+              15.523587084074142,
+              19.09335781740989
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        },
+        "throat": {
+          "parts": [
+            "throat"
+          ],
+          "red_complete_plants": 5,
+          "yellow_complete_plants": 5,
+          "status": "estimated",
+          "estimates": {
+            "throat": 14.466711342938602
+          },
+          "signed_mean_difference_by_part": {
+            "throat": [
+              1.2588333331999997,
+              1.224722222,
+              1.2092222221999993,
+              1.3197222224000003,
+              1.318,
+              1.3208333331999995,
+              1.4869444444000006,
+              1.7700000004000005,
+              1.5246666664000004,
+              1.8793888887999999,
+              4.6255555556,
+              11.1770000002,
+              19.159166666199997,
+              25.6452777774,
+              27.357444445800002,
+              28.671055557400003,
+              29.650000000199995,
+              29.744555557399995,
+              28.061111110000006,
+              24.270055554000002,
+              18.588111111999996,
+              12.395888885999994,
+              7.213777778000008,
+              3.978999998000006,
+              1.6354444460000082,
+              0.057444445999998095,
+              -0.7186111119999978,
+              -1.6691666700000027,
+              -2.7896666660000022,
+              -1.7359444460000049,
+              -1.0986111120000004
+            ]
+          },
+          "plant_bootstrap_percentile95_descriptive": {
+            "throat": [
+              13.646421296365496,
+              15.359772905560602
+            ]
+          },
+          "bootstrap_draws": 4999,
+          "scope": "Plant resampling within the four selected lines, joint across parts; percentile intervals conditional on lines and observed plants, not independent evolutionary transitions or calibrated pollinator colour-space distances."
+        }
+      }
+    }
+  },
+  "anthocyanin_compounds_figure2A": {
+    "n_samples": 20,
+    "n_per_line": 5,
+    "compound_contrasts": {
+      "Mc": {
+        "Cyanidin-glucoside": {
+          "red_mean_source_units": 1.1248193999999998,
+          "yellow_mean_source_units": 0.24277314,
+          "yellow_over_red": 0.21583299505680648,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Cyanidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 15.465273999999999,
+          "yellow_mean_source_units": 6.533183800000001,
+          "yellow_over_red": 0.4224421630033843,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Pelargonidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 15.809341999999997,
+          "yellow_mean_source_units": 1.01485336,
+          "yellow_over_red": 0.06419327002983427,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Isomer-of-Pelargonidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 5.5879926,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-glucoside": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-pentoside": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Cyanidin-glucoside-acetate": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-glucoside-acetate": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 0
+        }
+      },
+      "Mv": {
+        "Cyanidin-glucoside": {
+          "red_mean_source_units": 16.062328,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Cyanidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0.13427802,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 3
+        },
+        "Pelargonidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 1.4419404200000001,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Isomer-of-Pelargonidin-glucoside-rhamnoside": {
+          "red_mean_source_units": 0,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": null,
+          "red_detected_nonzero_n": 0,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-glucoside": {
+          "red_mean_source_units": 34.205504,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-pentoside": {
+          "red_mean_source_units": 1.3548556,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Cyanidin-glucoside-acetate": {
+          "red_mean_source_units": 8.2047712,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        },
+        "Pelargonidin-glucoside-acetate": {
+          "red_mean_source_units": 17.757206000000004,
+          "yellow_mean_source_units": 0,
+          "yellow_over_red": 0,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 0
+        }
+      }
+    },
+    "scope": "Published per-compound values; ratios compare identical analyte within species; no total pigment from cross-compound sum, no LC-MS raw-data reprocessing, zeros preserved, no inference of tissue-specific chemistry."
+  },
+  "carotenoid_compounds_figure3A": {
+    "n_samples": 20,
+    "n_per_line": 5,
+    "compound_contrasts": {
+      "Mc": {
+        "Zeaxanthin": {
+          "red_mean_source_units": 91.58,
+          "yellow_mean_source_units": 39.18,
+          "yellow_over_red": 0.42782266870495744,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Antheraxanthin 1": {
+          "red_mean_source_units": 31.98,
+          "yellow_mean_source_units": 26.02,
+          "yellow_over_red": 0.813633520950594,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Antheraxanthin 2": {
+          "red_mean_source_units": 17.24,
+          "yellow_mean_source_units": 16.400000000000002,
+          "yellow_over_red": 0.9512761020881673,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Violaxanthin": {
+          "red_mean_source_units": 19.880000000000003,
+          "yellow_mean_source_units": 50.24,
+          "yellow_over_red": 2.527162977867203,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Neoxanthin": {
+          "red_mean_source_units": 10.54,
+          "yellow_mean_source_units": 20.18,
+          "yellow_over_red": 1.9146110056925998,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Mimulaxanthin": {
+          "red_mean_source_units": 14.780000000000001,
+          "yellow_mean_source_units": 54.67999999999999,
+          "yellow_over_red": 3.6995940460081185,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        }
+      },
+      "Mv": {
+        "Zeaxanthin": {
+          "red_mean_source_units": 31.6,
+          "yellow_mean_source_units": 50.160000000000004,
+          "yellow_over_red": 1.5873417721518988,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Antheraxanthin 1": {
+          "red_mean_source_units": 13.16,
+          "yellow_mean_source_units": 26.359999999999996,
+          "yellow_over_red": 2.003039513677811,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Antheraxanthin 2": {
+          "red_mean_source_units": 8.02,
+          "yellow_mean_source_units": 19.339999999999996,
+          "yellow_over_red": 2.4114713216957604,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Violaxanthin": {
+          "red_mean_source_units": 14.12,
+          "yellow_mean_source_units": 63.459999999999994,
+          "yellow_over_red": 4.494334277620396,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Neoxanthin": {
+          "red_mean_source_units": 7.980000000000001,
+          "yellow_mean_source_units": 15.3,
+          "yellow_over_red": 1.9172932330827066,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        },
+        "Mimulaxanthin": {
+          "red_mean_source_units": 9.78,
+          "yellow_mean_source_units": 31.24,
+          "yellow_over_red": 3.1942740286298568,
+          "red_detected_nonzero_n": 5,
+          "yellow_detected_nonzero_n": 5
+        }
+      }
+    },
+    "scope": "Published per-compound values; ratios compare identical analyte within species; no total pigment from cross-compound sum, no LC-MS raw-data reprocessing, zeros preserved, no inference of tissue-specific chemistry."
+  },
+  "publisher_table_anchors_for_future_total_and_gene_comparison": {
+    "Figure1": [
+      {
+        "row": 1,
+        "values": [
+          "Data for Figure 1 part B",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "row": 3,
+        "values": [
+          "Line",
+          "PlantAvg",
+          "Tissue",
+          "ref_300",
+          "ref_310",
+          "ref_320",
+          "ref_330",
+          "ref_340",
+          "ref_350",
+          "ref_360",
+          "ref_370",
+          "ref_380"
+        ]
+      },
+      {
+        "row": 26,
+        "values": [
+          "Data for Figure 1 parts C and D",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ],
+    "Figure2": [
+      {
+        "row": 1,
+        "values": [
+          "Data for Figure 2 part A",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "row": 3,
+        "values": [
+          "PlantAvg",
+          "SampleType",
+          "Cyanidin-glucoside",
+          "Cyanidin-glucoside-rhamnoside",
+          "Pelargonidin-glucoside-rhamnoside",
+          "Isomer-of-Pelargonidin-glucoside-rhamnoside",
+          "Pelargonidin-glucoside",
+          "Pelargonidin-pentoside",
+          "Cyanidin-glucoside-acetate",
+          "Pelargonidin-glucoside-acetate",
+          "",
+          ""
+        ]
+      },
+      {
+        "row": 26,
+        "values": [
+          "Data for Figure 2 part B",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "row": 28,
+        "values": [
+          "Anthocyanin Biosynthesis Gene (Gene Count)",
+          "MvY_1",
+          "MvY_2",
+          "MvY_3",
+          "MvR_1",
+          "MvR_2",
+          "MvR_3",
+          "McY_1",
+          "McY_2",
+          "McY_3",
+          "McR_1",
+          "McR_2"
+        ]
+      },
+      {
+        "row": 36,
+        "values": [
+          "Glycosyltransferase Regulator (Gene Count)",
+          "MvY_1",
+          "MvY_2",
+          "MvY_3",
+          "MvR_1",
+          "MvR_2",
+          "MvR_3",
+          "McY_1",
+          "McY_2",
+          "McY_3",
+          "McR_1",
+          "McR_2"
+        ]
+      },
+      {
+        "row": 59,
+        "values": [
+          "Data for Figure 2 part C",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "row": 61,
+        "values": [
+          "Anthocyanin Regulator (Gene Count)",
+          "MvY_1",
+          "MvY_2",
+          "MvY_3",
+          "MvR_1",
+          "MvR_2",
+          "MvR_3",
+          "McY_1",
+          "McY_2",
+          "McY_3",
+          "McR_1",
+          "McR_2"
+        ]
+      }
+    ]
+  },
+  "scope": "Two species, one selected red and one yellow line per species. Data are plant-averaged spectra; no pseudoreplication over wavelengths, flowers or scans. RMS between line mean spectra quantifies size of change, not a human or bee perceptual distance. Four-part complete plant comparison only where supported. Individual parts may differ in eligible plants and cannot substitute for a common-plant contrast. No geographic replication, no FCP classifier calibration, no metabolite cost, no causal selection, no taxon-wide evolutionary generalization."
+}

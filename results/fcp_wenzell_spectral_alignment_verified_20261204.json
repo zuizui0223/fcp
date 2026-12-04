@@ -1,0 +1,75 @@
+{
+  "stage": "Post hoc descriptive spectral shape alignment and whole-corolla absorbance proxy ratios",
+  "execution": "Calculated directly in connector JavaScript from verified source receipt; standalone equivalent Python reproduction script saved but not separately executed in this turn.",
+  "source_receipt_path": "results/fcp_wenzell_publisher_completion_verified_20261204.json",
+  "source_receipt_git_blob": "13eca69b46fe3ec1d3a02d4159c1608765f3c7fb",
+  "source_receipt_commit": "c4a86b6d66e9b3002eee8cbe80d77552c64da155",
+  "source_run_id": 47207974757,
+  "spectral_shape": {
+    "Mimulus cardinalis": {
+      "red_n": 2,
+      "yellow_n": 5,
+      "cosine": 0.9303105874558868,
+      "projection_amplitude": 0.21111021522973364,
+      "lobe_mean_vector_rms": 20.195377898603553,
+      "throat_vector_rms": 4.582824953631053,
+      "projection_residual_rms": 1.6808550656408368,
+      "projection_squared_fraction": 0.8654777891325173
+    },
+    "Mimulus verbenaceus": {
+      "red_n": 5,
+      "yellow_n": 5,
+      "cosine": 0.9939372644306628,
+      "projection_amplitude": 0.8050758872241247,
+      "lobe_mean_vector_rms": 17.860432445799326,
+      "throat_vector_rms": 14.466711342938604,
+      "projection_residual_rms": 1.5905959570389043,
+      "projection_squared_fraction": 0.9879112856239093
+    }
+  },
+  "whole_corolla_proxy_line_means": {
+    "MvR": {
+      "n": 5,
+      "anth": 9.532584269662923,
+      "caro": 16.538764044943825,
+      "anth_raw": 1.6968,
+      "caro_raw": 2.9439
+    },
+    "MvY": {
+      "n": 5,
+      "anth": 0.36722689075630255,
+      "caro": 29.72941176470588,
+      "anth_raw": 0.0874,
+      "caro_raw": 7.0756
+    },
+    "McR": {
+      "n": 5,
+      "anth": 7.878895705521472,
+      "caro": 26.85368098159509,
+      "anth_raw": 2.5685200000000004,
+      "caro_raw": 8.754299999999999
+    },
+    "McY": {
+      "n": 5,
+      "anth": 1.2811688311688312,
+      "caro": 36.323701298701295,
+      "anth_raw": 0.3946,
+      "caro_raw": 11.1877
+    }
+  },
+  "yellow_over_red_absorbance_ratios": {
+    "Mc": {
+      "anth": 0.16260766471004273,
+      "caro": 1.3526525962528841,
+      "anth_raw": 0.1536293273947643,
+      "caro_raw": 1.2779662565824796
+    },
+    "Mv": {
+      "anth": 0.038523330124128854,
+      "caro": 1.7975594599400948,
+      "anth_raw": 0.05150872230080151,
+      "caro_raw": 2.4034783790210263
+    }
+  },
+  "scope": "Visible wavelength mean difference vectors and uncentered cosine/projection of throat change on mean of three lobe change vectors. Squared projection fraction is geometric and descriptive, not causal explained variance. Mc red two plants and yellow five; Mv five per line. Separate A525/A450 optical proxies corrected for fixed 2x/5x dilutions and line mean fresh corolla mass. Ratios within each optical proxy, not comparable molar amounts; no total energy/fitness cost. Whole-corolla counts not reanalysed as DE, no new genetic mechanism. No imputation or generalization to FCP."
+}

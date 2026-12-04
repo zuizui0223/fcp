@@ -1,0 +1,168 @@
+{
+  "run_id": 47206521480,
+  "job_id": 144612087698,
+  "head_sha": "b065b215e59b04b048397432a72ee9b650fa7099",
+  "artifact_id": 15774791190,
+  "artifact_digest": "sha256:7f96f5421f3cc5a0b2b516a8cd2a15096ed7cbc65b98f886ec6f389eb851a609",
+  "receipt_source": "Successful source intake log; four reflectance files and linked publisher source workbook downloaded; available repository file checksums validated. Raw pigment archives not downloaded due to size cap. Artifact ZIP digest from provider.",
+  "paper_doi": "10.1038/s41467-025-57639-3",
+  "sources": {
+    "reflectance": {
+      "article_id": 28287470,
+      "expected_doi": "10.6084/m9.figshare.28287470.v1",
+      "files": [
+        {
+          "name": "13770-refspec-averages.csv",
+          "size_advertised": 9706,
+          "download_url": "https://ndownloader.figshare.com/files/51955802",
+          "file_id": 51955802,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "acquired",
+          "bytes": 9706,
+          "sha256": "25aebd75948d3378f440d8cb75789db78f1b749140a5a94b5c0d6b743639d9b2",
+          "advertised_md5": "de49de1d350346bf2bae6aaec365452e"
+        },
+        {
+          "name": "CE10-refspec-averages.csv",
+          "size_advertised": 7418,
+          "download_url": "https://ndownloader.figshare.com/files/51955805",
+          "file_id": 51955805,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "acquired",
+          "bytes": 7418,
+          "sha256": "f8218c3d8045a44b7a25da9f2faff7de6d501a4ea10bec24e3fc6c476f74cd2b",
+          "advertised_md5": "b37098575b98bbe1644541ee92510e43"
+        },
+        {
+          "name": "MVBL-refspec-averages.csv",
+          "size_advertised": 9672,
+          "download_url": "https://ndownloader.figshare.com/files/51955808",
+          "file_id": 51955808,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "acquired",
+          "bytes": 9672,
+          "sha256": "c0afb89989fe426ef1241f388c02ca51599a908915a85467cc6be374b77bb8b8",
+          "advertised_md5": "08d7e0d7b63d011946a365d371944eac"
+        },
+        {
+          "name": "MVYL-refspec-averages.csv",
+          "size_advertised": 9345,
+          "download_url": "https://ndownloader.figshare.com/files/51955811",
+          "file_id": 51955811,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "acquired",
+          "bytes": 9345,
+          "sha256": "d7e9d822bbcd17c98290ee027b9aecc61aa198dde0c99864a9b3e506d0ecf2d1",
+          "advertised_md5": "2a0fe70455efcd839765abfe52f22f67"
+        }
+      ],
+      "title": "Reflectance spectrophotometry average values per plant across wavelengths",
+      "authors": [
+        "Kelsey Byers"
+      ],
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "<p dir=\"ltr\">Datasets of reflectance spectrophotometry for 4 lines of Mimulus monkeyflowers.</p>",
+      "status": "acquired"
+    },
+    "pigment": {
+      "article_id": 28287782,
+      "expected_doi": "10.6084/m9.figshare.28287782.v1",
+      "files": [
+        {
+          "name": "WenzellNeequayeetal-RawUHPLCMS_Carotenoids.tar.gz",
+          "size_advertised": 628432425,
+          "download_url": "https://ndownloader.figshare.com/files/51956324",
+          "file_id": 51956324,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "blocked",
+          "error": "advertised size above fixed cap"
+        },
+        {
+          "name": "WenzellNeequayeetal-RawUHPLCMS_Anthocyanins.tar.gz",
+          "size_advertised": 3193547714,
+          "download_url": "https://ndownloader.figshare.com/files/51956897",
+          "file_id": 51956897,
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "blocked",
+          "error": "advertised size above fixed cap"
+        }
+      ],
+      "title": "Pigment samples: UHPLC-MS raw data files for carotenoids and anthocyanins",
+      "authors": [
+        "Kelsey Byers"
+      ],
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "<p dir=\"ltr\">Raw LC-MS data for anthocyanins and carotenoids of Mimulus cardinalis and verbenaceus.</p>",
+      "status": "partial_or_blocked"
+    },
+    "publisher_source_data": {
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-025-57639-3/MediaObjects/41467_2025_57639_MOESM7_ESM.xlsx",
+      "status": "acquired",
+      "bytes": 3124051,
+      "sha256": "038d014ffc5c51365a5ff56240aad4948b135d1e2bdab7dd76d2a26f9a98a7bd"
+    }
+  },
+  "scope": "External paired-organ spectral and pigment data acquisition and schema inventory only. Neither field geography nor FCP calibration is measured by this workflow; a successful job need not mean every source was acquired."
+}
