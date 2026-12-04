@@ -1,0 +1,38 @@
+name: FCP independent UV-pattern spatial organization
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_uv_pattern_geography_20261204.py
+      - .github/workflows/fcp-uv-pattern-geography-20261204.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 openpyxl==3.1.5
+      - name: Authenticate UV-pattern source and frozen FCP species ledger
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-uv-geography
+          mkdir -p "$D/out"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/15808121088/zip > "$D/intake.zip"
+          echo "cee93e880ce3dcb9a9617efdad9f617e849e462fe14310133effda2eebb18760  $D/intake.zip" | sha256sum -c -
+          echo '23d3daadc9799c2e7b5867d54ccc1ed98369ba79a81b72dc7f831e5197e63c49  results/fcp_np_all4475_unified_species_ledger_20261021.csv' | sha256sum -c -
+      - name: Estimate UV spatial contrasts and exact species overlap
+        run: python scripts/analysis/fcp_uv_pattern_geography_20261204.py --intake /tmp/fcp-uv-geography/intake.zip --ledger results/fcp_np_all4475_unified_species_ledger_20261021.csv --out /tmp/fcp-uv-geography/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-uv-pattern-geography-20261204
+          path: /tmp/fcp-uv-geography/out/
+          retention-days: 90
