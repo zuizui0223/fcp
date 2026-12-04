@@ -1,0 +1,1163 @@
+{
+  "run_id": 47305641986,
+  "job_id": 144947815676,
+  "head_sha": "85af36b39958b77bd060c638c94d03e50adb0a94",
+  "artifact_id": 15826377803,
+  "artifact_digest": "sha256:a0ca57eeba9be9c1c7959d77603911e2e4fac6f38ccce48eecfe86cfc2398e40",
+  "receipt_source": "Successful source-backed workflow log; pinned inputs, full parent join and six PC coefficients reproduced; GitHub artifact digest.",
+  "family_interval_summary": {
+    "estimated": 30,
+    "excluding_zero": 0
+  },
+  "stage": "Exploratory separation of three pollination descriptors",
+  "parent_run": 47303496186,
+  "parent_zip_sha256": "96dc0cf5fb36e567ff43238efdda12b675b6132448555888e7e5dfc0ec8b32ed",
+  "source_coverage": {
+    "source_records": 1528,
+    "source_species": 1174,
+    "native_records": 1459,
+    "native_binomial_records": 1459,
+    "native_species_before_family_check": 1120,
+    "native_species": 1120,
+    "rejected_family_conflicts": [],
+    "exact_fcp_matches": 165,
+    "fcp_matched_families": 59,
+    "fcp_matched_genera": 128,
+    "fcp_matched_pc_mean": 0.6918885720959939,
+    "fcp_matched_pc_zero": 9,
+    "fcp_matched_pc_one": 46,
+    "fcp_matched_multiple_populations": 33,
+    "fcp_matched_morphology_counts": {
+      "g": 91,
+      "s": 74
+    },
+    "fcp_matched_guild_n_nonmissing": 110,
+    "source_combined_pc_component_audit": {
+      "selected_component_finite": 1528,
+      "selected_clamped_matches_combined": 1528,
+      "selected_clamped_disagrees_combined": 0,
+      "component_missing": 0
+    }
+  },
+  "reproduced_parent_coefficients": [
+    [
+      "colour_D",
+      "without_classifiable_count"
+    ],
+    [
+      "colour_D",
+      "with_classifiable_count"
+    ],
+    [
+      "hellinger_D",
+      "without_classifiable_count"
+    ],
+    [
+      "hellinger_D",
+      "with_classifiable_count"
+    ],
+    [
+      "white_fraction",
+      "without_classifiable_count"
+    ],
+    [
+      "white_fraction",
+      "with_classifiable_count"
+    ]
+  ],
+  "guild_availability_all165": {
+    "missing_or_variable": {
+      "n": 55,
+      "pc_mean": 0.5745078348444255,
+      "morphology_counts": {
+        "s": 28,
+        "g": 27
+      }
+    },
+    "positive_recorded": {
+      "n": 110,
+      "pc_mean": 0.7505789407217781,
+      "morphology_counts": {
+        "g": 64,
+        "s": 46
+      }
+    }
+  },
+  "primary_family": 30,
+  "panels": {
+    "pc_morphology": {
+      "support": {
+        "species": 123,
+        "genera": 91,
+        "families": 24,
+        "pc_mean": 0.6873167353014801,
+        "pc_sd": 0.36273425173494717,
+        "morphology_counts": {
+          "g": 68,
+          "s": 55
+        },
+        "known_guild_counts": {
+          "nan": 43,
+          "1.0": 33,
+          "2.0": 20,
+          "3.0": 15,
+          "5.0": 8,
+          "4.0": 3,
+          "7.0": 1
+        },
+        "variable_families": {
+          "pc": 24,
+          "morph_specialized": 12
+        }
+      },
+      "exposure_order": [
+        "pc",
+        "morph_specialized"
+      ],
+      "exposure_means": {
+        "pc": 0.6873167353014801,
+        "morph_specialized": 0.44715447154471544
+      },
+      "raw_exposure_correlation": [
+        [
+          1,
+          0.19166840596846693
+        ],
+        [
+          0.19166840596846693,
+          1
+        ]
+      ],
+      "tests": {
+        "colour_D": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 41,
+            "residual_df": 80,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.04970615579843992,
+            "effects": {
+              "pc": {
+                "coefficient": 0.12871360671427293,
+                "marginal95": [
+                  0.007575406530000957,
+                  0.2505950106366709
+                ],
+                "bonferroni30_approx95": [
+                  -0.054305678157667396,
+                  0.31266514489096364
+                ],
+                "single_exposure_same_support_coefficient": 0.11603177473708684,
+                "drop_one_partial_R2": 0.04677140549252429,
+                "leave_family_out_range": [
+                  0.11203867686382155,
+                  0.16555849395609173
+                ],
+                "leave_family_out_same_sign_n": 24
+              },
+              "morph_specialized": {
+                "coefficient": -0.05251221850636979,
+                "marginal95": [
+                  -0.15373849132327239,
+                  0.05078686229752624
+                ],
+                "bonferroni30_approx95": [
+                  -0.21247744908482738,
+                  0.10101146109095935
+                ],
+                "single_exposure_same_support_coefficient": -0.0284404270141579,
+                "drop_one_partial_R2": 0.010436063362491345,
+                "leave_family_out_range": [
+                  -0.08044473781860041,
+                  -0.038022693453886314
+                ],
+                "leave_family_out_same_sign_n": 24
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 42,
+            "residual_df": 79,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.05477666851928773,
+            "effects": {
+              "pc": {
+                "coefficient": 0.1134516061274449,
+                "marginal95": [
+                  -0.002683340028331905,
+                  0.2274347614572523
+                ],
+                "bonferroni30_approx95": [
+                  -0.062368061901028296,
+                  0.2878436779156713
+                ],
+                "single_exposure_same_support_coefficient": 0.10080121033238404,
+                "drop_one_partial_R2": 0.049934834148424416,
+                "leave_family_out_range": [
+                  0.0988936713038328,
+                  0.13781136302164393
+                ],
+                "leave_family_out_same_sign_n": 24
+              },
+              "morph_specialized": {
+                "coefficient": -0.05237581867547371,
+                "marginal95": [
+                  -0.14493286398144886,
+                  0.04156261277461357
+                ],
+                "bonferroni30_approx95": [
+                  -0.1925103366919899,
+                  0.08814456406188763
+                ],
+                "single_exposure_same_support_coefficient": -0.03120857653306116,
+                "drop_one_partial_R2": 0.014294124925222284,
+                "leave_family_out_range": [
+                  -0.06806199728838482,
+                  -0.031439966600956444
+                ],
+                "leave_family_out_same_sign_n": 24
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          }
+        },
+        "hellinger_D": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 41,
+            "residual_df": 80,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.04836168864295472,
+            "effects": {
+              "pc": {
+                "coefficient": 0.06903632955118517,
+                "marginal95": [
+                  0.01055122403536372,
+                  0.1286129976211348
+                ],
+                "bonferroni30_approx95": [
+                  -0.021779297195201792,
+                  0.15730073288998772
+                ],
+                "single_exposure_same_support_coefficient": 0.062027978611591865,
+                "drop_one_partial_R2": 0.04519476905280557,
+                "leave_family_out_range": [
+                  0.058947926297114206,
+                  0.08802263266947613
+                ],
+                "leave_family_out_same_sign_n": 24
+              },
+              "morph_specialized": {
+                "coefficient": -0.029019786460765442,
+                "marginal95": [
+                  -0.08247958417328204,
+                  0.02525687842746053
+                ],
+                "bonferroni30_approx95": [
+                  -0.11177009945602527,
+                  0.04902095600120561
+                ],
+                "single_exposure_same_support_coefficient": -0.016108733987247294,
+                "drop_one_partial_R2": 0.010685101328500762,
+                "leave_family_out_range": [
+                  -0.039109429482001745,
+                  -0.020941981477961606
+                ],
+                "leave_family_out_same_sign_n": 24
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 42,
+            "residual_df": 79,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.053060510470678425,
+            "effects": {
+              "pc": {
+                "coefficient": 0.06075407018875887,
+                "marginal95": [
+                  0.007325360994953159,
+                  0.1147717415084143
+                ],
+                "bonferroni30_approx95": [
+                  -0.01797915787623955,
+                  0.14458307914878454
+                ],
+                "single_exposure_same_support_coefficient": 0.05376276376096119,
+                "drop_one_partial_R2": 0.047894564877092836,
+                "leave_family_out_range": [
+                  0.05136051821577727,
+                  0.07944492302745186
+                ],
+                "leave_family_out_same_sign_n": 24
+              },
+              "morph_specialized": {
+                "coefficient": -0.02894576610084964,
+                "marginal95": [
+                  -0.07758560382393603,
+                  0.021491520110701826
+                ],
+                "bonferroni30_approx95": [
+                  -0.10295676953376237,
+                  0.04629165559587426
+                ],
+                "single_exposure_same_support_coefficient": -0.01761057078084707,
+                "drop_one_partial_R2": 0.014566906416334409,
+                "leave_family_out_range": [
+                  -0.03811466193778934,
+                  -0.017446393979792356
+                ],
+                "leave_family_out_same_sign_n": 24
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          }
+        },
+        "white_fraction": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 41,
+            "residual_df": 80,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.003253039452130602,
+            "effects": {
+              "pc": {
+                "coefficient": -0.042505251609043546,
+                "marginal95": [
+                  -0.2058366810589069,
+                  0.11945776746451141
+                ],
+                "bonferroni30_approx95": [
+                  -0.2960439021349184,
+                  0.1934130445696296
+                ],
+                "single_exposure_same_support_coefficient": -0.04213576669764625,
+                "drop_one_partial_R2": 0.0031560053657433583,
+                "leave_family_out_range": [
+                  -0.0816290707249162,
+                  0.0013813986347634827
+                ],
+                "leave_family_out_same_sign_n": 23
+              },
+              "morph_specialized": {
+                "coefficient": 0.0015299423960988513,
+                "marginal95": [
+                  -0.16394110288750227,
+                  0.16276290415503405
+                ],
+                "bonferroni30_approx95": [
+                  -0.2500524673605347,
+                  0.24731824911712927
+                ],
+                "single_exposure_same_support_coefficient": -0.00641931471957049,
+                "drop_one_partial_R2": 0.000005296767222941188,
+                "leave_family_out_range": [
+                  -0.02978006596356959,
+                  0.05751580364468078
+                ],
+                "leave_family_out_same_sign_n": 14
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 123,
+              "genera": 91,
+              "families": 24,
+              "pc_mean": 0.6873167353014801,
+              "pc_sd": 0.36273425173494717,
+              "morphology_counts": {
+                "g": 68,
+                "s": 55
+              },
+              "known_guild_counts": {
+                "nan": 43,
+                "1.0": 33,
+                "2.0": 20,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 3,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 24,
+                "morph_specialized": 12
+              }
+            },
+            "nuisance_rank": 42,
+            "residual_df": 79,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.003709679251768816,
+            "effects": {
+              "pc": {
+                "coefficient": -0.045318310748299125,
+                "marginal95": [
+                  -0.20750789113910906,
+                  0.11852806794212736
+                ],
+                "bonferroni30_approx95": [
+                  -0.30057230767866167,
+                  0.20055203948397737
+                ],
+                "single_exposure_same_support_coefficient": -0.04494270956465917,
+                "drop_one_partial_R2": 0.003597049908412486,
+                "leave_family_out_range": [
+                  -0.08341891722189276,
+                  -0.0015537220583661292
+                ],
+                "leave_family_out_same_sign_n": 24
+              },
+              "morph_specialized": {
+                "coefficient": 0.00155508331970925,
+                "marginal95": [
+                  -0.16090545766817416,
+                  0.1681074875549973
+                ],
+                "bonferroni30_approx95": [
+                  -0.26712212512094935,
+                  0.2564174204341761
+                ],
+                "single_exposure_same_support_coefficient": -0.006900183995032551,
+                "drop_one_partial_R2": 0.000005502862088462057,
+                "leave_family_out_range": [
+                  -0.024955028600212942,
+                  0.055081087756841354
+                ],
+                "leave_family_out_same_sign_n": 14
+              }
+            },
+            "leave_family_out_estimable": 24,
+            "leave_family_out_total": 24
+          }
+        }
+      }
+    },
+    "pc_morphology_guild": {
+      "support": {
+        "species": 68,
+        "genera": 53,
+        "families": 17,
+        "pc_mean": 0.696671831511957,
+        "pc_sd": 0.34092438159679767,
+        "morphology_counts": {
+          "g": 45,
+          "s": 23
+        },
+        "known_guild_counts": {
+          "1.0": 26,
+          "2.0": 16,
+          "3.0": 15,
+          "5.0": 8,
+          "4.0": 2,
+          "7.0": 1
+        },
+        "variable_families": {
+          "pc": 17,
+          "morph_specialized": 6,
+          "guild_single": 11
+        }
+      },
+      "exposure_order": [
+        "pc",
+        "morph_specialized",
+        "guild_single"
+      ],
+      "exposure_means": {
+        "pc": 0.696671831511957,
+        "morph_specialized": 0.3382352941176471,
+        "guild_single": 0.38235294117647056
+      },
+      "raw_exposure_correlation": [
+        [
+          1,
+          0.14023980797790858,
+          -0.16936837571060004
+        ],
+        [
+          0.14023980797790858,
+          1,
+          0.332982774732917
+        ],
+        [
+          -0.16936837571060004,
+          0.332982774732917,
+          1
+        ]
+      ],
+      "tests": {
+        "colour_D": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 34,
+            "residual_df": 31,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.13204702700941984,
+            "effects": {
+              "pc": {
+                "coefficient": 0.2442360053767525,
+                "marginal95": [
+                  0.0022492779942051557,
+                  0.4880856841910052
+                ],
+                "bonferroni30_approx95": [
+                  -0.13165570544795355,
+                  0.6143772534563854
+                ],
+                "single_exposure_same_support_coefficient": 0.1936536416130077,
+                "drop_one_partial_R2": 0.10862274730807778,
+                "leave_family_out_range": [
+                  0.16587557006759227,
+                  0.2992893576205628
+                ],
+                "leave_family_out_same_sign_n": 16
+              },
+              "morph_specialized": {
+                "coefficient": -0.12741477942837062,
+                "marginal95": [
+                  -0.3676992399119932,
+                  0.11516771419230376
+                ],
+                "bonferroni30_approx95": [
+                  -0.48932720408927194,
+                  0.22837789813774792
+                ],
+                "single_exposure_same_support_coefficient": -0.039396926514032364,
+                "drop_one_partial_R2": 0.02992150849951736,
+                "leave_family_out_range": [
+                  -0.18216714031755005,
+                  -0.03873841175781055
+                ],
+                "leave_family_out_same_sign_n": 16
+              },
+              "guild_single": {
+                "coefficient": 0.12170109966185005,
+                "marginal95": [
+                  -0.06184777021918782,
+                  0.30578051931611805
+                ],
+                "bonferroni30_approx95": [
+                  -0.16188659502558794,
+                  0.3967190464146766
+                ],
+                "single_exposure_same_support_coefficient": 0.07756786557117545,
+                "drop_one_partial_R2": 0.04943898265490177,
+                "leave_family_out_range": [
+                  0.028252515975267418,
+                  0.2201901107086604
+                ],
+                "leave_family_out_same_sign_n": 16
+              }
+            },
+            "leave_family_out_estimable": 16,
+            "leave_family_out_total": 17
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 35,
+            "residual_df": 30,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.17966356540082346,
+            "effects": {
+              "pc": {
+                "coefficient": 0.23791615470995134,
+                "marginal95": [
+                  0.05846873481939879,
+                  0.41254150517085364
+                ],
+                "bonferroni30_approx95": [
+                  -0.0321700914496893,
+                  0.5039990789973493
+                ],
+                "single_exposure_same_support_coefficient": 0.17342924932710127,
+                "drop_one_partial_R2": 0.12964346729451998,
+                "leave_family_out_range": [
+                  0.1923872244791291,
+                  0.27156672198730325
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "morph_specialized": {
+                "coefficient": -0.2188895772636506,
+                "marginal95": [
+                  -0.4499228306440184,
+                  0.016075052183198477
+                ],
+                "bonferroni30_approx95": [
+                  -0.5673523492338961,
+                  0.11544924879336527
+                ],
+                "single_exposure_same_support_coefficient": -0.14087748928772797,
+                "drop_one_partial_R2": 0.0987167044037687,
+                "leave_family_out_range": [
+                  -0.2715575411131257,
+                  -0.1386678939019321
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "guild_single": {
+                "coefficient": 0.10118824581227902,
+                "marginal95": [
+                  -0.026019623900606578,
+                  0.22676445330924822
+                ],
+                "bonferroni30_approx95": [
+                  -0.0897293139986713,
+                  0.2894850132297485
+                ],
+                "single_exposure_same_support_coefficient": 0.04850853229510119,
+                "drop_one_partial_R2": 0.04400330199687131,
+                "leave_family_out_range": [
+                  0.06792801016500853,
+                  0.13180781824242235
+                ],
+                "leave_family_out_same_sign_n": 14
+              }
+            },
+            "leave_family_out_estimable": 14,
+            "leave_family_out_total": 17
+          }
+        },
+        "hellinger_D": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 34,
+            "residual_df": 31,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.07688373707601635,
+            "effects": {
+              "pc": {
+                "coefficient": 0.10781969002963454,
+                "marginal95": [
+                  -0.01881846787522182,
+                  0.2329799947665069
+                ],
+                "bonferroni30_approx95": [
+                  -0.09269899796753375,
+                  0.30091927834839066
+                ],
+                "single_exposure_same_support_coefficient": 0.0909423719485858,
+                "drop_one_partial_R2": 0.05605601720324431,
+                "leave_family_out_range": [
+                  0.0617448266842963,
+                  0.14832671540272627
+                ],
+                "leave_family_out_same_sign_n": 16
+              },
+              "morph_specialized": {
+                "coefficient": -0.02271375732385937,
+                "marginal95": [
+                  -0.18372695085774282,
+                  0.13518279239253042
+                ],
+                "bonferroni30_approx95": [
+                  -0.25049277939350556,
+                  0.2038832791523431
+                ],
+                "single_exposure_same_support_coefficient": 0.018920792946369603,
+                "drop_one_partial_R2": 0.002445072689532078,
+                "leave_family_out_range": [
+                  -0.06882164016693008,
+                  0.04230705687511867
+                ],
+                "leave_family_out_same_sign_n": 13
+              },
+              "guild_single": {
+                "coefficient": 0.06487491131275896,
+                "marginal95": [
+                  -0.05517878457138191,
+                  0.18504277637504266
+                ],
+                "bonferroni30_approx95": [
+                  -0.11589183735980729,
+                  0.2532393267108795
+                ],
+                "single_exposure_same_support_coefficient": 0.05007135734579833,
+                "drop_one_partial_R2": 0.035639649093568114,
+                "leave_family_out_range": [
+                  0.01955423400560215,
+                  0.11474363834440177
+                ],
+                "leave_family_out_same_sign_n": 16
+              }
+            },
+            "leave_family_out_estimable": 16,
+            "leave_family_out_total": 17
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 35,
+            "residual_df": 30,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.09484010830166013,
+            "effects": {
+              "pc": {
+                "coefficient": 0.10355155902287907,
+                "marginal95": [
+                  0.023324564294965214,
+                  0.1842598355424403
+                ],
+                "bonferroni30_approx95": [
+                  -0.019774829106891646,
+                  0.22625153849521312
+                ],
+                "single_exposure_same_support_coefficient": 0.0763329672604462,
+                "drop_one_partial_R2": 0.06850460957451464,
+                "leave_family_out_range": [
+                  0.08032804243530456,
+                  0.129866245398303
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "morph_specialized": {
+                "coefficient": -0.08449154948410559,
+                "marginal95": [
+                  -0.236828763797678,
+                  0.06778209829029677
+                ],
+                "bonferroni30_approx95": [
+                  -0.31654006859710704,
+                  0.14058375109840598
+                ],
+                "single_exposure_same_support_coefficient": -0.049014633417964006,
+                "drop_one_partial_R2": 0.040797741770710695,
+                "leave_family_out_range": [
+                  -0.12752025873433478,
+                  -0.023979857196503862
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "guild_single": {
+                "coefficient": 0.051021491007701356,
+                "marginal95": [
+                  -0.04027600161199724,
+                  0.1435087766768201
+                ],
+                "bonferroni30_approx95": [
+                  -0.07884654405375975,
+                  0.18681397370769426
+                ],
+                "single_exposure_same_support_coefficient": 0.029320636927220815,
+                "drop_one_partial_R2": 0.029596979628917348,
+                "leave_family_out_range": [
+                  0.014524661989510143,
+                  0.07309574471449953
+                ],
+                "leave_family_out_same_sign_n": 14
+              }
+            },
+            "leave_family_out_estimable": 14,
+            "leave_family_out_total": 17
+          }
+        },
+        "white_fraction": {
+          "without_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 34,
+            "residual_df": 31,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.052796510390675254,
+            "effects": {
+              "pc": {
+                "coefficient": -0.06367087493544543,
+                "marginal95": [
+                  -0.3945073892521785,
+                  0.26559904610672375
+                ],
+                "bonferroni30_approx95": [
+                  -0.5607953996252298,
+                  0.43107482680180687
+                ],
+                "single_exposure_same_support_coefficient": -0.008717797836409224,
+                "drop_one_partial_R2": 0.005815798536670244,
+                "leave_family_out_range": [
+                  -0.17441945289987582,
+                  0.03226378559766757
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "morph_specialized": {
+                "coefficient": 0.2013609284523845,
+                "marginal95": [
+                  -0.05601464705360422,
+                  0.459297630781993
+                ],
+                "bonferroni30_approx95": [
+                  -0.19738629302559893,
+                  0.5926577695128804
+                ],
+                "single_exposure_same_support_coefficient": 0.17259634020511094,
+                "drop_one_partial_R2": 0.051605662691134375,
+                "leave_family_out_range": [
+                  0.14343744850944534,
+                  0.2608769306537738
+                ],
+                "leave_family_out_same_sign_n": 16
+              },
+              "guild_single": {
+                "coefficient": -0.055076095473667416,
+                "marginal95": [
+                  -0.29657327251892435,
+                  0.18500911980215176
+                ],
+                "bonferroni30_approx95": [
+                  -0.4110525108122346,
+                  0.30380137253705497
+                ],
+                "single_exposure_same_support_coefficient": -0.02010800873111681,
+                "drop_one_partial_R2": 0.007467795512695319,
+                "leave_family_out_range": [
+                  -0.10426893621324156,
+                  0.029269940408270745
+                ],
+                "leave_family_out_same_sign_n": 15
+              }
+            },
+            "leave_family_out_estimable": 16,
+            "leave_family_out_total": 17
+          },
+          "with_classifiable_count": {
+            "status": "estimable",
+            "support": {
+              "species": 68,
+              "genera": 53,
+              "families": 17,
+              "pc_mean": 0.696671831511957,
+              "pc_sd": 0.34092438159679767,
+              "morphology_counts": {
+                "g": 45,
+                "s": 23
+              },
+              "known_guild_counts": {
+                "1.0": 26,
+                "2.0": 16,
+                "3.0": 15,
+                "5.0": 8,
+                "4.0": 2,
+                "7.0": 1
+              },
+              "variable_families": {
+                "pc": 17,
+                "morph_specialized": 6,
+                "guild_single": 11
+              }
+            },
+            "nuisance_rank": 35,
+            "residual_df": 30,
+            "bootstrap": 9999,
+            "joint_partial_R2_over_nuisance": 0.0583484159538983,
+            "effects": {
+              "pc": {
+                "coefficient": -0.06240730498243931,
+                "marginal95": [
+                  -0.39909006815437925,
+                  0.275209680015576
+                ],
+                "bonferroni30_approx95": [
+                  -0.577109735858566,
+                  0.4560878028664125
+                ],
+                "single_exposure_same_support_coefficient": -0.007530562618858947,
+                "drop_one_partial_R2": 0.005621864556316659,
+                "leave_family_out_range": [
+                  -0.17673526240208512,
+                  0.04231455154926048
+                ],
+                "leave_family_out_same_sign_n": 13
+              },
+              "morph_specialized": {
+                "coefficient": 0.21965009572799044,
+                "marginal95": [
+                  -0.028701362680378952,
+                  0.46362712642795123
+                ],
+                "bonferroni30_approx95": [
+                  -0.15305046068466885,
+                  0.6070274416846938
+                ],
+                "single_exposure_same_support_coefficient": 0.19385713062890542,
+                "drop_one_partial_R2": 0.0573514165680061,
+                "leave_family_out_range": [
+                  0.18035012708916145,
+                  0.28910286734985646
+                ],
+                "leave_family_out_same_sign_n": 14
+              },
+              "guild_single": {
+                "coefficient": -0.05097482360170986,
+                "marginal95": [
+                  -0.30787611250343555,
+                  0.2002371956116629
+                ],
+                "bonferroni30_approx95": [
+                  -0.4357214740599102,
+                  0.3270070527865956
+                ],
+                "single_exposure_same_support_coefficient": -0.018678638885130827,
+                "drop_one_partial_R2": 0.0064024045226305825,
+                "leave_family_out_range": [
+                  -0.11173179031834307,
+                  0.04280356114349917
+                ],
+                "leave_family_out_same_sign_n": 13
+              }
+            },
+            "leave_family_out_estimable": 14,
+            "leave_family_out_total": 17
+          }
+        }
+      }
+    }
+  },
+  "scope": "Joint models: PC per 0-to-1 unit, morphology specialized minus generalized, one known guild minus multiple known guilds. Same native-source species summaries and landscape quality filters as parent. Zero/unknown guilds excluded from joint three-exposure panel. Families must have PC variation; each target needs >=5 varying families; n>=50, >=20 genera, >=25 residual df, binary level >=10. Equal species, family intercepts, prior environment/coverage/cohort and growth form/life history covariates; 9999 genus wild-score HC2 draws; approximate family-of-30 intervals across both panels and both count regimes. Single-exposure coefficients and drop-one partial R2 are descriptive on the same support, not causality or held-out predictive ability. Leave-family-out ranges are descriptive sensitivity. Guild count available from GloPL records in source methods, not standardized sampling of realized networks; morphology combines multiple structural and reward traits. No imputation, new observer split, local selection inference, or spatial model after parent support failure. Neither model is prospective independent replication."
+}
