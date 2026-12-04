@@ -19,6 +19,7 @@ RECORD=18303036
 DOI="10.5281/zenodo.18303036"
 FILE="GloBI_Curated.csv"
 MD5="a8e280aad62f2f6d99ff00f84ef30cd1"
+SOURCE_SHA="d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0"
 ROWS=981982
 CELL_M=100000
 THIN_M=10000
@@ -46,7 +47,7 @@ def download(out):
         with dst.open("wb") as g:
             for b in r.iter_content(1<<20):
                 n+=len(b);assert n<=f["size"];h.update(b);s.update(b);g.write(b)
-    assert n==f["size"] and h.hexdigest()==MD5
+    assert n==f["size"] and h.hexdigest()==MD5 and s.hexdigest()==SOURCE_SHA
     rec={"record":RECORD,"doi":DOI,"filename":FILE,"bytes":n,"md5":MD5,"sha256":s.hexdigest(),"url":u}
     print("FCP_BEE_SOURCE_AUTHENTICATED",json.dumps(rec),flush=True)
     return dst,rec
@@ -60,22 +61,23 @@ def read_bees(path,names):
     print("FCP_BEE_SOURCE_COLUMNS",json.dumps(head),flush=True)
     # Exact fields in the public release and its linked author R scripts.
     # Stop if a field cannot be identified unambiguously.
-    required=["plant_species","scientificName","interactionTypeName","x","y"]
+    required=["plant_species","bee_species","interactionTypeName","x","y"]
     assert set(required)<=set(head),("missing documented fields",head)
-    opt=[c for c in ["id","plant_level","ref","sourceCitation","referenceCitation","referenceUrl","sourceArchiveURI","sourceInstitutionCode","bee_genus","bee_family","continent"] if c in head]
+    opt=[c for c in ["id","plant_level","database","coordinated","taxonomy_status","ref","sourceCitation","referenceCitation","referenceUrl","sourceArchiveURI","sourceInstitutionCode","bee_genus","bee_family","continent"] if c in head]
     cols=required+opt
-    type_counts=collections.Counter()
+    type_counts=collections.Counter();rank_counts=collections.Counter()
     total=0;georef=0;hits=0;strict=0
     blocks=[]
     for d in pd.read_csv(path,usecols=cols,chunksize=75000,low_memory=False,encoding="utf-8-sig"):
         total+=len(d)
         ty=d.interactionTypeName.fillna("").astype(str)
         type_counts.update(ty)
+        if "plant_level" in d:rank_counts.update(d.plant_level.fillna("<missing>").astype(str))
         lon=pd.to_numeric(d.x,errors="coerce");lat=pd.to_numeric(d.y,errors="coerce")
         valid=lon.ge(-180)&lon.lt(180)&lat.gt(-86)&lat.lt(86)&~(lon.eq(0)&lat.eq(0))
         georef+=int(valid.sum())
         name=d.plant_species.fillna("").astype(str).str.strip()
-        bee=d.scientificName.fillna("").astype(str).str.strip()
+        bee=d.bee_species.fillna("").astype(str).str.strip()
         direct=ty.str.lower().str.replace(r"[^a-z]","",regex=True).isin(TYPE)
         keep=valid&name.isin(names)&bee.str.fullmatch(r"[A-Z][A-Za-z.-]+ [a-z][A-Za-z.-]+")
         # Do not strip infraspecific labels or infer plant species from genus.
@@ -89,19 +91,19 @@ def read_bees(path,names):
         q["species"]=name[keep];q["bee"]=bee[keep]
         a,b=xy(lat[keep],lon[keep]);q["ix"]=np.floor(a/CELL_M).astype(int);q["iy"]=np.floor(b/CELL_M).astype(int)
         q["tx"]=np.floor(a/THIN_M).astype(int);q["ty"]=np.floor(b/THIN_M).astype(int)
-        prov=[k for k in ("ref","sourceCitation","referenceCitation","referenceUrl","sourceArchiveURI","sourceInstitutionCode") if k in q]
+        prov=[k for k in ("database","ref","sourceCitation","referenceCitation","referenceUrl","sourceArchiveURI","sourceInstitutionCode") if k in q]
         mark=np.zeros(len(q),bool)
         for k in prov:mark|=q[k].fillna("").astype(str).str.contains("inaturalist",case=False,regex=False).to_numpy()
         q["explicit_inaturalist"]=mark
         blocks.append(q[["species","bee","ix","iy","tx","ty","explicit_inaturalist"]])
     print("FCP_BEE_SOURCE_FILTER_COUNTS",json.dumps({"rows":total,"georef":georef,"exact_host_valid_coordinate":hits,
-            "explicit_flower_or_pollination":strict,"interaction_types":dict(type_counts),"source_columns":head},allow_nan=False),flush=True)
+            "explicit_flower_or_pollination":strict,"interaction_types":dict(type_counts),"plant_level_counts":dict(rank_counts),"source_columns":head},allow_nan=False),flush=True)
     assert total==ROWS
     assert strict>0 and blocks,"no explicitly floral matched records; inspect source interaction labels"
     d=pd.concat(blocks,ignore_index=True)
     assert len(d)==strict
     return d,{"source_rows":total,"valid_geo_records":georef,"exact_host_valid_geo_bee_species_records":hits,
-              "explicit_flower_or_pollination_records":strict,"interaction_types":dict(type_counts),
+              "explicit_flower_or_pollination_records":strict,"interaction_types":dict(type_counts),"plant_level_counts":dict(rank_counts),
               "source_columns":head,"explicit_inaturalist_records":int(d.explicit_inaturalist.sum())}
 
 def photos(path,climate):
