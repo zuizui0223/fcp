@@ -1,0 +1,55 @@
+{
+  "dataset_doi": "10.5061/dryad.612jm64gq",
+  "paper_doi": "10.1016/j.biocon.2025.111322",
+  "attempts": [
+    {
+      "route": "dryad",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4450817/download"
+    },
+    {
+      "route": "zenodo",
+      "error_type": "AssertionError",
+      "message": "('exact-title DOI-linked mirror count', 0)"
+    }
+  ],
+  "repository": null,
+  "acquired_files": 0,
+  "status": "blocked_source_download",
+  "scope": "Authenticated source intake and schema only; no fitted ecological effect or availability inference.",
+  "public_metadata": {
+    "version": 4,
+    "mode": "published_date_2025-11-07",
+    "version_url": "https://datadryad.org/api/v2/versions/406487",
+    "files": [
+      {
+        "path": "bee_visitation_frequency_to_each_floral_color_within_each_island.xlsx",
+        "size": 11677,
+        "digest": "df10807d357feae189a6041567748f21cee17109c6e3f4988f82c0ee247a2bf5"
+      },
+      {
+        "path": "flower_color_reflectance_spectra.xlsx",
+        "size": 554537,
+        "digest": "a00d5560daefb47d04c354955cefce55b128da0a76013a6b875979860ef2073d"
+      },
+      {
+        "path": "plant_bee_interactions_on_islands.zip",
+        "size": 286903,
+        "digest": "6acbd86793ff7f6f3e53ff8894604f39342f27c12cecc2f767f277244838a393"
+      },
+      {
+        "path": "README.md",
+        "size": 3733,
+        "digest": "6e2c8fdf105ebb9c9b73dc3d239ccee4911ecf8a09b016fa6d62dbb5911c051a"
+      }
+    ]
+  },
+  "execution": {
+    "run_id": 47331475382,
+    "job_id": 145035914076,
+    "head_sha": "1df2f56c1ac55187f960e1923ec4c85007bf8c2f",
+    "artifact_id": 15839628749,
+    "artifact_zip_sha256": "aaa9c30944a5fff18b310e403f1c80891e69d25ff50c05d47ae1b0ec1064fe34",
+    "qa": "FCP_XIE_INTAKE_QA_PASS blocked_source_download"
+  }
+}

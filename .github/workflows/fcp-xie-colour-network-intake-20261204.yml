@@ -1,0 +1,37 @@
+name: FCP Xie colour network intake
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests==2.32.3 openpyxl==3.1.5
+      - name: Acquire public Xie network and spectra source and inspect schema
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/data/fcp_acquire_xie_colour_network_20261204.py
+          python scripts/data/fcp_acquire_xie_colour_network_20261204.py --out /tmp/fcp-xie-colour-network
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('/tmp/fcp-xie-colour-network/intake.json')
+          j=json.loads(p.read_text())
+          assert j['dataset_doi']=='10.5061/dryad.612jm64gq'
+          assert j['status'] in ['authenticated_source_schema_acquired','blocked_source_download']
+          assert j['acquired_files']==(4 if j['status']=='authenticated_source_schema_acquired' else 0)
+          if j['acquired_files']:
+              assert all(len(f['sha256'])==64 and f['published_checksum'] for f in j['repository']['files'])
+          print('FCP_XIE_INTAKE_QA_PASS',j['status'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-xie-colour-network-intake-20261204
+          path: /tmp/fcp-xie-colour-network/
+          retention-days: 90

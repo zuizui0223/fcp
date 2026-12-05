@@ -1,0 +1,22 @@
+{
+  "dataset_doi": "10.5061/dryad.612jm64gq",
+  "paper_doi": "10.1016/j.biocon.2025.111322",
+  "attempts": [
+    {
+      "route": "dryad_full_archive",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.612jm64gq/download"
+    }
+  ],
+  "repository": null,
+  "acquired_files": 0,
+  "status": "blocked_source_download",
+  "scope": "Authenticated source intake and schema only; no fitted ecological effect or availability inference.",
+  "execution": {
+    "run_id": 47505778947,
+    "job_id": 145629610454,
+    "head_sha": "000b7986758a68a37bbf872b1e59ccc5d9ac0cdf",
+    "artifact_id": 15926780802,
+    "artifact_zip_sha256": "61717f9b8f585e9fe4ebb19f467cd131f2692e7af787369bd7df2364c686d680"
+  }
+}
