@@ -1,9 +1,5 @@
 name: FCP Xie colour network intake
 on:
-  pull_request:
-    paths:
-      - scripts/data/fcp_acquire_xie_colour_network_20261204.py
-      - .github/workflows/fcp-xie-colour-network-intake-20261204.yml
   workflow_dispatch:
 permissions:
   contents: read
