@@ -82,6 +82,53 @@ def zenodo():
     h=candidates[0]
     ledger,b=collect(h.get("files",[]),ZENODO,False)
     return {"provider":"Zenodo explicitly DOI-linked public mirror","doi":DOI,"record_id":h["id"],"version":h.get("metadata",{}).get("version"),"files":ledger},b
+
+# Published v4 member identity, recovered from Dryad metadata in run 47331475382.
+V4={
+    "bee_visitation_frequency_to_each_floral_color_within_each_island.xlsx":(11677,"df10807d357feae189a6041567748f21cee17109c6e3f4988f82c0ee247a2bf5"),
+    "flower_color_reflectance_spectra.xlsx":(554537,"a00d5560daefb47d04c354955cefce55b128da0a76013a6b875979860ef2073d"),
+    "plant_bee_interactions_on_islands.zip":(286903,"6acbd86793ff7f6f3e53ff8894604f39342f27c12cecc2f767f277244838a393"),
+    "README.md":(3733,"6e2c8fdf105ebb9c9b73dc3d239ccee4911ecf8a09b016fa6d62dbb5911c051a")
+}
+
+def verified_v4(data):
+    assert set(data)==set(V4)
+    ledger=[]
+    for name,(n,digest) in sorted(V4.items()):
+        b=data[name]
+        assert len(b)==n and hashlib.sha256(b).hexdigest()==digest,("v4 identity mismatch",name)
+        ledger.append({"name":name,"bytes":n,"sha256":digest,"published_checksum":digest,"algorithm":"sha256"})
+    return ledger
+
+def unpack_public_archive(b,provider,url=None):
+    data={}
+    with zipfile.ZipFile(io.BytesIO(b)) as z:
+        members=[x for x in z.infolist() if not x.is_dir() and not x.filename.startswith("__MACOSX/")]
+        assert sum(x.file_size for x in members)<=MAX_BYTES
+        for x in members:
+            name=Path(x.filename).name
+            if name in V4:
+                assert name not in data,("duplicate data member",name)
+                assert x.file_size==V4[name][0]
+                data[name]=z.read(x)
+    ledger=verified_v4(data)
+    return {"provider":provider,"doi":DOI,"version":4,"version_id":406487,"url":url,
+            "archive_sha256":hashlib.sha256(b).hexdigest(),"files":ledger},data
+
+def dryad_full_archive():
+    # This is the documented Dryad full-dataset download endpoint, not an
+    # alternative storage backend or a bypass of login/access controls.
+    u=DRYAD+"/api/v2/datasets/"+quote("doi:"+DOI,safe="")
+    d=api(u)
+    assert str(d.get("identifier","")).lower()=="doi:"+DOI or str(d.get("doi","")).lower()==DOI
+    assert title_ok(d.get("title"))
+    v=api(urljoin(DRYAD,d["_links"]["stash:version"]["href"]))
+    assert str(v.get("versionNumber"))=="4","latest version changed; do not substitute"
+    link=d.get("_links",{}).get("stash:download",{}).get("href")
+    url=urljoin(DRYAD,link) if link else u+"/download"
+    assert urlparse(url).hostname=="datadryad.org"
+    return unpack_public_archive(get(url),"Dryad documented public full-archive API",url)
+
 def sheets(b):
     w=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
     out=[]
@@ -107,10 +154,10 @@ def inspect(data):
             res.append({"file":name,"text":b.decode("utf-8-sig",errors="replace")[:20000]})
     return res
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);p.add_argument("--archive",type=Path);a=p.parse_args()
     a.out.mkdir(parents=True,exist_ok=True)
     attempts=[];metadata=None;data={}
-    for route in (dryad,zenodo):
+    for route in ((lambda: unpack_public_archive(a.archive.read_bytes(),"user-provided archive verified against published Dryad v4 digests")) if a.archive else dryad_full_archive,):
         try:metadata,data=route();break
         except Exception as e:
             r={"route":route.__name__,"error_type":type(e).__name__,"message":str(e)[:1000]}
@@ -119,6 +166,7 @@ def main():
             "acquired_files":len(data),"status":"blocked_source_download",
             "scope":"Authenticated source intake and schema only; no fitted ecological effect or availability inference."}
     if data:
+        verified_v4(data)
         d=a.out/"source";d.mkdir(exist_ok=True)
         for n,b in data.items():(d/n).write_bytes(b)
         result["schemas"]=inspect(data)
