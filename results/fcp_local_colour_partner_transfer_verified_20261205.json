@@ -1,0 +1,104 @@
+{
+  "stage": "Across-host regional photographic colour and documented bee-genus interaction allocation",
+  "status": "insufficient_geographic_support",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "interaction_source": {
+    "record": 18303036,
+    "doi": "10.5281/zenodo.18303036",
+    "filename": "GloBI_Curated.csv",
+    "bytes": 611932610,
+    "md5": "a8e280aad62f2f6d99ff00f84ef30cd1",
+    "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+    "url": "https://zenodo.org/api/records/18303036/files/GloBI_Curated.csv/content"
+  },
+  "photo_coverage": {
+    "source_photos": 447500,
+    "classified_photos": 227107,
+    "coordinate_climate_eligible_photos": 227078,
+    "photo_species_cells": 141973
+  },
+  "interaction_coverage": {
+    "source_rows": 981982,
+    "valid_geo_records": 781108,
+    "exact_host_valid_geo_bee_species_records": 352505,
+    "explicit_flower_or_pollination_records": 173449,
+    "interaction_types": {
+      "hashost": 19350,
+      "interactswith": 453388,
+      "adjacentto": 4479,
+      "visitsflowersof": 230806,
+      "pollinates": 194082,
+      "mutualistof": 2810,
+      "visits": 29537,
+      "eats": 47417,
+      "parasiteof": 4,
+      "preyson": 10,
+      "symbiontof": 3,
+      "cooccurswith": 12,
+      "providesnutrientsfor": 74,
+      "commensalistof": 10
+    },
+    "plant_level_counts": {
+      "species_level": 649663,
+      "genus_level": 332319
+    },
+    "source_columns": [
+      "id",
+      "bee_species",
+      "bee_genus",
+      "bee_tribe",
+      "bee_family",
+      "interactionTypeName",
+      "plant_species",
+      "plant_genus",
+      "plant_family",
+      "x",
+      "y",
+      "coordinated",
+      "plant_level",
+      "database",
+      "sourceCitation",
+      "referenceCitation",
+      "referenceDoi",
+      "referenceUrl",
+      "sourceArchiveURI",
+      "sourceDOI",
+      "sourceCatalogNumber",
+      "sourceInstitutionCode",
+      "sourceCollectionCode",
+      "taxonomy_status",
+      "bee_endemic",
+      "plant_endemic"
+    ],
+    "source_encoding": "latin-1 (byte-preserving decode of mixed/legacy text; ASCII name/type matching only)",
+    "explicit_inaturalist_records": 94632
+  },
+  "support": {
+    "source_non_inat_host_bee_units": 30251,
+    "matched_host_cells": 152,
+    "matched_hosts": 105,
+    "matched_cells": 42,
+    "eligible_cells": 12,
+    "eligible_blocks": 5,
+    "eligible_fold_cells": [
+      5,
+      1,
+      0,
+      5,
+      1
+    ],
+    "eligible_hosts": 69
+  },
+  "effects": null,
+  "scope": "Distinct across-species host comparison, not within-species colour geography. Fixed 100 km cells and 500 km five-fold block holdout. Local FCP cell mean square-root palette from >=3 classified photographs, exact-host GloBI explicitly floral records with no explicit iNaturalist provenance, bee-species × 10 km × host incidences. At least 3 hosts, 3 bee genera and 20 units per cell; >=20 cells, >=10 blocks and >=4 folds with >=3 cells. Observed held-out plant and bee incidence margins supplied; conditional allocation, not visit forecasting or resource availability. Training-only 3-PC colour representation, ridge bee-genus slopes, shrinkage plant-genus prior. Blocks equally weighted, no p values or causal claim. Noncontemporaneous, geographic and documentation biases, common provenance may remain. Does not test genetic morphs, preference or fitness.",
+  "execution": {
+    "run_id": 47532223676,
+    "job_id": 145711746381,
+    "head_sha": "b8db172bdd7817f893b3719492a8a2dc85351090",
+    "artifact_id": 15937289721,
+    "artifact_zip_sha256": "19d1e5b3ae4bd3e818384ef84e902d9a70c554b41210a4cefe33741c7b9db4e8",
+    "qa": "FCP_LOCAL_COLOUR_PARTNER_TRANSFER_QA_PASS insufficient_geographic_support",
+    "source": "verified Actions job log"
+  }
+}
