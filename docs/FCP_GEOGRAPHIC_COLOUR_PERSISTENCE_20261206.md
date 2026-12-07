@@ -11,3 +11,16 @@ For each species, calendar month and geographic cell, estimate the mean colour v
 ## Interpretation
 A positive cross-era alignment is evidence for recurrence of the sampled geographic phenotype differences at the specified scale and seasonal support, not genetic fixation or reproductive isolation. A null is not proof of temporally unstable morph frequencies; support, sampling changes and measurement errors can attenuate it. A site-specific photographic bias can also persist across eras. No causal partition of selection, climate, neutral history or plasticity. Keep main manuscript and prior analyses unchanged until review. The Xie source blocker and pollinator negative/support-failure results remain recorded.
 
+
+## Verified execution and result
+
+[Run 47570407549](https://github.com/zuizui0223/fcp/actions/runs/47570407549), job 145831692144, head 94531b3a5f4a4ffece86955f31583958c12ff174 passed the source, synthetic and output QA checks. [Numerical receipt](../results/fcp_geographic_colour_persistence_verified_20261206.json); artifact 15954115793, ZIP SHA256 3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400. All 227,107 classifiable rows have distinct eligible observation IDs under this run; 4,473 taxa support the four-year split, and 1,332 taxa / 680 genera support the matched cell-month contrast, with 10,647 dependent pair instances.
+
+| Outcome | Cross-era dot product | Approximate family-of-two interval | Positive / negative / zero species | Pooled descriptive alignment |
+|---|---:|---|---|---:|
+| Categorical | .01100820 | [.00374799,.01833323] | 250 / 220 / 862 | .06548271 |
+| Continuous | .00900025 | [.00550411,.01265395] | 731 / 601 / 0 | .07446510 |
+
+Both average cross-era contrasts are positive. Their pooled normalized alignments are small; species-specific recurrence is not universal. The additive white-axis contribution is .00905420 (categorical) and .00374126 (continuous); the residual is .00195400 and .00525900 respectively. These components are descriptive and measure different colour representations: neither a preferential white-axis effect nor biochemical pigment loss is established. Do not use the component ratios as estimates of genetic fixation, heritability, or causal explained variance.
+
+Interpretation: geographically structured photographic colour differences recur on average across disjoint observed years, on the supported 100-km calendar-month panel. This is stronger evidence of temporal repeatability of the observed spatial pattern, not proof of genetic persistence, unchanged morph frequencies, adaptation or effective selection. Shared observer, location and measurement biases can recur; the two outcomes overlap. Genus bootstrap does not remove shared geographic dependence. The sample is selected on repeated geographic support and represents 1,332 of the 4,475 registered taxa. No new observer split. A next exploratory analysis may distinguish the repeatable component associated with the direction of spatial climatic contrasts from other recurrence, conditional on geography and photo support, with exact reproduction of the parent results and fixed model criteria. No change to earlier manuscript or main.
