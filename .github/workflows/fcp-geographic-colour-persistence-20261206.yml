@@ -1,0 +1,60 @@
+name: FCP geographic colour persistence
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_geographic_colour_persistence_20261206.py
+      - .github/workflows/fcp-geographic-colour-persistence-20261206.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0
+      - name: Verify original photos and execute chronological persistence
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-geographic-colour-persistence
+          mkdir -p "$D"/{release,measured,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          python -m py_compile scripts/analysis/fcp_geographic_colour_persistence_20261206.py
+          python scripts/analysis/fcp_geographic_colour_persistence_20261206.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd,numpy as np
+          from pathlib import Path
+          p=Path('/tmp/fcp-geographic-colour-persistence/out')
+          j=json.loads((p/'results.json').read_text())
+          c=pd.read_csv(p/'species_coverage_4475.csv')
+          s=pd.read_csv(p/'species_persistence.csv')
+          e=s[s.eligible]
+          assert len(c)==4475 and c.inat_taxon_id.is_unique
+          assert j['coverage']['source_photos']==447500 and j['coverage']['classifiable_photos']==227107
+          assert len(e)==int(c.eligible.sum())==j['result']['taxa']
+          assert e.early_years.ge(2).all() and e.late_years.ge(2).all()
+          assert e.distinct_matched_cells.ge(3).all() and e.pairs_descriptive.ge(3).all()
+          for k in ['categorical','continuous']:
+              assert np.allclose(e[k+'_cross'],e[k+'_white_cross']+e[k+'_other_cross'])
+          print('FCP_GEOGRAPHIC_COLOUR_PERSISTENCE_QA_PASS',j['result']['status'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-geographic-colour-persistence-20261206
+          path: /tmp/fcp-geographic-colour-persistence/out/
+          retention-days: 90
