@@ -1,0 +1,62 @@
+{
+  "stage": "Cross-era geographic colour alignment: joint climate component beyond linear geographic gradients",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "parent_species_ledger_sha256": "415f2fffe042730c72b77a8c3fbfaa47c3004145a765f6ad974e23c2c2704894",
+  "result": {
+    "status": "estimable_exploratory",
+    "taxa": 115,
+    "genera": 92,
+    "parent_reproduced_taxa": 1332,
+    "parent_max_absolute_error": 9.974659986866641e-17,
+    "eligibility_counts": {
+      "insufficient_distinct_cells": 961,
+      "insufficient_residual_contrast_df": 191,
+      "estimable": 115,
+      "insufficient_climate_rank_or_residual_variation": 63,
+      "incomplete_climate": 2
+    },
+    "effects": {
+      "categorical": {
+        "total": 0.00847937100473332,
+        "geographic": 0.009792464443264827,
+        "climate": 0.0019151311684627028,
+        "remainder": -0.003228224606994206,
+        "climate_white": 0.0014455334221960413,
+        "climate_other": 0.00046959774626666124,
+        "positive_climate": 27,
+        "negative_climate": 23,
+        "zero_climate": 65,
+        "climate_family2_interval": [
+          -0.00456239938393211,
+          0.00819304978805873
+        ]
+      },
+      "continuous": {
+        "total": 0.00757324869107325,
+        "geographic": 0.003132086845543162,
+        "climate": 0.0026571285115625327,
+        "remainder": 0.0017840333339675578,
+        "climate_white": 0.0008681821026955981,
+        "climate_other": 0.0017889464088669353,
+        "positive_climate": 64,
+        "negative_climate": 51,
+        "zero_climate": 0,
+        "climate_family2_interval": [
+          -0.0003290977003509336,
+          0.005641393312263282
+        ]
+      }
+    }
+  },
+  "scope": "Exact parent 1332 taxa; equal calendar-month and pair weights reconstructed in cell-month contrast space. Joint thermal (mean BIO1/BIO5) and moisture (mean log1p BIO12/BIO14) normals at sampled locations, averaged across eras and observed years; residualize against centered equal-area grid x/y. Orthogonal cross-era dot-product components geographic, joint climate, remainder. At least 6 distinct cells, two residual climate singular values >=.10 after column normalization, >=3 residual cell-month contrast df, no missing climate in parent species observations. Two genus-bootstrap family intervals for joint climate only; other components and white-axis components descriptive. Not annual weather, causality, variance explained, inherited morphs, genetic drift or selection. Shared geographic and observer errors remain. No threshold tuning or manuscript change.",
+  "execution": {
+    "run_id": 47737859730,
+    "job_id": 146362009175,
+    "head_sha": "2e5f77a85a47a3e3d53b14c8955a514ed0a110db",
+    "artifact_id": 16024577681,
+    "artifact_zip_sha256": "616b517374175236c7322d70830013bfd737cf6d1aabac8e18d99b27e63ae45a",
+    "qa": "FCP_PERSISTENT_CLIMATE_COMPONENTS_QA_PASS estimable_exploratory",
+    "source": "verified Actions job log"
+  }
+}
