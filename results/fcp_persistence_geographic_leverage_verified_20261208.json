@@ -1,0 +1,129 @@
+{
+  "stage": "Geographic leverage of cross-era colour recurrence",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "parent_species_ledger_sha256": "415f2fffe042730c72b77a8c3fbfaa47c3004145a765f6ad974e23c2c2704894",
+  "parent_taxa_reproduced": 1332,
+  "parent_genera": 680,
+  "parent_pairs_descriptive": 10647,
+  "parent_max_absolute_error": 9.974659986866641e-17,
+  "deletion": {
+    "500": {
+      "blocks": 192,
+      "max_affected_taxa": 203,
+      "min_retained_taxa": 1194,
+      "max_removed_pair_mass": 0.11511839220172554,
+      "effects": {
+        "categorical": {
+          "full": 0.011008198515087846,
+          "fixed": {
+            "min": 0.008135074895436448,
+            "max": 0.011494399001288333,
+            "positive_blocks": 192,
+            "minimum_at": [
+              -24,
+              10
+            ],
+            "minimum_retained_taxa": 1241
+          },
+          "renormalized": {
+            "min": 0.008448526842051494,
+            "max": 0.011939434602177518,
+            "positive_blocks": 192,
+            "minimum_at": [
+              -24,
+              10
+            ],
+            "minimum_retained_taxa": 1241
+          }
+        },
+        "continuous": {
+          "full": 0.009000252159561843,
+          "fixed": {
+            "min": 0.007863409323685532,
+            "max": 0.009126792250625793,
+            "positive_blocks": 192,
+            "minimum_at": [
+              -24,
+              10
+            ],
+            "minimum_retained_taxa": 1241
+          },
+          "renormalized": {
+            "min": 0.008340256314012532,
+            "max": 0.009722845912662738,
+            "positive_blocks": 192,
+            "minimum_at": [
+              3,
+              -9
+            ],
+            "minimum_retained_taxa": 1301
+          }
+        }
+      }
+    },
+    "2000": {
+      "blocks": 48,
+      "max_affected_taxa": 527,
+      "min_retained_taxa": 820,
+      "max_removed_pair_mass": 0.38487356404023076,
+      "effects": {
+        "categorical": {
+          "full": 0.011008198515087846,
+          "fixed": {
+            "min": 0.005387122812511378,
+            "max": 0.01160010780202028,
+            "positive_blocks": 48,
+            "minimum_at": [
+              -6,
+              2
+            ],
+            "minimum_retained_taxa": 820
+          },
+          "renormalized": {
+            "min": 0.009047985345232374,
+            "max": 0.012084731962588408,
+            "positive_blocks": 48,
+            "minimum_at": [
+              -6,
+              2
+            ],
+            "minimum_retained_taxa": 820
+          }
+        },
+        "continuous": {
+          "full": 0.009000252159561843,
+          "fixed": {
+            "min": 0.005522291507786556,
+            "max": 0.009037161438224825,
+            "positive_blocks": 48,
+            "minimum_at": [
+              -6,
+              2
+            ],
+            "minimum_retained_taxa": 820
+          },
+          "renormalized": {
+            "min": 0.008340256314012532,
+            "max": 0.009642597461941429,
+            "positive_blocks": 48,
+            "minimum_at": [
+              0,
+              -3
+            ],
+            "minimum_retained_taxa": 1301
+          }
+        }
+      }
+    }
+  },
+  "scope": "Exact parent replay. Delete both endpoints' incident pairs for each occupied fixed equal-area block; primary 2000 km, sensitivity 500 km. Fixed-weight contribution deletion retains original species/month/pair weights with removed pairs contributing zero. Renormalized deletion retains original chronological cutoff, recomputes mean over remaining pairs/months, and removes taxa that fail original >=3 distinct matched cells and >=3 pairs. No new eligibility tuning. Descriptive leverage, not independent spatial replicates, a confidence interval, or a spatially corrected significance test. Overlapping species/regions, changing geographic sample, persistent site/observer biases, genetic and causal ambiguity remain.",
+  "execution": {
+    "run_id": 48074433060,
+    "job_id": 147505543610,
+    "head_sha": "d5c6c1b10a59b06a2c186328ef360c955e4f4762",
+    "artifact_id": 16174735231,
+    "artifact_zip_sha256": "6df7b60e88f417ea43bd8217e34b1d1a1778fc15b342730c9ba1b27e2cc43311",
+    "qa": "FCP_PERSISTENCE_GEOGRAPHIC_LEVERAGE_QA_PASS",
+    "source": "verified Actions job log"
+  }
+}
