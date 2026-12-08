@@ -10,3 +10,14 @@ The parent half mean pair dot product for a month with n cells equals the sum of
 Orthogonal projection of both early/late colour vectors onto geography, joint residualized climate and the orthogonal remainder gives exactly additive signed cross-era dot products. The **only primary effects** are the equal-species mean joint climate components for four categories and continuous nine-palette vectors; require >=20 species and >=10 genera, 4,999 genus-block bootstrap draws, 1.25%/98.75% percentiles. Keep zeros and negative values. Report same-support parent total, geographic and remaining components and white/rest projection of the climate component descriptively. No test of climate superiority or pigment-cost mechanism. Do not treat the signed components as explained variance, causal fractions, or the remainder as genetic drift. Shared geography and observer bias, spatial/temporal sample composition and unmeasured habitat remain. Do not extrapolate to all 4,475 species or all flowering plants. No additional observer splits, external data access, post-result threshold adjustment, or main manuscript edit.
 
 Numerical effects require successful source-backed execution. This is not a confirmatory replication of earlier climate associations.
+
+## Verified execution and decision
+
+[Run 47737859730](https://github.com/zuizui0223/fcp/actions/runs/47737859730), job 146362009175, head 2e5f77a85a47a3e3d53b14c8955a514ed0a110db, passed all checks. [Receipt](../results/fcp_persistent_colour_climate_components_verified_20261207.json); artifact 16024577681, ZIP SHA256 616b517374175236c7322d70830013bfd737cf6d1aabac8e18d99b27e63ae45a. Exact parent replay reproduced all 1,332 species with maximum absolute difference 9.97466e-17. Fixed eligibility leaves 115 species / 92 genera (961 insufficient distinct cells, 191 residual contrast df, 63 residual climate variation/rank, 2 incomplete climate).
+
+| Outcome | Total | Linear geography | Joint residual climate | Remainder | Climate family-two interval |
+|---|---:|---:|---:|---:|---|
+| Categorical | .00847937 | .00979246 | .00191513 | -.00322822 | [-.00456240,.00819305] |
+| Continuous | .00757325 | .00313209 | .00265713 | .00178403 | [-.00032910,.00564139] |
+
+The primary joint climate coefficients are positive point estimates but neither family-adjusted interval excludes zero. No confirmed independent climatic contribution to persistent colour contrasts under this fixed design. The small selected panel is not representative of all 1,332 parent taxa. The geography/remainder components and signed ratios are descriptive only; no causal explained fraction, no genetic inference, and no climate versus geography superiority claim. Close this particular projection test without changing thresholds or searching alternate climate bases. Parent temporal recurrence remains supported on its own population. No change to main or the original manuscript.
