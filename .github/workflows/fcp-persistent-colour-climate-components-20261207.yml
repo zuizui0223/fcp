@@ -1,0 +1,69 @@
+name: FCP persistent colour climate components
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_persistent_colour_climate_components_20261207.py
+      - .github/workflows/fcp-persistent-colour-climate-components-20261207.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0
+      - name: Authenticate frozen sources and decompose parent recurrence
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-persistent-climate
+          mkdir -p "$D"/{release,measured,parent,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          gh release download fcp-worldclim-2.1-10m-20260925 --repo "$GITHUB_REPOSITORY" --pattern wc2.1_10m_bio.zip --dir "$D/release"
+          echo "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf  $D/release/wc2.1_10m_bio.zip" | sha256sum -c -
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15954115793/zip" -o "$D/parent.zip"
+          echo "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400  $D/parent.zip" | sha256sum -c -
+          unzip -q "$D/parent.zip" -d "$D/parent"
+          python -m py_compile scripts/analysis/fcp_persistent_colour_climate_components_20261207.py
+          python scripts/analysis/fcp_persistent_colour_climate_components_20261207.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --climate "$D/release/wc2.1_10m_bio.zip" --parent "$D/parent" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd,numpy as np
+          from pathlib import Path
+          p=Path('/tmp/fcp-persistent-climate/out')
+          j=json.loads((p/'results.json').read_text())['result']
+          c=pd.read_csv(p/'species_coverage_4475.csv')
+          r=pd.read_csv(p/'species_components.csv')
+          e=r[r.status.eq('estimable')]
+          assert len(c)==4475 and c.inat_taxon_id.is_unique
+          assert len(r)==j['parent_reproduced_taxa']==1332
+          assert j['parent_max_absolute_error']<1e-10
+          assert len(e)==j['taxa']==int(c.status.eq('estimable').sum())
+          if len(e):
+              assert e.cells.ge(6).all() and e.residual_contrast_df.ge(3).all()
+              assert e.climate_min_singular.ge(.10).all()
+              for k in ['categorical','continuous']:
+                  assert np.allclose(e[k+'_total'],e[k+'_geographic']+e[k+'_climate']+e[k+'_remainder'])
+                  assert np.allclose(e[k+'_climate'],e[k+'_climate_white']+e[k+'_climate_other'])
+          print('FCP_PERSISTENT_CLIMATE_COMPONENTS_QA_PASS',j['status'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-persistent-colour-climate-components-20261207
+          path: /tmp/fcp-persistent-climate/out/
+          retention-days: 90
