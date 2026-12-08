@@ -1,0 +1,63 @@
+name: FCP persistence geographic leverage
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_persistence_geographic_leverage_20261208.py
+      - .github/workflows/fcp-persistence-geographic-leverage-20261208.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0
+      - name: Authenticate parent and evaluate spatial block deletion
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-geographic-leverage
+          mkdir -p "$D"/{release,measured,parent,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15954115793/zip" -o "$D/parent.zip"
+          echo "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400  $D/parent.zip" | sha256sum -c -
+          unzip -q "$D/parent.zip" -d "$D/parent"
+          python -m py_compile scripts/analysis/fcp_persistence_geographic_leverage_20261208.py
+          python scripts/analysis/fcp_persistence_geographic_leverage_20261208.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --parent "$D/parent" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd,numpy as np
+          from pathlib import Path
+          p=Path('/tmp/fcp-geographic-leverage/out')
+          j=json.loads((p/'results.json').read_text())
+          r=pd.read_csv(p/'block_deletion.csv')
+          a=pd.read_csv(p/'parent_pairs.csv')
+          assert j['parent_taxa_reproduced']==a.species.nunique()==1332
+          assert len(a)==10647 and j['parent_max_absolute_error']<1e-10
+          assert np.allclose(a.groupby('species').weight.sum(),1)
+          assert set(r.scale_km)=={500,2000} and not r.duplicated(['scale_km','block_x','block_y']).any()
+          assert (r.retained_taxa+r.lost_taxa==1332).all()
+          assert r.removed_weighted_pair_mass.between(0,1).all()
+          assert np.isfinite(r.select_dtypes('number')).all().all()
+          print('FCP_PERSISTENCE_GEOGRAPHIC_LEVERAGE_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-persistence-geographic-leverage-20261208
+          path: /tmp/fcp-geographic-leverage/out/
+          retention-days: 90
