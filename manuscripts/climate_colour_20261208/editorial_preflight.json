@@ -4,17 +4,25 @@
   "summary_words": 178,
   "section_words": {
     "Introduction": 586,
-    "Methods": 1390,
-    "Results": 1281,
+    "Methods": 1398,
+    "Results": 1290,
     "Discussion": 1037
   },
-  "core_words": 4294,
-  "discussion_fraction": 0.24149976711690732,
-  "total_markdown_words": 6080,
+  "core_words": 4311,
+  "discussion_fraction": 0.24054743678960797,
+  "total_markdown_words": 6097,
   "previous_total_markdown_words": 7506,
   "figures": 5,
   "main_tables": 1,
   "source_receipts_preserved": true,
   "author_information": "unconfirmed",
-  "status": "editorial draft, not submission-ready"
+  "status": "editorial draft, not submission-ready",
+  "previous_core_words": 5820,
+  "previous_section_words": {
+    "Introduction": 702,
+    "Methods": 1741,
+    "Results": 1605,
+    "Discussion": 1772
+  },
+  "core_reduction_fraction": 0.2592783505154639
 }

@@ -1,0 +1,43 @@
+name: FCP temporal manuscript preflight
+on:
+  pull_request:
+    paths:
+      - 'manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md'
+      - 'manuscripts/climate_colour_20261208/**'
+      - '.github/workflows/fcp-temporal-manuscript-preflight-20261209.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify manuscript structure, source receipts and deterministic figures
+        run: node manuscripts/climate_colour_20261208/check_manuscript.cjs
+      - name: Render the new vector figure for print inspection
+        run: |
+          mkdir -p /tmp/fcp-figure-proof
+          python -m pip install cairosvg==2.7.1 Pillow==11.1.0
+          python - <<'PY'
+          from pathlib import Path
+          import cairosvg
+          from PIL import Image
+          p=Path('manuscripts/climate_colour_20261208/Figure_2_temporal_recurrence.svg')
+          out=Path('/tmp/fcp-figure-proof/Figure_2_temporal_recurrence.png')
+          cairosvg.svg2png(url=str(p),write_to=str(out),output_width=2200,output_height=1420)
+          im=Image.open(out).convert('RGB')
+          assert im.size==(2200,1420)
+          from PIL import ImageChops
+          assert ImageChops.difference(im,Image.new('RGB',im.size,'white')).getbbox() is not None
+          print('FCP_TEMPORAL_FIGURE_RASTER_PROOF_PASS',im.size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-temporal-manuscript-figure-proof-20261209
+          path: /tmp/fcp-figure-proof/
+          retention-days: 90
