@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "baseline_commit": "e3f468d99cf0026f6a69802d22c6a5e8c1d76ef8",
+  "summary_words": 178,
+  "section_words": {
+    "Introduction": 586,
+    "Methods": 1390,
+    "Results": 1281,
+    "Discussion": 1037
+  },
+  "core_words": 4294,
+  "discussion_fraction": 0.24149976711690732,
+  "total_markdown_words": 6080,
+  "previous_total_markdown_words": 7506,
+  "figures": 5,
+  "main_tables": 1,
+  "source_receipts_preserved": true,
+  "author_information": "unconfirmed",
+  "status": "editorial draft, not submission-ready"
+}

@@ -1,4 +1,4 @@
-# Integrated evidence register — 8 December 2026
+# Integrated evidence register — 9 December 2026
 
 Companion to [revised working manuscript](../manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md). This is an integration of already completed analyses of the same source, not a new inferential family or independent replication. The 24 October manuscript remains unchanged. Use the linked numerical receipts and their original eligibility ledgers; do not substitute overlapping denominators or interpret photographic labels as genotypes.
 
@@ -32,6 +32,8 @@ Companion to [revised working manuscript](../manuscripts/FCP_INTEGRATED_GEOGRAPH
 | Measurement/organ and observer limitations | [Original manuscript and SI](../manuscripts/FCP_NEW_PHYTOLOGIST_INTEGRATED_POSITIVE_RESULTS_20261024.md) | 50.75% classification success; small exploratory organ review (three of 32 readable originally contrasting pairs retained a coarse difference); poor individual-species observer-set agreement. No additional observer-split tests planned. Do not generalize audit rates as calibrated error estimates. |
 
 ## Manuscript freeze decisions
+
+The 9 December revision is organized around five main figures (new Figure 2: temporal recurrence, signs, geographic leverage and the restricted climate component) and one main table. The [December supplement](../manuscripts/climate_colour_20261208/Supporting_Information_December.md) retains detailed methods, ecological and measurement outcomes from the 8 December working version. The three temporal receipts are copied as exact Git blobs onto this branch, so the new figure is reproducible without reading transient artifacts. Summary is four bullets within 200 words; author fields remain unconfirmed. No empirical analyses were rerun or upgraded in this editorial step.
 
 The revised main text emphasizes geographic organization, its weak average recurrence across disjoint years, the direction and modest magnitude of thermal association, and limits of environmental explanation and transfer. Secondary hypotheses remain reported as unresolved or model-dependent; neither pigment investment costs, molecular mechanisms, heritable polymorphism, nor reproductive isolation are demonstrated. All later inferential families are post hoc and overlap the same source. No whole-project multiplicity guarantee is asserted. The fixed prediction evaluation is closed to further model tuning. This revised file is not a submission-ready manuscript: figures must be regenerated using the frozen receipts, existing citations checked against original papers, author information confirmed, and temporary workflow artifacts archived durably. The original measurement and molecular evidence are not overwritten.
 
