@@ -3,28 +3,28 @@
   "baseline_commit": "653dbc5abe3570ab11426dbdb939d5da510b8d06",
   "summary_words": 168,
   "section_words": {
+    "Introduction": 834,
+    "Methods": 2211,
+    "Results": 1804,
+    "Discussion": 1510
+  },
+  "core_words": 6359,
+  "discussion_fraction": 0.23745871992451642,
+  "total_markdown_words": 9059,
+  "previous_total_markdown_words": 8591,
+  "figures": 6,
+  "main_tables": 1,
+  "source_receipts_preserved": true,
+  "author_information": "unconfirmed",
+  "status": "ecological synthesis with ITV and quantitative-genetic context; no author approval",
+  "previous_core_words": 6035,
+  "previous_section_words": {
     "Introduction": 673,
     "Methods": 2211,
     "Results": 1804,
     "Discussion": 1347
   },
-  "core_words": 6035,
-  "discussion_fraction": 0.2231980115990058,
-  "total_markdown_words": 8591,
-  "previous_total_markdown_words": 7506,
-  "figures": 6,
-  "main_tables": 1,
-  "source_receipts_preserved": true,
-  "author_information": "unconfirmed",
-  "status": "ecological synthesis draft; no author approval",
-  "previous_core_words": 4708,
-  "previous_section_words": {
-    "Introduction": 702,
-    "Methods": 1741,
-    "Results": 1605,
-    "Discussion": 1772
-  },
-  "core_reduction_fraction": -0.2818606627017841,
+  "core_reduction_fraction": -0.053686826843413415,
   "combined_si": true,
   "si_specific_references": 7
 }
