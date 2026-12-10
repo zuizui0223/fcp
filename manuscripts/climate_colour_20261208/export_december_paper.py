@@ -92,11 +92,19 @@ def render(src,name,count):
         for style in doc.styles:
             if style.name in ("Header","Footer"):
                 suppress_line_numbers(style._element.get_or_add_pPr())
+        first_main_figure=True
         for p in doc.paragraphs:
             p.paragraph_format.line_spacing=1.5
+            if main and p.text.strip()=="Figures":
+                # Start the figure section on a fresh page and keep its
+                # heading with the first image rather than creating a
+                # heading-only page before an explicit image page break.
+                p.paragraph_format.page_break_before=True
+                p.paragraph_format.keep_with_next=True
             if p._p.xpath(".//w:drawing"):
                 p.alignment=WD_ALIGN_PARAGRAPH.CENTER
-                p.paragraph_format.page_break_before=main
+                p.paragraph_format.page_break_before=main and not first_main_figure
+                if main:first_main_figure=False
                 p.paragraph_format.keep_with_next=True
             if p.text.startswith(("Figure ","Figure S")):
                 p.paragraph_format.keep_together=True
