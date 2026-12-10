@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="710" viewBox="0 0 1100 710" role="img" aria-labelledby="title desc"><title id="title">Temporal recurrence of geographic flower-colour contrasts</title><desc id="desc">Four panels show cross-era alignment with adjusted genus-bootstrap intervals, species-level signs, geographic block deletion ranges, and the joint residual climate component in a restricted subset. Deletion ranges are not confidence intervals.</desc><rect width="1100" height="710" fill="white"/>
+<text x="18" y="32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#23313C">a</text>
+<text x="48" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#23313C">Cross-era alignment</text>
+<text x="48" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#5C6871">1,332 species · 680 genera</text>
+<line x1="219.1818181818182" y1="91" x2="219.1818181818182" y2="229" stroke="#5C6871" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="219.1818181818182" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.0</text>
+<line x1="297.1363636363636" y1="91" x2="297.1363636363636" y2="229" stroke="#DEE4E7" stroke-width="1"/>
+<text x="297.1363636363636" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.5</text>
+<line x1="375.09090909090907" y1="91" x2="375.09090909090907" y2="229" stroke="#DEE4E7" stroke-width="1"/>
+<text x="375.09090909090907" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">1.0</text>
+<line x1="453.0454545454545" y1="91" x2="453.0454545454545" y2="229" stroke="#DEE4E7" stroke-width="1"/>
+<text x="453.0454545454545" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">1.5</text>
+<line x1="531" y1="91" x2="531" y2="229" stroke="#DEE4E7" stroke-width="1"/>
+<text x="531" y="252" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">2.0</text>
+<line x1="188" y1="229" x2="531" y2="229" stroke="#DEE4E7" stroke-width="1"/>
+<text x="22" y="130.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">4 categories</text>
+<line x1="277.6164130747387" y1="125.5" x2="505.013499318738" y2="125.5" stroke="#367BA3" stroke-width="3"/>
+<line x1="277.6164130747387" y1="120.5" x2="277.6164130747387" y2="130.5" stroke="#367BA3" stroke-width="2"/>
+<line x1="505.013499318738" y1="120.5" x2="505.013499318738" y2="130.5" stroke="#367BA3" stroke-width="2"/>
+<circle cx="390.8096404852332" cy="125.5" r="5.5" fill="#367BA3" stroke="#FFFFFF" stroke-width="1"/>
+<text x="22" y="199.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">9 palettes</text>
+<line x1="304.9959525573366" y1="194.5" x2="416.46847595680435" y2="194.5" stroke="#287D75" stroke-width="3"/>
+<line x1="304.9959525573366" y1="189.5" x2="304.9959525573366" y2="199.5" stroke="#287D75" stroke-width="2"/>
+<line x1="416.46847595680435" y1="189.5" x2="416.46847595680435" y2="199.5" stroke="#287D75" stroke-width="2"/>
+<circle cx="359.5039313968051" cy="194.5" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="359.5" y="274" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#5C6871">Mean cross-product × 100</text>
+<text x="565" y="32" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#23313C">b</text>
+<text x="595" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#23313C">Species-level signs</text>
+<text x="595" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#5C6871">Same 1,332 species</text>
+<text x="570" y="126" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">4 categories</text>
+<rect x="718" y="104" width="59.129129129129126" height="31" fill="#C2713D"/>
+<text x="747.5645645645645" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#FFFFFF">220</text>
+<rect x="777.1291291291291" y="104" width="231.6786786786787" height="31" fill="#D2D9DD"/>
+<text x="892.9684684684685" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#23313C">862</text>
+<rect x="1008.8078078078079" y="104" width="67.1921921921922" height="31" fill="#287D75"/>
+<text x="1042.403903903904" y="125" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#FFFFFF">250</text>
+<text x="570" y="201" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">9 palettes</text>
+<rect x="718" y="179" width="161.53003003003005" height="31" fill="#C2713D"/>
+<text x="798.765015015015" y="200" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#FFFFFF">601</text>
+<rect x="879.53003003003" y="179" width="196.46996996996995" height="31" fill="#287D75"/>
+<text x="977.765015015015" y="200" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#FFFFFF">731</text>
+<rect x="680" y="260" width="13" height="13" fill="#C2713D"/>
+<text x="699" y="271" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#5C6871">Negative</text>
+<rect x="811" y="260" width="13" height="13" fill="#D2D9DD"/>
+<text x="830" y="271" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#5C6871">Zero</text>
+<rect x="942" y="260" width="13" height="13" fill="#287D75"/>
+<text x="961" y="271" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#5C6871">Positive</text>
+<text x="18" y="333" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#23313C">c</text>
+<text x="48" y="333" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#23313C">Geographic block deletions</text>
+<text x="48" y="361" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#5C6871">Re-estimated means; min–max ranges</text>
+<line x1="188" y1="392" x2="188" y2="620" stroke="#5C6871" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="188" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.0</text>
+<line x1="302.3333333333333" y1="392" x2="302.3333333333333" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="302.3333333333333" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.5</text>
+<line x1="416.66666666666663" y1="392" x2="416.66666666666663" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="416.66666666666663" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">1.0</text>
+<line x1="531" y1="392" x2="531" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="531" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">1.5</text>
+<line x1="188" y1="620" x2="531" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="22" y="425.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">2,000 km · 4</text>
+<line x1="394.8972648943136" y1="420.5" x2="464.33753754452164" y2="420.5" stroke="#367BA3" stroke-width="3"/>
+<line x1="394.8972648943136" y1="415.5" x2="394.8972648943136" y2="425.5" stroke="#367BA3" stroke-width="2"/>
+<line x1="464.33753754452164" y1="415.5" x2="464.33753754452164" y2="425.5" stroke="#367BA3" stroke-width="2"/>
+<text x="22" y="482.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">2,000 km · 9</text>
+<line x1="378.71386104708654" y1="477.5" x2="408.4940619630607" y2="477.5" stroke="#287D75" stroke-width="3"/>
+<line x1="378.71386104708654" y1="472.5" x2="378.71386104708654" y2="482.5" stroke="#287D75" stroke-width="2"/>
+<line x1="408.4940619630607" y1="472.5" x2="408.4940619630607" y2="482.5" stroke="#287D75" stroke-width="2"/>
+<text x="22" y="539.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">500 km · 4</text>
+<line x1="381.1896471215775" y1="534.5" x2="461.0150712364593" y2="534.5" stroke="#367BA3" stroke-width="3"/>
+<line x1="381.1896471215775" y1="529.5" x2="381.1896471215775" y2="539.5" stroke="#367BA3" stroke-width="2"/>
+<line x1="461.0150712364593" y1="529.5" x2="461.0150712364593" y2="539.5" stroke="#367BA3" stroke-width="2"/>
+<text x="22" y="596.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">500 km · 9</text>
+<line x1="378.71386104708654" y1="591.5" x2="410.32907653622124" y2="591.5" stroke="#287D75" stroke-width="3"/>
+<line x1="378.71386104708654" y1="586.5" x2="378.71386104708654" y2="596.5" stroke="#287D75" stroke-width="2"/>
+<line x1="410.32907653622124" y1="586.5" x2="410.32907653622124" y2="596.5" stroke="#287D75" stroke-width="2"/>
+<text x="359.5" y="665" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#5C6871">Mean cross-product × 100</text>
+<text x="565" y="333" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#23313C">d</text>
+<text x="595" y="333" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#23313C">Joint climate component</text>
+<text x="595" y="361" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#5C6871">Restricted panel: 115 species · 92 genera</text>
+<line x1="756.125" y1="392" x2="756.125" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="756.125" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">-0.5</text>
+<line x1="861.75" y1="392" x2="861.75" y2="620" stroke="#5C6871" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="861.75" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.0</text>
+<line x1="967.375" y1="392" x2="967.375" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="967.375" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">0.5</text>
+<line x1="1073" y1="392" x2="1073" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="1073" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#5C6871">1.0</text>
+<line x1="735" y1="620" x2="1073" y2="620" stroke="#DEE4E7" stroke-width="1"/>
+<text x="569" y="454" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">4 categories</text>
+<line x1="765.3693130144342" y1="449" x2="1034.8281767727408" y2="449" stroke="#367BA3" stroke-width="3"/>
+<line x1="765.3693130144342" y1="444" x2="765.3693130144342" y2="454" stroke="#367BA3" stroke-width="2"/>
+<line x1="1034.8281767727408" y1="444" x2="1034.8281767727408" y2="454" stroke="#367BA3" stroke-width="2"/>
+<circle cx="902.2071459337745" cy="449" r="5.5" fill="#367BA3" stroke="#FFFFFF" stroke-width="1"/>
+<text x="569" y="568" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#23313C">9 palettes</text>
+<line x1="854.7978110800865" y1="563" x2="980.9244337215619" y2="563" stroke="#287D75" stroke-width="3"/>
+<line x1="854.7978110800865" y1="558" x2="854.7978110800865" y2="568" stroke="#287D75" stroke-width="2"/>
+<line x1="980.9244337215619" y1="558" x2="980.9244337215619" y2="568" stroke="#287D75" stroke-width="2"/>
+<circle cx="917.8818398067585" cy="563" r="5.5" fill="#287D75" stroke="#FFFFFF" stroke-width="1"/>
+<text x="904" y="665" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#5C6871">Mean cross-product component × 100</text>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "stage": "Chronologically disjoint geographic colour repeatability",
+  "source_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "coverage": {
+    "source_photos": 447500,
+    "classifiable_photos": 227107,
+    "eligible_dated_photo_rows": 227107,
+    "conflicting_observation_ids_excluded": 0,
+    "distinct_observations": 227107,
+    "taxa_with_four_year_split": 4473
+  },
+  "result": {
+    "status": "estimable_exploratory",
+    "taxa": 1332,
+    "genera": 680,
+    "pairs_descriptive": 10647,
+    "effects": {
+      "categorical": {
+        "cross": 0.011008198515087844,
+        "early_sq": 0.1712188834024973,
+        "late_sq": 0.1650545652683095,
+        "white_cross": 0.009054198368480404,
+        "other_cross": 0.0019540001466074415,
+        "positive": 250,
+        "negative": 220,
+        "zero": 862,
+        "descriptive_alignment": 0.06548271114865302,
+        "family2_interval": [
+          0.0037479915091669144,
+          0.01833322736155171
+        ]
+      },
+      "continuous": {
+        "cross": 0.009000252159561847,
+        "early_sq": 0.12188411762189565,
+        "late_sq": 0.11985513997282758,
+        "white_cross": 0.0037412567675597372,
+        "other_cross": 0.005258995392002111,
+        "positive": 731,
+        "negative": 601,
+        "zero": 0,
+        "descriptive_alignment": 0.07446510165156389,
+        "family2_interval": [
+          0.005504113575106136,
+          0.012653954726092409
+        ]
+      }
+    }
+  },
+  "scope": "Fixed EPSG6933 100 km cells; exact month matching across disjoint whole-year periods; split selected only by observation counts with >=2 observed years per era. Collapse observation IDs, average years within each era and cell/month; compare same spatial cell pair early vs late with half dot product, equal months then species. Require >=3 distinct matched cells and >=3 within-month pairs, >=20 taxa and >=10 genera for two-outcome genus bootstrap intervals. White-axis and residual dot-product components descriptive. This tests repeated geographic photographic differences, not individual repeatability, unchanged allele frequencies, population-level polymorphism or fitness. Shared observers, local photo biases, within-era timing and composition remain; not independent platform evidence.",
+  "execution": {
+    "run_id": 47570407549,
+    "job_id": 145831692144,
+    "head_sha": "94531b3a5f4a4ffece86955f31583958c12ff174",
+    "artifact_id": 15954115793,
+    "artifact_zip_sha256": "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400",
+    "qa": "FCP_GEOGRAPHIC_COLOUR_PERSISTENCE_QA_PASS estimable_exploratory",
+    "source": "verified Actions job log"
+  }
+}
