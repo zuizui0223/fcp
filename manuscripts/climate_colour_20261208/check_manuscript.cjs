@@ -40,7 +40,7 @@ const run=p=>cp.execFileSync(process.execPath,[p,"--check"],{cwd:root,stdio:"inh
 run(path.join(dir,"build_combined_si.cjs"));
 const combined=fs.readFileSync(path.join(dir,"Supporting_Information_Combined.md"),"utf8");
 assert.equal([...combined.matchAll(/^!\[/gm)].length,5);
-for(const doi of ["10.2202/1544-6115.1585","10.1016/j.biocon.2025.111322","10.5061/dryad.612jm64gq"])assert.ok(combined.includes(doi),doi);
+for(const doi of ["10.2202/1544-6115.1585","10.1016/j.biocon.2025.111322","10.5061/dryad.612jm64gq","10.2905/JRC.2XJ67GR"])assert.ok(combined.includes(doi),doi);
 for(const match of combined.matchAll(/\]\(([^)\n]+)\)/g)){const u=match[1];if(!/^(https?:|#|mailto:)/.test(u))assert.ok(fs.existsSync(path.resolve(dir,u.split("#")[0])),"missing combined SI link "+u);}
 run(path.join(dir,"render_temporal_recurrence.cjs"));
 run(path.join(root,"manuscripts/climate_colour_20261201/render_integrated_figures.cjs"));
