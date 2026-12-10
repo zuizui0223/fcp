@@ -4,12 +4,12 @@
   "summary_words": 178,
   "section_words": {
     "Introduction": 586,
-    "Methods": 1614,
+    "Materials and Methods": 1649,
     "Results": 1408,
     "Discussion": 1065
   },
-  "core_words": 4673,
-  "discussion_fraction": 0.22790498609030602,
+  "core_words": 4708,
+  "discussion_fraction": 0.2262107051826678,
   "total_markdown_words": 6988,
   "previous_total_markdown_words": 7506,
   "figures": 5,
@@ -24,7 +24,7 @@
     "Results": 1605,
     "Discussion": 1772
   },
-  "core_reduction_fraction": 0.19707903780068725,
+  "core_reduction_fraction": 0.19106529209621992,
   "combined_si": true,
-  "si_specific_references": 6
+  "si_specific_references": 7
 }
