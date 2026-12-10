@@ -26,7 +26,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y pandoc libreoffice-writer poppler-utils fonts-liberation
-          python -m pip install cairosvg==2.7.1 Pillow==11.1.0 python-docx==1.2.0
+          python -m pip install cairosvg==2.7.1 Pillow==11.1.0 python-docx==1.2.0 PyMuPDF==1.25.5
       - name: Export latest main paper and both supplements
         run: |
           set -euo pipefail
@@ -38,6 +38,7 @@ jobs:
           grep -q '1,332' "$D/FCP_December_Manuscript.txt"
           grep -q 'Figure 5.' "$D/FCP_December_Manuscript.txt"
           grep -q 'Results S15.' "$D/FCP_December_Supporting_Information.txt"
+          python manuscripts/climate_colour_20261208/check_export_pdf.py "$D"
           python - <<'PY'
           import hashlib,json
           from pathlib import Path

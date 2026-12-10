@@ -22,6 +22,11 @@ SOURCES=[
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def field(p,name):
     r=OxmlElement("w:r");b=OxmlElement("w:fldSimple");b.set(qn("w:instr"),name);b.append(r);p._p.append(b)
+def suppress_line_numbers(pr):
+    el=OxmlElement("w:suppressLineNumbers")
+    if pr.find(qn("w:suppressLineNumbers")) is None:
+        pr.insert_element_before(el,"w:pBdr","w:shd","w:tabs","w:spacing","w:ind","w:jc","w:rPr","w:sectPr")
+
 def font(style,size):
     style.font.name="Times New Roman";style.font.size=Pt(size)
     style.font.color.rgb=RGBColor.from_string("000000")
@@ -33,6 +38,8 @@ def render(src,name,count):
         body=re.sub(r"^\*\*(?:Working manuscript|Main-text display items|Draft section word counts)[^\n]*\n\n","",body,flags=re.M)
     elif name=="FCP_Original_Supporting_Information":
         body=body.replace("# Supporting Information\n","# Supporting Information — original analyses\n\nOriginal figure numbering is retained in this archived supplement. In the December main paper, the original measurement figure is Figure 5. Read together with the December supplement.\n",1)
+    if name=="FCP_Original_Supporting_Information":
+        body=body.replace("Figure 3 uses four purposefully selected photographs","Figure 5 of the December main paper uses four purposefully selected photographs",1)
     with TemporaryDirectory() as tmpname:
         tmp=Path(tmpname);image_files=[]
         def picture(m):
@@ -75,18 +82,30 @@ def render(src,name,count):
             sect.left_margin=Inches(1.0);sect.right_margin=Inches(.9)
             sect.footer_distance=Inches(.45)
             p=sect.footer.paragraphs[0];p.alignment=WD_ALIGN_PARAGRAPH.CENTER;field(p,"PAGE")
+            # LibreOffice applies the section's line-numbering to footer text
+            # unless suppressed explicitly, yielding an extra number at the left.
+            suppress_line_numbers(p._p.get_or_add_pPr())
             if main:
                 ln=OxmlElement("w:lnNumType");ln.set(qn("w:countBy"),"1");ln.set(qn("w:start"),"1");ln.set(qn("w:restart"),"continuous")
                 old=sect._sectPr.find(qn("w:lnNumType"))
                 if old is not None:sect._sectPr.remove(old)
                 sect._sectPr.insert_element_before(ln,"w:pgNumType","w:cols","w:formProt","w:vAlign","w:noEndnote","w:titlePg","w:textDirection","w:bidi","w:rtlGutter","w:docGrid")
+        for style in doc.styles:
+            if style.name in ("Header","Footer"):
+                suppress_line_numbers(style._element.get_or_add_pPr())
         for p in doc.paragraphs:
             p.paragraph_format.line_spacing=1.5
             if p._p.xpath(".//w:drawing"):
                 p.alignment=WD_ALIGN_PARAGRAPH.CENTER
                 p.paragraph_format.page_break_before=main
-                p.paragraph_format.keep_with_next=main
+                p.paragraph_format.keep_with_next=True
             if p.text.startswith(("Figure ","Figure S")):
+                p.paragraph_format.keep_together=True
+            # Keep genuine table captions next to their table, not with an
+            # unrelated prose paragraph which merely begins "Table S".
+            nxt=p._p.getnext()
+            if nxt is not None and nxt.tag==qn("w:tbl") and re.match(r"^Table (?:S)?\d+\.",p.text):
+                p.paragraph_format.keep_with_next=True
                 p.paragraph_format.keep_together=True
         for table in doc.tables:
             nc=len(table.columns)
@@ -112,6 +131,9 @@ def render(src,name,count):
         if main:
             assert "Spatiotemporal recurrence" in xml and "1,332" in xml and "178 words" not in xml
             assert "w:lnNumType" in xml and 'w:restart="continuous"' in xml
+            with zipfile.ZipFile(dest) as z:
+                assert "w:suppressLineNumbers" in z.read("word/footer1.xml").decode()
+                assert z.read("word/footer1.xml").decode().count('w:instr="PAGE"')==1
             assert all(f"Figure {i}." in xml for i in range(1,6))
             assert len(reopened.tables)==1
         return {"source":str(src.relative_to(ROOT)),"source_sha256":digest(src),"docx":dest.name,
