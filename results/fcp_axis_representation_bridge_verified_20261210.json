@@ -1,0 +1,113 @@
+{
+  "stage": "Exact matched representation comparison and continuous-palette bridge",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "axis_parent_zip_sha256": "beb837bd24a81bf90968f6bab2ad989677b4a172ef9c5c5e3e3ef89cd5e2c3ae",
+  "parent_reproduced_taxa": 1332,
+  "parent_max_absolute_error": 9.996344030316351e-17,
+  "matched_two_representations": {
+    "taxa": 676,
+    "genera": 405,
+    "means": {
+      "categorical_relative_difference": 0.04186371799374523,
+      "continuous_relative_difference": 0.025281753032206852
+    },
+    "status": "estimable_exploratory",
+    "contrasts": {
+      "hard4_minus_sqrt9": {
+        "estimate": 0.01658196496153837,
+        "interval": [
+          -0.01612344863249824,
+          0.048066435136886236
+        ],
+        "positive": 349,
+        "negative": 327,
+        "near_zero": 0
+      }
+    }
+  },
+  "four_representation_ladder": {
+    "taxa": 653,
+    "genera": 395,
+    "means": {
+      "categorical_relative_difference": 0.04225446645766383,
+      "soft4_relative_difference": 0.03812197885981945,
+      "soft9_relative_difference": 0.040298902436742084,
+      "continuous_relative_difference": 0.026353899515706797
+    },
+    "status": "estimable_exploratory",
+    "contrasts": {
+      "hard4_minus_soft4": {
+        "estimate": 0.004132487597844376,
+        "interval": [
+          -0.023171238865584438,
+          0.033550741427415195
+        ],
+        "positive": 340,
+        "negative": 300,
+        "near_zero": 13
+      },
+      "soft4_minus_soft9": {
+        "estimate": -0.0021769235769226415,
+        "interval": [
+          -0.029481399197096036,
+          0.024799977355457747
+        ],
+        "positive": 324,
+        "negative": 329,
+        "near_zero": 0
+      },
+      "soft9_minus_sqrt9": {
+        "estimate": 0.013945002921035295,
+        "interval": [
+          -0.003865806031690647,
+          0.03194778132027628
+        ],
+        "positive": 350,
+        "negative": 303,
+        "near_zero": 0
+      }
+    },
+    "all_representation_support": {
+      "categorical": 717,
+      "soft4": 760,
+      "soft9": 799,
+      "continuous": 909
+    },
+    "axis_means_on_common_support": {
+      "categorical": {
+        "white": 0.08263987941267732,
+        "other": 0.040385412955013494
+      },
+      "soft4": {
+        "white": 0.09436109518504493,
+        "other": 0.05623911632522547
+      },
+      "soft9": {
+        "white": 0.09436109518504496,
+        "other": 0.05406219274830284
+      },
+      "continuous": {
+        "white": 0.09318742365081167,
+        "other": 0.06683352413510488
+      }
+    },
+    "scope": "Common four-way opportunity support; three paired contrasts form an exploratory family. Only hard4 vs soft4 holds the group dimension and linear coordinates fixed. Soft4 vs soft9 groups chromatic colours while white linear relative recurrence is mathematically invariant. Soft9 vs sqrt9 changes transform. All effects may reflect assay, sampling or measurement variation, not identified biological processes."
+  },
+  "floor": 0.01,
+  "scope": "Same 1,332 species and original 100 km cell-month pairs, whole-year cutoff and weights. Four spaces: one-hot 4 labels; raw 4 grouped palette fractions; raw 9 palette fractions; square-root 9 palette fractions. All measured photos already classifiable. Opportunity gates unchanged, common four-way subset for ladder. Same-source exploratory; differences in significance are not evidence of differences, intervals containing zero not equivalence. No human assessment, reclassification, source-model tuning, inherited morph or selection inference.",
+  "execution": {
+    "run_id": 48550837839,
+    "job_id": 149167096056,
+    "head_sha": "cbc35515c070dd436a8073133cdec39389c1ca83",
+    "artifact_id": 16406878887,
+    "artifact_zip_sha256": "d36d15eb9722819341fe20779b7caadff1568ccd99157c2a35fd6eb980dd3528",
+    "qa": "FCP_AXIS_REPRESENTATION_BRIDGE_QA_PASS"
+  },
+  "local_output_replay": {
+    "zip_sha256_and_crc_verified": true,
+    "all_four_common_means_and_three_paired_intervals_recomputed": true,
+    "soft_white_invariance_verified": true,
+    "tolerance": 1e-12,
+    "raw_photo_models_not_independently_refitted": true
+  }
+}
