@@ -1,0 +1,54 @@
+name: FCP December review manuscript export
+on:
+  pull_request:
+    paths:
+      - 'manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md'
+      - 'manuscripts/climate_colour_20261208/**'
+      - '.github/workflows/fcp-december-review-export-20261210.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate frozen manuscript and figures
+        run: node manuscripts/climate_colour_20261208/check_manuscript.cjs
+      - name: Install document tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y pandoc libreoffice-writer poppler-utils fonts-liberation
+          python -m pip install cairosvg==2.7.1 Pillow==11.1.0 python-docx==1.2.0
+      - name: Export latest main paper and both supplements
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-december-review
+          python manuscripts/climate_colour_20261208/export_december_paper.py "$D"
+          libreoffice -env:UserInstallation=file:///tmp/fcp-december-lo --headless --convert-to pdf --outdir "$D" "$D"/*.docx
+          for f in "$D"/*.pdf; do pdftotext -layout "$f" "${f%.pdf}.txt"; pdfinfo "$f" | grep '^Pages:'; done
+          grep -q 'Spatiotemporal recurrence' "$D/FCP_December_Manuscript.txt"
+          grep -q '1,332' "$D/FCP_December_Manuscript.txt"
+          grep -q 'Figure 5.' "$D/FCP_December_Manuscript.txt"
+          grep -q 'Results S15.' "$D/FCP_December_Supporting_Information.txt"
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          p=Path('/tmp/fcp-december-review')
+          a=json.loads((p/'export_manifest.json').read_text())
+          a['files']={str(f.relative_to(p)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(p.rglob('*')) if f.is_file() and f.name!='export_manifest.json'}
+          (p/'export_manifest.json').write_text(json.dumps(a,indent=2)+'\n')
+          print('FCP_DECEMBER_PDF_TEXT_QA_PASS',len(list(p.glob('*.pdf'))))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-december-review-manuscript-20261210
+          path: /tmp/fcp-december-review/
+          retention-days: 90

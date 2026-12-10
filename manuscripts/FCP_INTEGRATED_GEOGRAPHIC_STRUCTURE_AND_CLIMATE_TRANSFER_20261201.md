@@ -1,12 +1,12 @@
 # Spatiotemporal recurrence of within-species photographic flower colour and the limits of climatic prediction
 
-**Working manuscript — 9 December 2026 (Full paper draft).** Author list, affiliations, corresponding author, ORCID identifiers and author declarations require confirmation. This revision is based on the frozen 8 December draft and source-verified analyses; no earlier estimates were altered.
+**Working manuscript — 10 December 2026 (Full paper draft).** Author list, affiliations, corresponding author, ORCID identifiers and author declarations require confirmation. This revision is based on the frozen 8 December draft and source-verified analyses; no earlier estimates were altered.
 
 **Author information:** [Author-confirmed names, affiliations, correspondence and ORCIDs to be inserted.]
 
 **Main-text display items:** five figures (colour), one table; original and December Supporting Information.
 
-**Draft section word counts** (whitespace-delimited, headings excluded): Introduction 586; Materials and Methods 1398; Results 1290; Discussion 1037; total 4311. Summary 178 words.
+**Draft section word counts** (whitespace-delimited, headings excluded): Introduction 586; Materials and Methods 1407; Results 1305; Discussion 1037; total 4335. Summary 178 words.
 
 ## Summary
 
@@ -45,7 +45,7 @@ We refer to **photographic floral colour** or **photographic appearance**, not v
 
 Following the original manuscript, a repeated range-wide category contrast requires at least five classifiable photographs in each of at least two coarse colour categories. Geographic organization is assessed by the range-wide probability that a conspecific pair differs in category minus its probability within 50 km, using species-conditional permutations that preserve photographed category frequencies and locations. A continuous nine-palette analysis uses base-2 Jensen–Shannon divergence with calendar-month-preserving permutations and supporting distance scales. Species, rather than pairs, are the comparative units.
 
-Historical climate normals from WorldClim 2.1 at 10-arcminute resolution include BIO1, BIO5, BIO4, BIO12, BIO14, BIO15 and mean monthly solar radiation. The original five-domain model combines within-species standardized BIO1/BIO5 and BIO12/BIO14 into thermal-level and precipitation-amount domains, retaining seasonality and radiation separately. The domain coefficients are conditional slope-like associations after adjustment for broad XYZ geography, observation month and other domains, with the original month-conditional null expectation removed. The white fraction is the white coordinate of the normalized photographed palette. The alignment of the mean nine-palette coefficient vector with the fixed white-versus-rest axis measures a property of the mean vector, not the fraction of species sharing a particular response.
+Historical climate normals from WorldClim 2.1 (Fick & Hijmans, 2017) at 10-arcminute resolution include BIO1, BIO5, BIO4, BIO12, BIO14, BIO15 and mean monthly solar radiation. The original five-domain model combines within-species standardized BIO1/BIO5 and BIO12/BIO14 into thermal-level and precipitation-amount domains, retaining seasonality and radiation separately. The domain coefficients are conditional slope-like associations after adjustment for broad XYZ geography, observation month and other domains, with the original month-conditional null expectation removed. The white fraction is the white coordinate of the normalized photographed palette. The alignment of the mean nine-palette coefficient vector with the fixed white-versus-rest axis measures a property of the mean vector, not the fraction of species sharing a particular response.
 
 The original geography and thermal estimators have distinct support requirements. We report their natural panels and the previously frozen intersection of 1,070 species meeting both estimator requirements and the repeated-category threshold. Existing observer-set and classification checks are retained in the supporting evidence. No additional observer-split testing was undertaken for the December extensions.
 
@@ -59,7 +59,7 @@ For a restricted panel, we separated the parent cross-product into orthogonal co
 
 ### Climate organization and paired dissimilarity
 
-We distinguished climatic breadth from spatial partition: one minus the ratio of mean near-pair to range-wide squared climate dissimilarity. Thermal and moisture domains used BIO1/BIO5 and log1p-transformed BIO12/BIO14. Colour partition was the observed range-wide minus near-pair colour dissimilarity. We compared both environmental partitions at 50 and 250 km on the same 1,258 taxa, conditional on range, opportunity, climatic means and breadth, seasonality, colour diversity and acquisition cohort. Exact-name phylogenetic generalized least squares (PGLS) used the published LCVP backbone and estimated Pagel's lambda, retaining the parent predictor scales. The eight outcome-by-radius-by-climate coefficients form one exploratory family.
+We distinguished climatic breadth from spatial partition: one minus the ratio of mean near-pair to range-wide squared climate dissimilarity. Thermal and moisture domains used BIO1/BIO5 and log1p-transformed BIO12/BIO14. Colour partition was the observed range-wide minus near-pair colour dissimilarity. We compared both environmental partitions at 50 and 250 km on the same 1,258 taxa, conditional on range, opportunity, climatic means and breadth, seasonality, colour diversity and acquisition cohort. Exact-name phylogenetic generalized least squares (PGLS) used the GBOTB.extended.LCVP backbone of V.PhyloMaker2 (Jin & Qian, 2022) and estimated Pagel's lambda, retaining the parent predictor scales. The eight outcome-by-radius-by-climate coefficients form one exploratory family.
 
 Separately, within-species models related categorical mismatch and squared Hellinger dissimilarity to standardized thermal and moisture pair distances, controlling geographic log-distance bins, within-bin distance and calendar-month separation. We used the fitted coefficients and differences in near versus range-wide climate distance to partition the observed 250-km colour contrast into signed thermal, moisture and remaining components. The algebraic remainder includes all other processes; it is not genetic or neutral divergence. The white/rest and chromatic components were also compared relative to their own available range-wide variation. Full model and comparison definitions are in Methods S10.
 
@@ -122,7 +122,7 @@ The other-genus shared coefficients recovered a very small positive mean gain ag
 
 ### Supporting ecological and measurement comparisons
 
-The supporting ecological hypotheses did not resolve a robust life-history association, an interannual or local seasonal colour response, a thermal-context difference, or sampled climatic marginality (Results S13). The regional bee-composition comparison was unresolved in 532 species, and its associated prediction diagnostic in 144 hosts found 7.31% greater held-out log loss when the fixed regional-pool adjustment was applied. Direct interaction analyses lacked prespecified geographic support; they did not estimate a population-level effect (Results S14). These limitations do not demonstrate that actual pollinator-mediated selection is absent.
+The supporting ecological hypotheses did not resolve a robust life-history association, an interannual or local seasonal colour response, a thermal-context difference, or sampled climatic marginality (Results S13). The specimen-based BeeBDC regional bee-composition comparison (Dorey et al., 2023) was unresolved in 532 species, and its associated prediction diagnostic in 144 hosts found 7.31% greater held-out log loss when the fixed regional-pool adjustment was applied. Direct interaction analyses using the curated GloBI release (Noori et al., 2026) lacked prespecified geographic support; they did not estimate a population-level effect (Results S14). These limitations do not demonstrate that actual pollinator-mediated selection is absent.
 
 The description-based herbarium comparison indicated that photographic white labels and recorded pigmentation are not interchangeable; the exact-photo corolla-lobe reference provided a limited check of category compatibility. Only 26 near-era matched herbarium/photo pairs were available across seven taxa. In *Leptosiphon parviflorus*, 18 of 24 exact photograph-ID matches had compatible labels when assay rejections were retained; only two references were pink. In the manual RGB comparison, nine of 18 same-observation records passed the photographic assay, with historical image identity unverified. Full comparisons and denominators are in Results S15. Figure 5 illustrates both compatible colour contrasts and rejection or region-colour discrepancies; it is not a random validation sample.
 
@@ -178,11 +178,17 @@ Dalrymple RL, Kemp DJ, Flores-Moreno H, Laffan SW, White TE, Hemmings FA, Moles 
 
 Dellinger AS, Meier L, Smith S, Sinnott-Armstrong M. 2026. Does the abiotic environment influence the distribution of flower and fruit colors? *American Journal of Botany* **113**: e70044. https://doi.org/10.1002/ajb2.70044
 
+Dorey JB, Fischer EE, Chesshire PR, Nava-Bolaños A, O'Reilly RL, Bossert S, Collins SM, Lichtenberg EM, Tucker EM, Smith-Pardo A et al. 2023. A globally synthesised and flagged bee occurrence dataset and cleaning workflow. *Scientific Data* **10**: 747. https://doi.org/10.1038/s41597-023-02626-w
+
+Fick SE, Hijmans RJ. 2017. WorldClim 2: new 1-km spatial resolution climate surfaces for global land areas. *International Journal of Climatology* **37**: 4302–4315. https://doi.org/10.1002/joc.5086
+
 Gigord LDB, Macnair MR, Smithson A. 2001. Negative frequency-dependent selection maintains a dramatic flower color polymorphism in the rewardless orchid *Dactylorhiza sambucina* (L.) Soò. *Proceedings of the National Academy of Sciences USA* **98**: 6253–6255. https://doi.org/10.1073/pnas.111162598
 
 Grossenbacher DL, Lo MS, Waddington ME, O'Dell R, Kay KM. 2026. Soil and climate contribute to maintenance of a flower color polymorphism. *American Journal of Botany* **113**: e70018. https://doi.org/10.1002/ajb2.70018
 
 Hopkins R, Rausher MD. 2012. Pollinator-mediated selection on flower color allele drives reinforcement. *Science* **335**: 1090–1092. https://doi.org/10.1126/science.1215198
+
+Jin Y, Qian H. 2022. V.PhyloMaker2: an updated and enlarged R package that can generate very large phylogenies for vascular plants. *Plant Diversity* **44**: 335–339. https://doi.org/10.1016/j.pld.2022.05.005
 
 Koski MH, Galloway LF. 2020. Geographic variation in floral color and reflectance correlates with temperature and colonization history. *Frontiers in Plant Science* **11**: 991. https://doi.org/10.3389/fpls.2020.00991
 
@@ -192,7 +198,9 @@ Luong Y, Gasca-Herrera A, Misiewicz TM, Carter BE. 2023. A pipeline for the rapi
 
 Narbona E, Wang H, Ortiz PL, Arista M, Imbert E. 2018. Flower colour polymorphism in the Mediterranean Basin: occurrence, maintenance and implications for speciation. *Plant Biology* **20** (Suppl. 1): 8–20. https://doi.org/10.1111/plb.12575
 
-Roberts DR et al. 2017. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. *Ecography* **40**: 913–929. https://doi.org/10.1111/ecog.02881
+Noori S, Hughes AC, Vasconcelos TNC, Ascher JS, Miller JT, Gaugel SM, Ostwald MM, Dorey JB, Gonzalez VH, Martins AC et al. 2026. A curated and integrated dataset for exploring global bee-plant interactions. *Scientific Data* **13**: 390. https://doi.org/10.1038/s41597-026-06970-5
+
+Roberts DR, Bahn V, Ciuti S, Boyce MS, Elith J, Guillera-Arroita G, Hauenstein S, Lahoz-Monfort JJ, Schröder B, Thuiller W et al. 2017. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. *Ecography* **40**: 913–929. https://doi.org/10.1111/ecog.02881
 
 Sapir Y, Gallagher MK, Senden E. 2021. What maintains flower colour variation within populations? *Trends in Ecology & Evolution* **36**: 507–519. https://doi.org/10.1016/j.tree.2021.01.011
 
