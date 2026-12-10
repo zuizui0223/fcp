@@ -1,0 +1,116 @@
+{
+  "parent_species": 1332,
+  "parent_pairs": 10647,
+  "species_any_matched_distance_month": 941,
+  "species_both_bands": 377,
+  "genera_both_bands": 250,
+  "matched_month_instances": 518,
+  "matched_pair_instances": 4985,
+  "normalized_common_species": 240,
+  "normalized_common_genera": 172,
+  "descriptive_mean_distance_km": {
+    "near": 148.19704261832206,
+    "far": 557.1166346015468
+  },
+  "effects": {
+    "categorical": {
+      "near_mean": 0.004726498991806242,
+      "far_mean": 0.021275155794533988,
+      "absolute_difference": {
+        "taxa": 377,
+        "genera": 250,
+        "estimate": 0.016548656802727747,
+        "family4_interval": [
+          0.0021048207821805203,
+          0.03253730846239429
+        ],
+        "status": "estimable_exploratory",
+        "positive": 80,
+        "negative": 61,
+        "near_zero": 236
+      },
+      "relative_excess": {
+        "taxa": 240,
+        "genera": 172,
+        "estimate": 0.013770652938452659,
+        "family4_interval": [
+          0.0029167199813368663,
+          0.025163021004597906
+        ],
+        "status": "estimable_exploratory",
+        "positive": 76,
+        "negative": 56,
+        "near_zero": 108
+      },
+      "normalized_panel_descriptive": {
+        "near": 0.007436116240369713,
+        "far": 0.03341972389391381,
+        "A_near": 0.2243693101815804,
+        "A_far": 0.2507523109724026,
+        "far_opportunity_share": 0.5302257579501827
+      }
+    },
+    "continuous": {
+      "near_mean": 0.004612301795253961,
+      "far_mean": 0.013351544427166084,
+      "absolute_difference": {
+        "taxa": 377,
+        "genera": 250,
+        "estimate": 0.008739242631912123,
+        "family4_interval": [
+          0.0006267091370994735,
+          0.017389252113743866
+        ],
+        "status": "estimable_exploratory",
+        "positive": 200,
+        "negative": 177,
+        "near_zero": 0
+      },
+      "relative_excess": {
+        "taxa": 240,
+        "genera": 172,
+        "estimate": 0.011097615139155973,
+        "family4_interval": [
+          -0.0018243712342950395,
+          0.024768628960309107
+        ],
+        "status": "estimable_exploratory",
+        "positive": 130,
+        "negative": 110,
+        "near_zero": 0
+      },
+      "normalized_panel_descriptive": {
+        "near": 0.007456851421751967,
+        "far": 0.02025429498416794,
+        "A_near": 0.1384669218025166,
+        "A_far": 0.1603641430198331,
+        "far_opportunity_share": 0.5414704811573715
+      }
+    }
+  },
+  "stage": "Distance allocation of temporal geographic colour recurrence",
+  "source_photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "parent_zip_sha256": "6df7b60e88f417ea43bd8217e34b1d1a1778fc15b342730c9ba1b27e2cc43311",
+  "parent_pair_max_error": 9.996344030316351e-17,
+  "distance_cutoff_km": 250,
+  "min_pairs_each": 3,
+  "common_total_opportunity_floor": 0.01,
+  "scope": "Replay fixed 1332-species and 10647-pair temporal graph. WGS84 geodesic distance of equal-area cell centroids (not exact plant separations). Same species and calendar months containing both <=250km and >250km pairs, >=3 per band across matched months. Equal pairs within band/month, equal months, equal species. Absolute far-minus-near C contrasts on colour-blind support. Relative excess E=[Cf - Af/(An+Af)*(Cn+Cf)]/(An+Af) on common support requiring average of band opportunities >=.01 in each representation. This equals f(1-f)(Rf-Rn) where defined. Four fixed exploratory Bonferroni genus bootstrap intervals, not independent evidence. No causal selection, genetic persistence, distance threshold discovery, or monotonic distance law.",
+  "execution": {
+    "run_id": 48659002984,
+    "job_id": 149554512377,
+    "head_sha": "5ba7f4c5d54a000ab19e5afc32b5d07fe14c258d",
+    "artifact_id": 16462081424,
+    "artifact_zip_sha256": "82c34776d26f64b2dc36b107cb2de1b637fe89cd1c3397d976d8df1412560590",
+    "qa": "FCP_DISTANCE_RECURRENCE_QA_PASS"
+  },
+  "local_output_replay": {
+    "zip_sha256_and_crc_verified": true,
+    "primary_estimates_recomputed": 4,
+    "primary_intervals_recomputed": 4,
+    "normalized_panel_band_summaries_verified": 10,
+    "formula_and_parent_weights_verified": true,
+    "tolerance": 1e-12,
+    "raw_photo_models_not_independently_refitted": true
+  }
+}

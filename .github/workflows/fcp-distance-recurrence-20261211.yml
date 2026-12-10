@@ -1,0 +1,63 @@
+name: FCP distance allocation of temporal recurrence
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_distance_recurrence_20261211.py
+      - .github/workflows/fcp-distance-recurrence-20261211.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0
+      - name: Replay parent geography and evaluate distance contrasts
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-distance-recurrence
+          mkdir -p "$D"/{release,measured,parent,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16174735231/zip" -o "$D/parent.zip"
+          echo "6df7b60e88f417ea43bd8217e34b1d1a1778fc15b342730c9ba1b27e2cc43311  $D/parent.zip" | sha256sum -c -
+          python -m py_compile scripts/analysis/fcp_distance_recurrence_20261211.py
+          python scripts/analysis/fcp_distance_recurrence_20261211.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --parent "$D/parent.zip" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd,numpy as np
+          from pathlib import Path
+          p=Path('/tmp/fcp-distance-recurrence/out')
+          j=json.loads((p/'results.json').read_text())
+          t=pd.read_csv(p/'distance_recurrence_species.csv')
+          assert len(t)==377 and t.species.is_unique and j['parent_pair_max_error']<1e-10
+          assert t.near_pairs.ge(3).all() and t.far_pairs.ge(3).all()
+          e=t[t.common_normalized_support]
+          assert len(e)==j['normalized_common_species']
+          for k in ('categorical','continuous'):
+              assert e[k+'_total_A'].ge(.01).all()
+              a=e[k+'_A_near']+e[k+'_A_far']
+              assert np.allclose(e[k+'_excess'],(e[k+'_far']-e[k+'_A_far']/a*(e[k+'_near']+e[k+'_far']))/a)
+              assert np.allclose(t[k+'_difference'],t[k+'_far']-t[k+'_near'])
+          print('FCP_DISTANCE_RECURRENCE_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-distance-recurrence-20261211
+          path: /tmp/fcp-distance-recurrence/out/
+          retention-days: 90
