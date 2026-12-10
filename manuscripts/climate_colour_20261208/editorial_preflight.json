@@ -4,19 +4,19 @@
   "summary_words": 178,
   "section_words": {
     "Introduction": 586,
-    "Methods": 1407,
-    "Results": 1305,
-    "Discussion": 1037
+    "Methods": 1614,
+    "Results": 1408,
+    "Discussion": 1065
   },
-  "core_words": 4335,
-  "discussion_fraction": 0.23921568627450981,
-  "total_markdown_words": 6459,
+  "core_words": 4673,
+  "discussion_fraction": 0.22790498609030602,
+  "total_markdown_words": 6988,
   "previous_total_markdown_words": 7506,
   "figures": 5,
   "main_tables": 1,
   "source_receipts_preserved": true,
   "author_information": "unconfirmed",
-  "status": "review draft with combined supplement; author-controlled fields unconfirmed",
+  "status": "scientific scope and source attribution review draft; AI disclosure and author approval required",
   "previous_core_words": 5820,
   "previous_section_words": {
     "Introduction": 702,
@@ -24,7 +24,7 @@
     "Results": 1605,
     "Discussion": 1772
   },
-  "core_reduction_fraction": 0.2551546391752577,
+  "core_reduction_fraction": 0.19707903780068725,
   "combined_si": true,
-  "si_specific_references": 3
+  "si_specific_references": 6
 }

@@ -37,6 +37,10 @@ The 9 December revision is organized around five main figures (new Figure 2: tem
 
 The revised main text emphasizes geographic organization, its weak average recurrence across disjoint years, the direction and modest magnitude of thermal association, and limits of environmental explanation and transfer. Secondary hypotheses remain reported as unresolved or model-dependent; neither pigment investment costs, molecular mechanisms, heritable polymorphism, nor reproductive isolation are demonstrated. All later inferential families are post hoc and overlap the same source. No whole-project multiplicity guarantee is asserted. The fixed prediction evaluation is closed to further model tuning. This revised file is not a submission-ready manuscript: figures must be regenerated using the frozen receipts, existing citations checked against original papers, author information confirmed, and temporary workflow artifacts archived durably. The original measurement and molecular evidence are not overwritten.
 
+## 10 December scientific review
+
+[Claim, source and policy audit](FCP_DECEMBER_SCIENTIFIC_CLAIM_AUDIT_20261210.md) adds exact selection and measurement provenance, stricter local null, explicit AI-use disclosure draft, and restrictions on third-party archival. Numerical results unchanged. Author review and disclosure/permission confirmation remain mandatory.
+
 ## Reproducibility
 
 Each receipt records source hashes, script/workflow identifiers and population definitions. Provider artifact digests are distinguished from bytes actually checked by workflows; receipt storage does not imply all output ZIPs were separately downloaded. The new manuscript uses the original bibliography entries without an additional external bibliographic review in this revision. Keep the draft PR stack unmerged until author review.
