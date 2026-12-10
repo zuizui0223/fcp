@@ -30,7 +30,7 @@ for(const [file,t] of [[m,text],[s,sup]]){
 }
 const original=fs.readFileSync(path.join(root,"manuscripts/climate_colour/Supporting_Information.md"),"utf8");
 const ids=t=>[...t.matchAll(/^## .*?\bS(\d+)\./gm)].map(x=>Number(x[1]));
-assert.deepEqual(ids(sup),[8,9,10,11,12,13,14,15,16,17]);
+assert.deepEqual(ids(sup),[8,9,10,11,12,13,14,15,16,17,18,19]);
 assert.equal(ids(sup).filter(i=>ids(original).includes(i)).length,0);
 for(const match of text.matchAll(/\b(Methods|Results) S(\d+)\b/g)){
  const n=Number(match[2]); if(n>=8)assert.ok(sup.includes("## "+match[1]+" S"+n+"."),"missing SI section "+match[0]);

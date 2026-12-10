@@ -37,7 +37,7 @@ jobs:
           grep -q 'Recurring axes' "$D/FCP_December_Manuscript.txt"
           grep -q '1,332' "$D/FCP_December_Manuscript.txt"
           grep -q 'Figure 6.' "$D/FCP_December_Manuscript.txt"
-          grep -q 'Results S17.' "$D/FCP_Combined_Supporting_Information.txt"
+          grep -q 'Results S19.' "$D/FCP_Combined_Supporting_Information.txt"
           python manuscripts/climate_colour_20261208/check_export_pdf.py "$D"
           python - <<'PY'
           import hashlib,json

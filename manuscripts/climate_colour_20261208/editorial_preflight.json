@@ -1,30 +1,30 @@
 {
   "date": "2026-12-11",
   "baseline_commit": "653dbc5abe3570ab11426dbdb939d5da510b8d06",
-  "summary_words": 168,
+  "summary_words": 174,
   "section_words": {
+    "Introduction": 851,
+    "Methods": 2434,
+    "Results": 1967,
+    "Discussion": 1661
+  },
+  "core_words": 6913,
+  "discussion_fraction": 0.24027195139592072,
+  "total_markdown_words": 9620,
+  "previous_total_markdown_words": 9059,
+  "figures": 6,
+  "main_tables": 1,
+  "source_receipts_preserved": true,
+  "author_information": "unconfirmed",
+  "status": "ecological synthesis including spatial scale; author approval outstanding",
+  "previous_core_words": 6359,
+  "previous_section_words": {
     "Introduction": 834,
     "Methods": 2211,
     "Results": 1804,
     "Discussion": 1510
   },
-  "core_words": 6359,
-  "discussion_fraction": 0.23745871992451642,
-  "total_markdown_words": 9059,
-  "previous_total_markdown_words": 8591,
-  "figures": 6,
-  "main_tables": 1,
-  "source_receipts_preserved": true,
-  "author_information": "unconfirmed",
-  "status": "ecological synthesis with ITV and quantitative-genetic context; no author approval",
-  "previous_core_words": 6035,
-  "previous_section_words": {
-    "Introduction": 673,
-    "Methods": 2211,
-    "Results": 1804,
-    "Discussion": 1347
-  },
-  "core_reduction_fraction": -0.053686826843413415,
+  "core_reduction_fraction": -0.08712061644912716,
   "combined_si": true,
   "si_specific_references": 7
 }

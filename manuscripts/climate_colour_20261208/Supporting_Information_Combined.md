@@ -311,6 +311,34 @@ All three adjusted intervals include zero; the four means are descriptive on thi
 
 Of the original 4,475 taxa, 2,481 failed the three-era count requirement, 613 the calibration minor-mode gate, 1,199 the later geographic support and four the later total-opportunity gate. The 178 supported taxa comprise 136 genera, 160 species of which overlap the original two-era parent (median period counts 24, 20 and 20). The W slope is −.010856 per +.1 W (−.029447–.008051); all 4,999 bootstrap fits were valid. Raw Pearson r is −.0684. This does not demonstrate a negative relationship or causal independence. The new parent replay and output verification receipts are linked in the [ecological evidence register](../../docs/FCP_INTEGRATED_EVIDENCE_REGISTER_20261201.md).
 
+## Methods S18. Historical species axes and the spatial scale of recurrence
+
+The [historical species-axis test](https://github.com/zuizui0223/fcp/blob/e4d4e6bdf1eb4896002e4ec8f033b7148fbbc2cf/docs/FCP_HISTORICAL_AXIS_REALIZATION_20261211.md) replays the exact 178-species three-era calibration panel. Fit the earlier unit displacement u using the original two-mode procedure; use raw nine-palette fractions in later geographic contrasts to place all vectors in the same linear simplex. For earlier and later geographic displacements x,y define C as the weighted mean of (xy' + yx')/4 and A as the weighted mean of (xx' + yy')/4, with original cell-month and year weights. Require trace(A) ≥ .01. Let H = [C − trace(C)/trace(A) A]/trace(A). The sign-invariant excess is E(u)=u'Hu. For unit white/rest direction q, W=(u'q)² and P=I−11'/9−qq', the same-W rotation reference is W q'Hq + (1−W) trace(PH)/7. It preserves W but rotates the seven-dimensional zero-sum chromatic complement uniformly, not biological pigment covariances. Compare species-equal E(u) and E(u) minus the reference, with ≥100 species and 40 genera and 4,999 whole-genus draws (seed 20261211; quantiles .0125/.9875).
+
+The [distance comparison](https://github.com/zuizui0223/fcp/blob/43bf4c2f14c15ccc8dc0d454d7d8f2811de4af5a/docs/FCP_DISTANCE_RECURRENCE_20261211.md) authenticates the 10,647 original pairs and weights in 1,332 species. Calculate WGS84 geodesic distances between EPSG:6933 100-km cell centres. Retain species/months with near (≤250 km) and far (>250 km) pairs, with ≥3 per band across matched months. Average C and A within band/month, then equally across months and species. Absolute difference is C_far−C_near; E=[C_far−A_far/(A_near+A_far)(C_near+C_far)]/(A_near+A_far) avoids division by a tiny band opportunity. Where both opportunities are positive it equals f(1−f)(R_far−R_near). Require (A_near+A_far)/2≥.01 in both representations for normalized inference. Use ≥100 taxa and 40 genera, 4,999 whole-genus draws (seed 20261211; family-four quantiles .00625/.99375). The absolute means had been inspected on archived outputs before the source-backed normalized comparison; all distance tests are exploratory. No further thresholds were searched.
+
+## Results S19. Historical axes and matched distance-band recurrence
+
+The 178 original calibration species were replayed (maximum error 4.55 × 10⁻¹³); twenty failed the raw-palette opportunity floor, leaving 158 species and 124 genera. Mean total normalized recurrence .078158; mean own-axis opportunity share .612713 and fixed-white share .375354 (nonorthogonal projections, not additive); own-axis excess .012456 and white-axis excess .012780; descriptive own-minus-white −.000323. Same-W rotation expectation .006373.
+
+| Historical-axis contrast | Estimate | Family-two interval | Positive / negative species |
+|---|---:|---|---:|
+| Own-axis excess | .012456 | −.006562 to .032590 | 85 / 73 |
+| Own minus same-W rotation | .006083 | −.010874 to .022308 | 82 / 76 |
+
+Both primary intervals include zero. The 158-species sample is not the prospective W cohort.
+
+The 10,647 parent pairs and weights were replayed within 10⁻¹⁰. Of 941 species with at least one matched month, 377 met the three-pair requirement in each band (250 genera; 518 species-months; 4,985 pair instances). Common normalized support retained 240 species (172 genera), excluding 137 at the opportunity floor. Mean distances on the absolute panel: 148.2/557.1 km.
+
+| Representation and comparison | Species | Near / far cross-product | Contrast | Family-four interval |
+|---|---:|---|---:|---|
+| Categorical absolute | 377 | .004726 / .021275 | .016549 | .002105 to .032537 |
+| Continuous absolute | 377 | .004612 / .013352 | .008739 | .000627 to .017389 |
+| Categorical normalized excess | 240 | .007436 / .033420 | .013771 | .002917 to .025163 |
+| Continuous normalized excess | 240 | .007457 / .020254 | .011098 | −.001824 to .024769 |
+
+Normalized-panel mean near/far opportunities: .224369/.250752 (categorical), .138467/.160364 (continuous); mean far shares .530226/.541470. With tolerance 10⁻¹², positive/negative/near-zero counts for absolute differences were 80/61/236 and 200/177/0; normalized excess counts 76/56/108 and 130/110/0. These are average allocation contrasts for photographed colour, not a universal species response, causal effect of distance or genetic isolation-by-distance test. No representation interaction or biological distance threshold was tested. Neither the axis comparisons nor distance contrasts identify independent causal mechanisms.
+
 ## Additional SI references
 
 Phipson B, Smyth GK. 2010. Permutation P-values should never be zero: calculating exact P-values when permutations are randomly drawn. *Statistical Applications in Genetics and Molecular Biology* **9**: Article 39. https://doi.org/10.2202/1544-6115.1585

@@ -136,7 +136,7 @@ def render(src,name,count):
         reopened=Document(dest);assert len(reopened.inline_shapes)==count
         xml=zipfile.ZipFile(dest).read("word/document.xml").decode()
         if main:
-            assert "Recurring axes" in xml and "1,332" in xml and "168 words" not in xml
+            assert "Recurring axes" in xml and "1,332" in xml and "174 words" not in xml
             assert "w:lnNumType" in xml and 'w:restart="continuous"' in xml
             with zipfile.ZipFile(dest) as z:
                 assert "w:suppressLineNumbers" in z.read("word/footer1.xml").decode()
@@ -150,7 +150,7 @@ records=[render(*x) for x in SOURCES]
 for p in sorted((ROOT/"manuscripts/climate_colour").glob("Table_S*")):
     if p.is_file():shutil.copyfile(p,OUT/p.name)
 shutil.copyfile(HERE/"reviewer_evidence_manifest.json",OUT/"reviewer_evidence_manifest.json")
-for source in ["results/polymorphism_h2_third_cohort_prospective_white_axis_20260917/result.json","results/fcp_original_447500_five_cohort_verified_reporting_20261018.json","results/fcp_axis_realization_recurrence_verified_20261210.json","results/fcp_axis_representation_bridge_verified_20261210.json"]:
+for source in ["results/polymorphism_h2_third_cohort_prospective_white_axis_20260917/result.json","results/fcp_original_447500_five_cohort_verified_reporting_20261018.json","results/fcp_axis_realization_recurrence_verified_20261210.json","results/fcp_axis_representation_bridge_verified_20261210.json","results/fcp_historical_axis_realization_verified_20261211.json","results/fcp_distance_recurrence_verified_20261211.json"]:
     target=OUT/"Geometry_receipts"/source
     target.parent.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(ROOT/source,target)
