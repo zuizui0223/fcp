@@ -1,0 +1,91 @@
+{
+  "stage": "Matched geographic distance contrast conditional on thermal and moisture separation",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "parent_zip_sha256": "82c34776d26f64b2dc36b107cb2de1b637fe89cd1c3397d976d8df1412560590",
+  "parent_species": 377,
+  "parent_pair_replayed_species": 377,
+  "parent_max_error": 9.985502008591496e-17,
+  "taxa": 376,
+  "genera": 249,
+  "missing_climate_taxa": [
+    "Coleostephus myconis"
+  ],
+  "pairs": 4979,
+  "species_months": 516,
+  "months_overlap_both_climate_ranges": 313,
+  "status": "estimable_exploratory",
+  "mean_far_minus_near_predictors": {
+    "far": 1,
+    "thermal_distance_5C": 0.14560124602329638,
+    "moisture_distance_log": 0.16788458625567093
+  },
+  "unadjusted_same_support": {
+    "categorical": 0.01659266918784139,
+    "continuous": 0.008732549288711448
+  },
+  "residual_far_variance_fraction": 0.8329831654722377,
+  "scaled_gram_condition": 2.5322491100019824,
+  "effects": {
+    "categorical": {
+      "climate_component": {
+        "estimate": 0.0005833117210960175,
+        "family4_interval": [
+          -0.007185454919315873,
+          0.008241475035081698
+        ]
+      },
+      "conditional_far": {
+        "estimate": 0.016009357466745373,
+        "family4_interval": [
+          0.0010549862763319486,
+          0.033120786425815674
+        ]
+      },
+      "thermal_contribution_descriptive": 0.002793186954795045,
+      "moisture_contribution_descriptive": -0.002209875233699028,
+      "thermal_slope": 0.019183812165646796,
+      "moisture_slope": -0.01316306209513252
+    },
+    "continuous": {
+      "climate_component": {
+        "estimate": 0.0012629785678619856,
+        "family4_interval": [
+          -0.002567843507284598,
+          0.005065391364026322
+        ]
+      },
+      "conditional_far": {
+        "estimate": 0.007469570720849462,
+        "family4_interval": [
+          -0.001680149923278721,
+          0.01709572169737714
+        ]
+      },
+      "thermal_contribution_descriptive": 0.0026589442290130315,
+      "moisture_contribution_descriptive": -0.0013959656611510461,
+      "thermal_slope": 0.018261823312882893,
+      "moisture_slope": -0.008315031726766947
+    }
+  },
+  "valid_bootstrap": 4999,
+  "scope": "Equal species, matched months, and near/far band weights. Weighted regression with species-by-calendar-month intercepts, far indicator, absolute differences of sampled thermal normals (mean BIO1/BIO5, per 5 C) and moisture normals (mean log1p BIO12/BIO14). Same cell-month climate aggregation as earlier recurrence projection, not annual weather. Complete original observations per parent species. Four primary contrasts: joint fitted climate-associated portion of unadjusted far-near cross-product and conditional far coefficient, two representations. Exact linear decomposition on common support, not causal mediation or evidence that residual is genetic or neutral. Common slopes and linear functional form assumed; no exact climate matching. Range overlap and residual far variance are descriptive identifiability checks; no threshold search. Exploratory genus bootstrap does not establish spatial independence.",
+  "execution": {
+    "run_id": 48670622693,
+    "job_id": 149595377842,
+    "head_sha": "e545e136c6211d5da57fed6a3e7860664d326d5a",
+    "artifact_id": 16465684388,
+    "artifact_zip_sha256": "2068f8908551f22edc5a0d3fb7f426cbbf0f48f74e6d69164b5ef21bcb55244f",
+    "qa": "FCP_DISTANCE_CLIMATE_QA_PASS"
+  },
+  "local_output_replay": {
+    "zip_sha256_and_crc_verified": true,
+    "pair_rows": 4979,
+    "species": 376,
+    "weighted_regression_refit_from_pair_output": true,
+    "all_four_estimates_and_intervals_recomputed": true,
+    "bootstrap_replayed": 4999,
+    "tolerance": 1e-12,
+    "raw_photo_measurement_not_independently_refitted": true
+  }
+}
