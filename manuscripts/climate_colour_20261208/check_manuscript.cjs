@@ -37,6 +37,11 @@ for(const match of text.matchAll(/\b(Methods|Results) S(\d+)\b/g)){
 }
 for(const h of ["Acknowledgements","Competing interests","Author contributions","Data availability","References","Supporting Information"])section(text,h);
 const run=p=>cp.execFileSync(process.execPath,[p,"--check"],{cwd:root,stdio:"inherit"});
+run(path.join(dir,"build_combined_si.cjs"));
+const combined=fs.readFileSync(path.join(dir,"Supporting_Information_Combined.md"),"utf8");
+assert.equal([...combined.matchAll(/^!\[/gm)].length,5);
+for(const doi of ["10.2202/1544-6115.1585","10.1016/j.biocon.2025.111322","10.5061/dryad.612jm64gq"])assert.ok(combined.includes(doi),doi);
+for(const match of combined.matchAll(/\]\(([^)\n]+)\)/g)){const u=match[1];if(!/^(https?:|#|mailto:)/.test(u))assert.ok(fs.existsSync(path.resolve(dir,u.split("#")[0])),"missing combined SI link "+u);}
 run(path.join(dir,"render_temporal_recurrence.cjs"));
 run(path.join(root,"manuscripts/climate_colour_20261201/render_integrated_figures.cjs"));
 console.log("FCP_MANUSCRIPT_PREFLIGHT_PASS",JSON.stringify({summary_words:meta.summary_words,core_words:meta.core_words,discussion_fraction:meta.discussion_fraction,figures:5,tables:1,local_links_checked:true,si_ids:ids(sup),note:"Editorial and deterministic figure checks only; no empirical rerun or author approval."}));

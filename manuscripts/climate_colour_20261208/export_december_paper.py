@@ -17,8 +17,7 @@ OUT=Path(sys.argv[1]).resolve();OUT.mkdir(parents=True,exist_ok=True)
 HEAD=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
 SOURCES=[
 (ROOT/"manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md","FCP_December_Manuscript",5),
-(ROOT/"manuscripts/climate_colour/Supporting_Information.md","FCP_Original_Supporting_Information",5),
-(HERE/"Supporting_Information_December.md","FCP_December_Supporting_Information",0)]
+(HERE/"Supporting_Information_Combined.md","FCP_Combined_Supporting_Information",5)]
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def field(p,name):
     r=OxmlElement("w:r");b=OxmlElement("w:fldSimple");b.set(qn("w:instr"),name);b.append(r);p._p.append(b)
@@ -142,6 +141,7 @@ records=[render(*x) for x in SOURCES]
 # Preserve all original companion tables and the three exact December receipts.
 for p in sorted((ROOT/"manuscripts/climate_colour").glob("Table_S*")):
     if p.is_file():shutil.copyfile(p,OUT/p.name)
+shutil.copyfile(HERE/"reviewer_evidence_manifest.json",OUT/"reviewer_evidence_manifest.json")
 for filename in ["fcp_geographic_colour_persistence_verified_20261206.json","fcp_persistent_colour_climate_components_verified_20261207.json","fcp_persistence_geographic_leverage_verified_20261208.json"]:
     shutil.copyfile(ROOT/"results"/filename,OUT/filename)
 figdir=OUT/"Main_Figures";figdir.mkdir(exist_ok=True)

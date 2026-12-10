@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "scope": "Nine original result artifacts downloaded and archive SHA256/CRC verified locally; separate review ZIP used to check legacy tables. No permanent hosted deposit asserted.",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
+  "artifacts": [
+    {
+      "label": "temporal_recurrence",
+      "run_id": 47570407549,
+      "artifact_id": 15954115793,
+      "sha256": "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400",
+      "bytes": 232491
+    },
+    {
+      "label": "temporal_climate",
+      "run_id": 47737859730,
+      "artifact_id": 16024577681,
+      "sha256": "616b517374175236c7322d70830013bfd737cf6d1aabac8e18d99b27e63ae45a",
+      "bytes": 86150
+    },
+    {
+      "label": "geographic_deletion",
+      "run_id": 48074433060,
+      "artifact_id": 16174735231,
+      "sha256": "6df7b60e88f417ea43bd8217e34b1d1a1778fc15b342730c9ba1b27e2cc43311",
+      "bytes": 203479
+    },
+    {
+      "label": "climate_phylogeny",
+      "run_id": 46275269815,
+      "artifact_id": 15315389765,
+      "sha256": "8fd873064bb60792d075f72b0d4efae2b1cf035433adef824801b25c011e6b47",
+      "bytes": 2595
+    },
+    {
+      "label": "climate_pair_distance",
+      "run_id": 46275744604,
+      "artifact_id": 15316325215,
+      "sha256": "ceceba8900078ad2dc83c8f36ce3bbe938d164fafc33d5bfe397508a1fe0ce8b",
+      "bytes": 235385
+    },
+    {
+      "label": "spatial_climate_components",
+      "run_id": 46441461238,
+      "artifact_id": 15389138807,
+      "sha256": "ae67ef4777bf1cbe186ff758f5f92607d771301c3b8ab139f3103923f9cb0599",
+      "bytes": 379096
+    },
+    {
+      "label": "regional_prediction",
+      "run_id": 46597087673,
+      "artifact_id": 15462610960,
+      "sha256": "de0e7d5cdbb10ce993d470564f9d95d1ac1381547cb3daa4e19fbc41f53a38e1",
+      "bytes": 387876
+    },
+    {
+      "label": "shared_climate_prediction",
+      "run_id": 46636036129,
+      "artifact_id": 15480484435,
+      "sha256": "5c3cddc1b3cc4748dda9a062d085a91f673a1475209bef13736a8e73059ff44d",
+      "bytes": 265208
+    },
+    {
+      "label": "geographic_organization",
+      "run_id": 39921400989,
+      "artifact_id": 12486224900,
+      "sha256": "599e74ae412a06fad115876385363656cb88528f47e76a9088d96a00c30e06c1",
+      "bytes": 1569759
+    }
+  ],
+  "local_output_checks": {
+    "quantities": 70,
+    "temporal_bootstrap_recomputed": true,
+    "pgls_refit": false,
+    "source_models_refit": false
+  }
+}
