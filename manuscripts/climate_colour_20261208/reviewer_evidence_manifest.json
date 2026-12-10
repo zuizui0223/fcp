@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scope": "Nine original result artifacts downloaded and archive SHA256/CRC verified locally; separate review ZIP used to check legacy tables. No permanent hosted deposit asserted.",
+  "scope": "Eleven original result archives with verified SHA256/CRC; nine prior outputs and two separately verified axis/representation outputs. No permanent hosted deposit asserted.",
   "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
   "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
   "artifacts": [
@@ -66,12 +66,27 @@
       "artifact_id": 12486224900,
       "sha256": "599e74ae412a06fad115876385363656cb88528f47e76a9088d96a00c30e06c1",
       "bytes": 1569759
+    },
+    {
+      "label": "axis_realization_recurrence",
+      "run_id": 48510373771,
+      "artifact_id": 16385144553,
+      "sha256": "beb837bd24a81bf90968f6bab2ad989677b4a172ef9c5c5e3e3ef89cd5e2c3ae",
+      "bytes": 380603
+    },
+    {
+      "label": "axis_representation_bridge",
+      "run_id": 48550837839,
+      "artifact_id": 16406878887,
+      "sha256": "d36d15eb9722819341fe20779b7caadff1568ccd99157c2a35fd6eb980dd3528",
+      "bytes": 560513
     }
   ],
   "local_output_checks": {
     "quantities": 70,
     "temporal_bootstrap_recomputed": true,
     "pgls_refit": false,
-    "source_models_refit": false
+    "source_models_refit": false,
+    "axis_and_bridge": "As recorded in #301 and #302 verified receipts; not a new raw-photo reanalysis."
   }
 }

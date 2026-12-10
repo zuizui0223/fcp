@@ -17,10 +17,10 @@ assert.equal(Object.values(counts).reduce((a,b)=>a+b,0),meta.core_words);
 assert.ok(counts.Discussion/meta.core_words<=.30);
 assert.equal(text.trim().split(/\s+/).length,meta.total_markdown_words);
 const fig=section(text,"Figures"),figures=[...fig.matchAll(/^!\[[^\]]+\]\(([^)]+)\)$/gm)];
-assert.equal(figures.length,5);
-assert.deepEqual([...fig.matchAll(/^\*\*Figure (\d+)\./gm)].map(m=>Number(m[1])),[1,2,3,4,5]);
+assert.equal(figures.length,6);
+assert.deepEqual([...fig.matchAll(/^\*\*Figure (\d+)\./gm)].map(m=>Number(m[1])),[1,2,3,4,5,6]);
 assert.equal([...text.matchAll(/^\*\*Table \d+\./gm)].length,1);
-assert.equal(meta.figures+meta.main_tables,6);
+assert.equal(meta.figures+meta.main_tables,7);
 for(const [file,t] of [[m,text],[s,sup]]){
  for(const match of t.matchAll(/\]\(([^)\n]+)\)/g)){
   const u=match[1];if(/^(https?:|#|mailto:)/.test(u))continue;
@@ -30,7 +30,7 @@ for(const [file,t] of [[m,text],[s,sup]]){
 }
 const original=fs.readFileSync(path.join(root,"manuscripts/climate_colour/Supporting_Information.md"),"utf8");
 const ids=t=>[...t.matchAll(/^## .*?\bS(\d+)\./gm)].map(x=>Number(x[1]));
-assert.deepEqual(ids(sup),[8,9,10,11,12,13,14,15]);
+assert.deepEqual(ids(sup),[8,9,10,11,12,13,14,15,16,17]);
 assert.equal(ids(sup).filter(i=>ids(original).includes(i)).length,0);
 for(const match of text.matchAll(/\b(Methods|Results) S(\d+)\b/g)){
  const n=Number(match[2]); if(n>=8)assert.ok(sup.includes("## "+match[1]+" S"+n+"."),"missing SI section "+match[0]);
@@ -42,6 +42,7 @@ const combined=fs.readFileSync(path.join(dir,"Supporting_Information_Combined.md
 assert.equal([...combined.matchAll(/^!\[/gm)].length,5);
 for(const doi of ["10.2202/1544-6115.1585","10.1016/j.biocon.2025.111322","10.5061/dryad.612jm64gq","10.2905/JRC.2XJ67GR"])assert.ok(combined.includes(doi),doi);
 for(const match of combined.matchAll(/\]\(([^)\n]+)\)/g)){const u=match[1];if(!/^(https?:|#|mailto:)/.test(u))assert.ok(fs.existsSync(path.resolve(dir,u.split("#")[0])),"missing combined SI link "+u);}
+run(path.join(dir,"render_geometry_realization.cjs"));
 run(path.join(dir,"render_temporal_recurrence.cjs"));
 run(path.join(root,"manuscripts/climate_colour_20261201/render_integrated_figures.cjs"));
-console.log("FCP_MANUSCRIPT_PREFLIGHT_PASS",JSON.stringify({summary_words:meta.summary_words,core_words:meta.core_words,discussion_fraction:meta.discussion_fraction,figures:5,tables:1,local_links_checked:true,si_ids:ids(sup),note:"Editorial and deterministic figure checks only; no empirical rerun or author approval."}));
+console.log("FCP_MANUSCRIPT_PREFLIGHT_PASS",JSON.stringify({summary_words:meta.summary_words,core_words:meta.core_words,discussion_fraction:meta.discussion_fraction,figures:6,tables:1,local_links_checked:true,si_ids:ids(sup),note:"Editorial and deterministic figure checks only; no empirical rerun or author approval."}));

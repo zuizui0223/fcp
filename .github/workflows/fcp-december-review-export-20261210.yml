@@ -34,10 +34,10 @@ jobs:
           python manuscripts/climate_colour_20261208/export_december_paper.py "$D"
           libreoffice -env:UserInstallation=file:///tmp/fcp-december-lo --headless --convert-to pdf --outdir "$D" "$D"/*.docx
           for f in "$D"/*.pdf; do pdftotext -layout "$f" "${f%.pdf}.txt"; pdfinfo "$f" | grep '^Pages:'; done
-          grep -q 'Spatiotemporal recurrence' "$D/FCP_December_Manuscript.txt"
+          grep -q 'Recurring axes' "$D/FCP_December_Manuscript.txt"
           grep -q '1,332' "$D/FCP_December_Manuscript.txt"
-          grep -q 'Figure 5.' "$D/FCP_December_Manuscript.txt"
-          grep -q 'Results S15.' "$D/FCP_Combined_Supporting_Information.txt"
+          grep -q 'Figure 6.' "$D/FCP_December_Manuscript.txt"
+          grep -q 'Results S17.' "$D/FCP_Combined_Supporting_Information.txt"
           python manuscripts/climate_colour_20261208/check_export_pdf.py "$D"
           python - <<'PY'
           import hashlib,json
@@ -50,6 +50,6 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: fcp-december-review-manuscript-20261210
+          name: fcp-geometry-realization-review-20261211
           path: /tmp/fcp-december-review/
           retention-days: 90
