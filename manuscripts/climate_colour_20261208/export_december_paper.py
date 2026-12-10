@@ -16,7 +16,7 @@ ROOT=HERE.parents[1]
 OUT=Path(sys.argv[1]).resolve();OUT.mkdir(parents=True,exist_ok=True)
 HEAD=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
 SOURCES=[
-(ROOT/"manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md","FCP_December_Manuscript",5),
+(ROOT/"manuscripts/FCP_INTEGRATED_GEOGRAPHIC_STRUCTURE_AND_CLIMATE_TRANSFER_20261201.md","FCP_December_Manuscript",6),
 (HERE/"Supporting_Information_Combined.md","FCP_Combined_Supporting_Information",5)]
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def field(p,name):
@@ -33,7 +33,7 @@ def render(src,name,count):
     original=src.read_text(encoding="utf8");main=name=="FCP_December_Manuscript"
     body=original
     if main:
-        assert "Spatiotemporal recurrence" in body and "1,332" in body
+        assert "Recurring axes" in body and "1,332" in body
         body=re.sub(r"^\*\*(?:Working manuscript|Main-text display items|Draft section word counts)[^\n]*\n\n","",body,flags=re.M)
     elif name=="FCP_Original_Supporting_Information":
         body=body.replace("# Supporting Information\n","# Supporting Information — original analyses\n\nOriginal figure numbering is retained in this archived supplement. In the December main paper, the original measurement figure is Figure 5. Read together with the December supplement.\n",1)
@@ -136,12 +136,12 @@ def render(src,name,count):
         reopened=Document(dest);assert len(reopened.inline_shapes)==count
         xml=zipfile.ZipFile(dest).read("word/document.xml").decode()
         if main:
-            assert "Spatiotemporal recurrence" in xml and "1,332" in xml and "178 words" not in xml
+            assert "Recurring axes" in xml and "1,332" in xml and "174 words" not in xml
             assert "w:lnNumType" in xml and 'w:restart="continuous"' in xml
             with zipfile.ZipFile(dest) as z:
                 assert "w:suppressLineNumbers" in z.read("word/footer1.xml").decode()
                 assert z.read("word/footer1.xml").decode().count('w:instr="PAGE"')==1
-            assert all(f"Figure {i}." in xml for i in range(1,6))
+            assert all(f"Figure {i}." in xml for i in range(1,7))
             assert len(reopened.tables)==1
         return {"source":str(src.relative_to(ROOT)),"source_sha256":digest(src),"docx":dest.name,
                 "docx_sha256":digest(dest),"figures":image_files,"tables":len(reopened.tables)}
@@ -150,6 +150,10 @@ records=[render(*x) for x in SOURCES]
 for p in sorted((ROOT/"manuscripts/climate_colour").glob("Table_S*")):
     if p.is_file():shutil.copyfile(p,OUT/p.name)
 shutil.copyfile(HERE/"reviewer_evidence_manifest.json",OUT/"reviewer_evidence_manifest.json")
+for source in ["results/polymorphism_h2_third_cohort_prospective_white_axis_20260917/result.json","results/fcp_original_447500_five_cohort_verified_reporting_20261018.json","results/fcp_axis_realization_recurrence_verified_20261210.json","results/fcp_axis_representation_bridge_verified_20261210.json","results/fcp_historical_axis_realization_verified_20261211.json","results/fcp_distance_recurrence_verified_20261211.json"]:
+    target=OUT/"Geometry_receipts"/source
+    target.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(ROOT/source,target)
 for filename in ["fcp_geographic_colour_persistence_verified_20261206.json","fcp_persistent_colour_climate_components_verified_20261207.json","fcp_persistence_geographic_leverage_verified_20261208.json"]:
     shutil.copyfile(ROOT/"results"/filename,OUT/filename)
 figdir=OUT/"Main_Figures";figdir.mkdir(exist_ok=True)

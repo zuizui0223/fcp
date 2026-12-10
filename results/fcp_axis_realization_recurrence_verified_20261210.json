@@ -1,0 +1,117 @@
+{
+  "stage": "Relative temporal realization of colour axes and disjoint-era geometry moderation",
+  "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
+  "parent_species_ledger_sha256": "415f2fffe042730c72b77a8c3fbfaa47c3004145a765f6ad974e23c2c2704894",
+  "parent_reproduced_taxa": 1332,
+  "parent_max_absolute_error": 9.974659986866641e-17,
+  "axis_comparison": {
+    "categorical": {
+      "parent_taxa": 1332,
+      "all_parent_descriptive": {
+        "white_cross": 0.009054198368480404,
+        "other_cross": 0.0019540001466074415,
+        "white_opportunity": 0.08787714021095575,
+        "other_opportunity": 0.08025958412444766,
+        "white_share_of_mean_cross_product": 0.8224959202971053,
+        "white_share_of_mean_opportunity": 0.522652862176952
+      },
+      "taxa_both_axes": 717,
+      "genera_both_axes": 423,
+      "family2_difference_interval": [
+        0.015210008170443191,
+        0.06698330447198508
+      ],
+      "status": "estimable_exploratory",
+      "matched_mean_white_cross": 0.016840734204109847,
+      "matched_mean_other_cross": 0.005824473605926087,
+      "matched_mean_white_opportunity": 0.16219974747528704,
+      "matched_mean_other_opportunity": 0.12409574962149611,
+      "matched_mean_white_relative": 0.07330643225329062,
+      "matched_mean_other_relative": 0.03180642251054613,
+      "matched_mean_relative_difference": 0.0415000097427445,
+      "positive_difference_taxa": 178
+    },
+    "continuous": {
+      "parent_taxa": 1332,
+      "all_parent_descriptive": {
+        "white_cross": 0.0037412567675597372,
+        "other_cross": 0.005258995392002111,
+        "white_opportunity": 0.03431754626370486,
+        "other_opportunity": 0.08655208253365676,
+        "white_share_of_mean_cross_product": 0.4156835498864367,
+        "white_share_of_mean_opportunity": 0.2839219959981705
+      },
+      "taxa_both_axes": 909,
+      "genera_both_axes": 510,
+      "family2_difference_interval": [
+        -0.023254810443948264,
+        0.044912033152477944
+      ],
+      "status": "estimable_exploratory",
+      "matched_mean_white_cross": 0.005454811499675926,
+      "matched_mean_other_cross": 0.007613078638895767,
+      "matched_mean_white_opportunity": 0.04799073005693582,
+      "matched_mean_other_opportunity": 0.10735594774862232,
+      "matched_mean_white_relative": 0.07275874520847189,
+      "matched_mean_other_relative": 0.062358917656131295,
+      "matched_mean_relative_difference": 0.010399827552340615,
+      "positive_difference_taxa": 457
+    }
+  },
+  "calibration_moderation": {
+    "taxa": 178,
+    "genera": 136,
+    "eligibility_counts": {
+      "insufficient_three_era_counts": 2481,
+      "insufficient_later_matched_geography": 1199,
+      "small_calibration_mode": 613,
+      "estimable": 178,
+      "insufficient_later_total_opportunity": 4
+    },
+    "slope_per_W_point1": -0.010855930895550498,
+    "interval95": [
+      -0.02944733479439528,
+      0.008050611111319852
+    ],
+    "valid_bootstrap": 4999,
+    "mean_W": 0.45076118010274735,
+    "mean_later_alignment": 0.06332241198028053,
+    "unadjusted_pearson": -0.06839929457465438,
+    "status": "estimable_exploratory"
+  },
+  "scope": "Exploratory same-source follow-up. Axis contrast uses same 1332 parent species and exact month/cell/era weighting. Orthogonal white/rest projection in the original outcome spaces (four one-hot and square-root nine palette); signed cross-product divided by arithmetic mean of same-era squared displacements; require both components >=.01 on same species. Paired equal-species white-minus-other differences, approximate family-two genus bootstrap if >=100 taxa and >=40 genera. Separate colour-blind three-era count split on all taxa; calibration W from first era, later matched normalized continuous recurrence from the next two; W coefficient per +.1 conditional on fixed nuisance support, genus bootstrap. No common-genus/geographic independent replication, no inference of genetic variance, pigment biochemistry, selection or causal decoupling. Null interval is not equivalence. Calibration W and Hellinger-space white projection are distinct measures. No threshold tuning.",
+  "execution": {
+    "run_id": 48510373771,
+    "job_id": 149026780715,
+    "head_sha": "23bb1c16ed15ccea71b4cb546c94c033a2ce2e15",
+    "artifact_id": 16385144553,
+    "artifact_zip_sha256": "beb837bd24a81bf90968f6bab2ad989677b4a172ef9c5c5e3e3ef89cd5e2c3ae",
+    "qa": "FCP_AXIS_REALIZATION_QA_PASS",
+    "source": "verified Actions log and downloaded ZIP"
+  },
+  "local_output_replay": {
+    "zip_sha256_and_crc_verified": true,
+    "all_three_estimates_and_bootstrap_intervals_recomputed_from_output_ledgers": true,
+    "tolerance": 1e-12,
+    "raw_photo_models_not_independently_refitted": true,
+    "near_zero_tolerance": 1e-12,
+    "relative_difference_sign_counts": {
+      "categorical": {
+        "positive": 137,
+        "negative": 105,
+        "near_zero": 475
+      },
+      "continuous": {
+        "positive": 457,
+        "negative": 452,
+        "near_zero": 0
+      }
+    },
+    "calibration_parent_overlap": 160,
+    "calibration_median_observation_counts": [
+      24,
+      20,
+      20
+    ]
+  }
+}

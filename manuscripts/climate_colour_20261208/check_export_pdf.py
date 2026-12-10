@@ -19,13 +19,13 @@ for f in sorted(root.glob("*.pdf")):
         assert len(txt.strip())>100 or p.get_image_info(),(f.name,i,"blank page")
         stats.append({"page":i,"images":len(p.get_image_info()),"footer":footer[0]})
     if f.name=="FCP_December_Manuscript.pdf":
-        assert sum(x["images"] for x in stats)==5
+        assert sum(x["images"] for x in stats)==6
         text="".join(p.get_text() for p in doc)
-        assert "Spatiotemporal recurrence" in text and "1,332" in text
+        assert "Recurring axes" in text and "1,332" in text
     elif f.name=="FCP_Combined_Supporting_Information.pdf":
         assert sum(x["images"] for x in stats)==5
         text="".join(p.get_text() for p in doc)
-        assert "Results S15." in text and "10.2202/1544-6115.1585" in text and "10.5061/dryad.612jm64gq" in text
+        assert "Results S19." in text and "10.2202/1544-6115.1585" in text and "10.5061/dryad.612jm64gq" in text
     out[f.name]={"pages":len(doc),"page_checks":stats}
 assert len(out)==2
 (root/"pdf_layout_structural_qa.json").write_text(json.dumps(out,indent=2)+"\n")

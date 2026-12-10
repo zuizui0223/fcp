@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "scope": "Nine original result artifacts downloaded and archive SHA256/CRC verified locally; separate review ZIP used to check legacy tables. No permanent hosted deposit asserted.",
+  "date": "2026-12-11",
+  "scope": "Thirteen original result archives: eleven earlier archives plus the verified historical-axis and distance outputs. SHA256/CRC verification as recorded in the original receipts; no permanent hosted deposit asserted.",
   "photo_sha256": "8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6",
   "climate_sha256": "00513224583665ec0f2f955a4ec252730c4deb2004cce9e793492a3f26df4dcf",
   "artifacts": [
@@ -66,12 +66,42 @@
       "artifact_id": 12486224900,
       "sha256": "599e74ae412a06fad115876385363656cb88528f47e76a9088d96a00c30e06c1",
       "bytes": 1569759
+    },
+    {
+      "label": "axis_realization_recurrence",
+      "run_id": 48510373771,
+      "artifact_id": 16385144553,
+      "sha256": "beb837bd24a81bf90968f6bab2ad989677b4a172ef9c5c5e3e3ef89cd5e2c3ae",
+      "bytes": 380603
+    },
+    {
+      "label": "axis_representation_bridge",
+      "run_id": 48550837839,
+      "artifact_id": 16406878887,
+      "sha256": "d36d15eb9722819341fe20779b7caadff1568ccd99157c2a35fd6eb980dd3528",
+      "bytes": 560513
+    },
+    {
+      "label": "historical_species_axis",
+      "run_id": 48649031887,
+      "artifact_id": 16457720812,
+      "sha256": "b4473d8d5c8a9461852a0edd1dc3c98b0fd6413cebe8b3576b3a6ba6a086b029",
+      "bytes": 23868
+    },
+    {
+      "label": "distance_recurrence",
+      "run_id": 48659002984,
+      "artifact_id": 16462081424,
+      "sha256": "82c34776d26f64b2dc36b107cb2de1b637fe89cd1c3397d976d8df1412560590",
+      "bytes": 358381
     }
   ],
   "local_output_checks": {
     "quantities": 70,
     "temporal_bootstrap_recomputed": true,
     "pgls_refit": false,
-    "source_models_refit": false
+    "source_models_refit": false,
+    "axis_and_bridge": "As recorded in #301 and #302 verified receipts; not a new raw-photo reanalysis.",
+    "historical_axis_and_distance": "See exact #304 and #305 receipts; this manuscript revision does not rerun models."
   }
 }
