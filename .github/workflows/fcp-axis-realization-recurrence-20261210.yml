@@ -1,0 +1,70 @@
+name: FCP axis realization and temporal recurrence
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_axis_realization_recurrence_20261210.py
+      - .github/workflows/fcp-axis-realization-recurrence-20261210.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      SOURCE_TAG: fcp-all4730-original-method-actual-colour-results-20261017
+      SOURCE_FILE: fcp_all4730_original_method_actual_measured_data_and_inference.tar.gz
+      SOURCE_ARCHIVE_SHA: 99f7ee68c3fd009e8ab60fd0cfcdf1fb407e3a8de07edd38341b27889310bc25
+      PHOTO_SHA: 8e7f10f0427927208485b2da6fa9c46bb681d6f3611e53b8dfdc606cfc8dabe6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.14.1 requests==2.32.3 pyproj==3.7.0 Pillow==11.1.0
+      - name: Authenticate sources and evaluate colour-axis recurrence
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-axis-realization
+          mkdir -p "$D"/{release,measured,parent,out}
+          gh release download "$SOURCE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$SOURCE_FILE" --dir "$D/release"
+          echo "$SOURCE_ARCHIVE_SHA  $D/release/$SOURCE_FILE" | sha256sum -c -
+          tar -xzf "$D/release/$SOURCE_FILE" -C "$D" measured/fcp_all4730_original_method_measured_photos.csv.gz
+          echo "$PHOTO_SHA  $D/measured/fcp_all4730_original_method_measured_photos.csv.gz" | sha256sum -c -
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15954115793/zip" -o "$D/parent.zip"
+          echo "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400  $D/parent.zip" | sha256sum -c -
+          unzip -q "$D/parent.zip" -d "$D/parent"
+          python -m py_compile scripts/analysis/fcp_axis_realization_recurrence_20261210.py
+          python scripts/analysis/fcp_axis_realization_recurrence_20261210.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --parent "$D/parent" --out "$D/out"
+          python - <<'PY'
+          import json,pandas as pd,numpy as np
+          from pathlib import Path
+          p=Path('/tmp/fcp-axis-realization/out')
+          j=json.loads((p/'results.json').read_text())
+          t=pd.read_csv(p/'species_axis_recurrence.csv')
+          c=pd.read_csv(p/'three_era_calibration_4475.csv')
+          assert len(t)==1332 and t.species.is_unique and j['parent_max_absolute_error']<1e-10
+          assert len(c)==4475 and c.inat_taxon_id.is_unique
+          for k in ['categorical','continuous']:
+              e=t[t[k+'_both_axes_supported']]
+              assert len(e)==j['axis_comparison'][k]['taxa_both_axes']
+              assert e[k+'_white_opportunity'].ge(.01).all() and e[k+'_other_opportunity'].ge(.01).all()
+              for x in ['white_relative','other_relative']:
+                  assert e[k+'_'+x].abs().le(1+1e-10).all()
+              assert np.allclose(e[k+'_relative_difference'],e[k+'_white_relative']-e[k+'_other_relative'])
+          e=c[c.status.eq('estimable')]
+          assert len(e)==j['calibration_moderation']['taxa']
+          assert e.calibration_n.ge(20).all() and e.middle_n.ge(10).all() and e.late_n.ge(10).all()
+          assert e.later_cells.ge(3).all() and e.later_pairs.ge(3).all()
+          assert e.W.between(0,1).all() and e.later_alignment.abs().le(1+1e-10).all()
+          print('FCP_AXIS_REALIZATION_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-axis-realization-recurrence-20261210
+          path: /tmp/fcp-axis-realization/out/
+          retention-days: 90
