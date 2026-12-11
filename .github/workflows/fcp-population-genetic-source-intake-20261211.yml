@@ -1,0 +1,45 @@
+name: FCP independent population genetic source qualification
+on:
+  pull_request:
+    paths:
+      - scripts/data/fcp_population_genetic_source_intake_20261211.py
+      - .github/workflows/fcp-population-genetic-source-intake-20261211.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  intake:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3 requests==2.32.3
+      - name: Verify public genetic data and FCP overlap
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-genetic-intake
+          mkdir -p "$D/out"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/15954115793/zip" -o "$D/parent.zip"
+          echo "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400  $D/parent.zip" | sha256sum -c -
+          python -m py_compile scripts/data/fcp_population_genetic_source_intake_20261211.py
+          python scripts/data/fcp_population_genetic_source_intake_20261211.py --parent "$D/parent.zip" --out "$D/out"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          j=json.loads(Path('/tmp/fcp-genetic-intake/out/results.json').read_text())
+          assert j['fcp_source_species']==4475 and j['fcp_temporal_species']==1332
+          assert set(j['sources'])=={'gamba_muchhala','yoder','encelia'}
+          print('FCP_GENETIC_SOURCE_INTAKE_QA_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-population-genetic-source-intake-20261211
+          path: /tmp/fcp-genetic-intake/out/
+          retention-days: 90
