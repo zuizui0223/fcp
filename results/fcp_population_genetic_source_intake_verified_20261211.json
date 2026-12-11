@@ -1,0 +1,97 @@
+{
+  "stage": "Independent population genetic source qualification",
+  "execution": {
+    "run_id": 48706342641,
+    "job_id": 149718383684,
+    "head_sha": "950da7642abbd920ffa5e98d1e34b62cb072534f",
+    "artifact_id": 16483651378,
+    "artifact_zip_sha256": "7cf8d3e2f5ac16c19a7d98f2dcc0cd756509124e2115b0d1d346125625baac91",
+    "artifact_bytes": 3845,
+    "downloaded_zip_sha256_crc_verified": true
+  },
+  "fcp": {
+    "parent_artifact": 15954115793,
+    "parent_sha256": "3455a0376d598bd1846dcc6574e93255fc0c8b05f8aa06079392cf546f15f400",
+    "species": 4475,
+    "temporal_species": 1332
+  },
+  "dryad": {
+    "gamba": {
+      "doi": "10.5061/dryad.d2547d819",
+      "version": 2,
+      "version_id": 74280,
+      "metadata_status": 200,
+      "download_status": 401,
+      "overlap": null,
+      "files": [
+        {
+          "name": "Fst_data.csv",
+          "id": 365889,
+          "bytes": 54544,
+          "sha256": "81116bbe4dc0f1ade6e18a1c33f41eaf7ea8a5fd6e8e20842f174d37ab0c81d9"
+        },
+        {
+          "name": "Fst_spp.csv",
+          "id": 365903,
+          "bytes": 13785,
+          "sha256": "f0abc58b28abbe5654ead852fbfc6525c0647dd8035264e3942d417a474a2e0d"
+        },
+        {
+          "name": "Fst_script.R",
+          "id": 365888,
+          "bytes": 20534,
+          "sha256": "9cbff6379aba2cbc9170e5c7956f01d2e285ed217f2c51b1dfa2e435ca34eea2"
+        }
+      ]
+    },
+    "yoder": {
+      "doi": "10.5061/dryad.fxpnvx0w3",
+      "version": 4,
+      "version_id": 198988,
+      "metadata_status": 200,
+      "download_status": 401,
+      "overlap": null,
+      "files": [
+        {
+          "name": "data.zip",
+          "id": 1844542,
+          "bytes": 1034958,
+          "sha256": "54307857abbbfe6a7c29ee3d7c9b4ba3300e19dde1fc2de08604f7cc28ce4bce"
+        },
+        {
+          "name": "README.text",
+          "id": 1844539,
+          "bytes": 4812,
+          "sha256": "68cf1d3ae07fe1e9b0bb78a0cb79128cfa37df2c348b664c04838ecf4e4f28e3"
+        }
+      ]
+    }
+  },
+  "encelia": {
+    "source_commit": "8e62f29101f8836527dd8317637012500af54f8a",
+    "field_counts": {
+      "git_blob": "bb7f191ed5308ad2e82aa6079c198db7a5778a47",
+      "sha256": "54a5fd389e3bd1850adf7cdab2089768ed1d3de6effba1dac09503e3aa45ecba",
+      "bytes": 11512,
+      "rows": 111,
+      "unique_coordinates": 84,
+      "black": 2205,
+      "yellow": 801
+    },
+    "vcf": {
+      "git_blob": "37082b59930319d3268f22f8078a4b055dde0b37",
+      "sha256": "f46c0f2ce113fa243de2f841a0298fd57f9c6921d4aba47807c1b99f10a602d1",
+      "bytes": 82383320,
+      "header_samples": 75,
+      "publication_individuals": 46
+    },
+    "fcp_exact_species_match": true,
+    "fcp_temporal_eligible": true,
+    "fcp_observations": 83,
+    "fcp_pairs": 10,
+    "fcp_categorical_cross": 0,
+    "fcp_continuous_cross": 0.008981,
+    "scope": "FCP parent ledger descriptive; disk-floret brown/yellow field counts and photographic region palettes differ. No genotype-to-site association estimated."
+  },
+  "decision": "Source qualification only. Two Dryad public downloads unavailable; actual Fst/plant names not recovered. Encelia genomic sample metadata and organ comparability unresolved. No population genetic inference."
+}
