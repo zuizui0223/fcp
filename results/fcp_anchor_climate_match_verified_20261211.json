@@ -1,0 +1,96 @@
+{
+  "source_species": 376,
+  "source_pairs": 4979,
+  "source_species_months": 516,
+  "matched_species": 234,
+  "matched_genera": 165,
+  "matched_species_months": 272,
+  "matched_anchors": 762,
+  "matched_triples": 1378,
+  "distinct_source_pairs": 1727,
+  "normalized_common_species": 136,
+  "normalized_common_genera": 106,
+  "caliper_T_C": 1,
+  "caliper_M_log": 0.2,
+  "balance": {
+    "T_gap": 0.5035557741304705,
+    "T_gap_all": 1.3804461633877882,
+    "M_gap": 0.0952090684369901,
+    "M_gap_all": 0.22861762751359677,
+    "distance_km_near": 163.14799013494658,
+    "distance_km_far": 401.0462488360599
+  },
+  "effects": {
+    "categorical": {
+      "near": 0.0022263451854501234,
+      "far": 0.015284487093349527,
+      "same_anchor_unrestricted_difference": 0.011605818949568948,
+      "absolute": {
+        "taxa": 234,
+        "genera": 165,
+        "estimate": 0.013058141907899404,
+        "interval": [
+          -0.009105740462039899,
+          0.03528899648172119
+        ],
+        "status": "estimable_exploratory"
+      },
+      "normalized": {
+        "taxa": 136,
+        "genera": 106,
+        "estimate": 0.012045401794524825,
+        "interval": [
+          -0.005491184713075695,
+          0.02906867827950859
+        ],
+        "status": "estimable_exploratory"
+      }
+    },
+    "continuous": {
+      "near": 0.004214517076700096,
+      "far": 0.013577240488289113,
+      "same_anchor_unrestricted_difference": 0.0050170220859241926,
+      "absolute": {
+        "taxa": 234,
+        "genera": 165,
+        "estimate": 0.009362723411589013,
+        "interval": [
+          -0.0026785728406989047,
+          0.022227351089239848
+        ],
+        "status": "estimable_exploratory"
+      },
+      "normalized": {
+        "taxa": 136,
+        "genera": 106,
+        "estimate": 0.005653166775384864,
+        "interval": [
+          -0.014711595436293775,
+          0.0243508793815354
+        ],
+        "status": "estimable_exploratory"
+      }
+    }
+  },
+  "parent_sha256": "2068f8908551f22edc5a0d3fb7f426cbbf0f48f74e6d69164b5ef21bcb55244f",
+  "distance_sha256": "82c34776d26f64b2dc36b107cb2de1b637fe89cd1c3397d976d8df1412560590",
+  "source_pair_replay_max_error": 0,
+  "scope": "Same-source exploratory anchor-climate matching; no new raw-photo or climate extraction, no causal or genetic inference. All admissible triples, equal anchor/month/species weights. Same-anchor unrestricted means descriptive. Four family-adjusted contrasts, no threshold search.",
+  "execution": {
+    "mode": "local archived-output analysis",
+    "script_git_blob": "2702e233f10a8b198a96fbab8f7a20b234f42f20",
+    "input_artifacts": [
+      16465684388,
+      16462081424
+    ],
+    "local_output_zip_sha256": "1e7d146fc1d8b635563ddfbc84657fbf0f2e7303faa3af81459161b26e1643f7",
+    "local_output_zip_bytes": 200139,
+    "output_hashes": {
+      "matched_anchors.csv": "5406fbdd9ee0b220ce7c095d5021ff8dde48aa7b8e59660bbb51e70d07452b7f",
+      "matched_triples.csv": "d96022f145c2575bbef60874666d49fa217f85ef4fc7cadb1c437217cdef27c4",
+      "species_results.csv": "655c0eb1f20a1e8b46298da597b310285aceed76b0997986942bff4de2684e1b",
+      "results.json": "f4a8bac90969f95fb62376b75453cba7da32c103e8bd83cc72932d340b653550"
+    },
+    "verification": "Both input hashes and CRCs verified; all 4,979 pair outcomes/weights replay exactly; all matched triple orientations and climate gaps checked, independent source lookup and reaggregation reproduces 234 species means and all four genus-bootstrap intervals within 1e-12. No rerun of original raw-photo or raster extraction."
+  }
+}

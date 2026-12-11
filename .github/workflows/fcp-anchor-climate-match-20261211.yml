@@ -1,0 +1,50 @@
+name: FCP same-anchor climate analogue recurrence
+on:
+  pull_request:
+    paths:
+      - scripts/analysis/fcp_anchor_climate_match_20261211.py
+      - .github/workflows/fcp-anchor-climate-match-20261211.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.1.3 pandas==2.2.3
+      - name: Replay exact archived pair outputs
+        run: |
+          set -euo pipefail
+          D=/tmp/fcp-anchor-match
+          mkdir -p "$D/out"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16465684388/zip" -o "$D/306.zip"
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16462081424/zip" -o "$D/305.zip"
+          python scripts/analysis/fcp_anchor_climate_match_20261211.py --parent "$D/306.zip" --distance "$D/305.zip" --out "$D/out"
+          python - <<'PY'
+          import json,numpy as np
+          from pathlib import Path
+          j=json.loads(Path('/tmp/fcp-anchor-match/out/results.json').read_text())
+          r=json.loads(Path('results/fcp_anchor_climate_match_verified_20261211.json').read_text())
+          for k in ['matched_species','matched_genera','matched_anchors','matched_triples','normalized_common_species','source_pair_replay_max_error']:
+              assert j[k]==r[k],k
+          for k in ['categorical','continuous']:
+              for m in ['absolute','normalized']:
+                  a,b=j['effects'][k][m],r['effects'][k][m]
+                  assert np.isclose(a['estimate'],b['estimate'],rtol=0,atol=1e-12)
+                  assert np.allclose(a['interval'],b['interval'],rtol=0,atol=1e-12)
+          print('FCP_ANCHOR_CLIMATE_MATCH_REPLAY_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fcp-anchor-climate-match-20261211
+          path: /tmp/fcp-anchor-match/out/
+          retention-days: 90
