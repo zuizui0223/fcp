@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - scripts/analysis/fcp_gradient_local_20261218.py
+      - scripts/analysis/fcp_gradient_scores_20261218.py
+      - results/fcp_gradient_local_20261218.csv
       - .github/workflows/fcp-gradient-local-20261218.yml
   workflow_dispatch:
 permissions:
@@ -39,6 +41,14 @@ jobs:
           echo "6df7b60e88f417ea43bd8217e34b1d1a1778fc15b342730c9ba1b27e2cc43311  $D/parent.zip" | sha256sum -c -
           python -m py_compile scripts/analysis/fcp_gradient_local_20261218.py
           python scripts/analysis/fcp_gradient_local_20261218.py --photos "$D/measured/fcp_all4730_original_method_measured_photos.csv.gz" --parent "$D/parent.zip" --out "$D/out"
+          unzip -p "$D/parent.zip" parent_pairs.csv > "$D/parent.csv"
+          python scripts/analysis/fcp_gradient_scores_20261218.py "$D/out/cells.csv" "$D/parent.csv" "$D/out"
+          python - <<'PY'
+          import pandas as pd
+          observed=pd.read_csv('/tmp/fcp-distance-recurrence/out/summary.csv')
+          expected=pd.read_csv('results/fcp_gradient_local_20261218.csv')
+          pd.testing.assert_frame_equal(observed,expected,atol=1e-9,rtol=1e-8)
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: fcp-gradient-local-cells
